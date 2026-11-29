@@ -1,381 +1,6 @@
 {
-  "generated_at": "2026-11-28T12:48:07.458912+00:00",
+  "generated_at": "2026-11-29T13:07:51.574443+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Забавно парти на открито!",
-          "description": "Някои парчета просто не излизат от модата и ние им даваме отново!"
-        },
-        "en": {
-          "title": "RE:PLAY Party @doors",
-          "description": "Some pieces just don’t go out of fashion, and we give them PLAY again!"
-        },
-        "ro": {
-          "title": "RE:PLAY Party @doors",
-          "description": "Unele piese pur și simplu nu se demodează, iar noi le dăm din nou PLAY!"
-        }
-      },
-      "id": 610,
-      "title": "RE:PLAY Party @doors",
-      "date": "2026-11-28",
-      "time": "",
-      "location": "doors",
-      "category": "adult_18+",
-      "description": "Sâmbătă-28 noiembrie, Retro Play Party cu DJ Lucian Matei și Dragoș Ilie de la Play Radio.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/replay-party-at-doors/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/retro-play-party-at-doors-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Протест срещу проучването и добива на природен газ",
-          "description": "Протест срещу проучването и добива на природен газ ще се проведе в Генерал Тошево на 28 ноември."
-        },
-        "en": {
-          "title": "Protest against the exploration and production of natural gas",
-          "description": "A protest against the exploration and production of natural gas will be held in General Toshevo on November 28."
-        },
-        "ro": {
-          "title": "Protest împotriva explorării și extracției gazelor naturale",
-          "description": "Un protest împotriva explorării și extracției gazelor naturale va avea loc la General Tosevo în 28 noiembrie."
-        }
-      },
-      "id": 781,
-      "title": "Протест срещу проучването и добива на природен газ",
-      "date": "2026-11-28",
-      "time": "",
-      "location": "Генерал Тошево",
-      "category": "municipal",
-      "description": "Протест срещу проучването и добива на природен газ ще се проведе в Генерал Тошево на 28 ноември.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/protest-sreshtu-prouchvaneto-i-dobiva-na-priroden-gaz-shte-se-provede-v-general-toshevo-na-28-noemvri/117972"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Франсоаз Мануел и Богдан Мишкочи с Южните хлебарки",
-          "description": "Франсоаз Мануел и Богдан Мишкочи ще свирят заедно с Южните хлебарки на 28 ноември в клуб Феникс."
-        },
-        "en": {
-          "title": "Françoise Manuel and Bogdan Mișcoci with The Southern Cockroaches",
-          "description": "Françoise Manuel and Bogdan Mișcoci are playing with The Southern Cockroaches on November 28th at Phoenix Club."
-        },
-        "ro": {
-          "title": "Françoise Manuel și Bogdan Mișcoci alături de The Southern Cockroaches",
-          "description": "Françoise Manuel și Bogdan Mișcoci se joacă alături de The Southern Cockroaches pe 28 noiembrie la Phoenix Club."
-        }
-      },
-      "id": 825,
-      "title": "Françoise Manuel și Bogdan Mișcoci alături de The Southern Cockroaches",
-      "date": "2026-11-28",
-      "time": "",
-      "location": "Phoenix Club",
-      "category": "other",
-      "description": "Françoise Manuel și Bogdan Mișcoci se joacă alături de The Southern Cockroaches pe 28 noiembrie la Phoenix Club.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/francoise-manuel-si-bogdan-miscoci-alaturi-de-the-southern-cockroaches/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Кукли с живот",
-          "description": "Живите кукли е събитие, което ще се проведе на улица Купенеи №2 в Констанца, Румъния, на 28 ноември 2026 в 11:00 часа."
-        },
-        "en": {
-          "title": "Dolls with life",
-          "description": "Dolls with Life is an event that will take place at Strada Cumpenei nr.2 in Constanta, Romania, on November 28, 2026 at 11:00."
-        },
-        "ro": {
-          "title": "Păpușele cu viață",
-          "description": "Păpușele cu viață este un eveniment care va avea loc la Strada Cumpenei nr.2 în Constanta, România, pe data de 28 noiembrie 2026 la ora 11:00."
-        }
-      },
-      "id": 801,
-      "title": "Păpușele cu viață",
-      "date": "2026-11-28",
-      "time": "11:00",
-      "location": "Strada Cumpenei nr.2",
-      "category": "other",
-      "description": "Păpușele cu viață este un eveniment care va avea loc la Strada Cumpenei nr.2 în Constanta, România, pe data de 28 noiembrie 2026 la ora 11:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/papusele-cu-viata/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Представяне на книгата",
-          "description": "Представянето на книгата ще се състои в Долината на книгите на 28 ноември от 13:00 часа."
-        },
-        "en": {
-          "title": "Book launch",
-          "description": "The book launch will take place at Prăvălia cu Cărți on November 28 at 13:00."
-        },
-        "ro": {
-          "title": "Lansare de carte",
-          "description": "Lansarea de carte va avea loc la Prăvălia cu Cărți pe 28 noiembrie la ora 13:00."
-        }
-      },
-      "id": 701,
-      "title": "Lansare de carte",
-      "date": "2026-11-28",
-      "time": "13:00",
-      "location": "Prăvălia cu Cărți",
-      "category": "other",
-      "description": "Lansarea de carte va avea loc la Prăvălia cu Cărți pe 28 noiembrie la ora 13:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/lansare-de-carte/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/lansare-de-carte-5/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Румънски симфоничен концерт",
-          "description": "Румънски симфоничен концерт, който ще се проведе в Националния колеж по изкуства \"Кралица Мария\" в Констанца на 28 ноември от 18:30 часа."
-        },
-        "en": {
-          "title": "Romanian symphonic concert",
-          "description": "A Romanian symphonic concert that will take place at the National College of Arts \"Regina Maria\" Constanta on November 28 at 18:30."
-        },
-        "ro": {
-          "title": "Concert simfonic românesc",
-          "description": "Un concert simfonic românesc care va avea loc la Colegiul Național de Arte \"Regina Maria\" Constanța la data de 28 noiembrie la ora 18:30."
-        }
-      },
-      "id": 779,
-      "title": "Concert simfonic românesc",
-      "date": "2026-11-28",
-      "time": "18:30",
-      "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
-      "category": "concert",
-      "description": "Un concert simfonic românesc care va avea loc la Colegiul Național de Arte \"Regina Maria\" Constanța la data de 28 noiembrie la ora 18:30.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-simfonic-romanesc/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Изключителна симфонична гала",
-          "description": "Това е извънредна симфонична гала, която ще се проведе в Националния колеж по изкуства \"Кралица Мария\" в Констанца на 28 ноември 2026 г. от 18:30 часа."
-        },
-        "en": {
-          "title": "Extraordinary symphonic gala",
-          "description": "It is an extraordinary symphonic gala that will take place at the National College of Arts \"Regina Maria\" Constanta on November 28, 2026, at 18:30 pm."
-        },
-        "ro": {
-          "title": "Gală simfonică extraordinară",
-          "description": "Este o gală simfonică extraordinară care va avea loc la Colegiul Național de Arte \"Regina Maria\" Constanța la data de 28 noiembrie 2026, la ora 18:30."
-        }
-      },
-      "id": 865,
-      "title": "Gală simfonică extraordinară",
-      "date": "2026-11-28",
-      "time": "18:30",
-      "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
-      "category": "concert",
-      "description": "Este o gală simfonică extraordinară care va avea loc la Colegiul Național de Arte \"Regina Maria\" Constanța la data de 28 noiembrie 2026, la ora 18:30.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-simfonic-romanesc/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/gala-simfonica-extraordinara/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "ВСИЧКИ МОИ ДЕЦА",
-          "description": "Събитие, което не е свързано с местна традиция или специфична културна или социална дейност."
-        },
-        "en": {
-          "title": "ALL MY CHILDREN",
-          "description": "An event not connected to a local tradition or a specific cultural or social activity."
-        },
-        "ro": {
-          "title": "TOȚI FIII MEI",
-          "description": "Un eveniment neconectat cu o tradiție locală sau o activitate culturală sau socială specifică."
-        }
-      },
-      "id": 802,
-      "title": "TOȚI FIII MEI",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "location": "Sala Mare a TSC",
-      "category": "other",
-      "description": "Un eveniment neconectat cu o tradiție locală sau o activitate culturală sau socială specifică.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/toti-fiii-mei-4/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "28 НОЕМВРИ: ВЪРНЕТЕ СЕ В РУМЪНИЯ от Свързване със СЪЗНАНИЕТО",
-          "description": "Събитие, организирано от „Повторно свързване със смисъла“, за да прекарате Румънски в Шойка в 19:00 часа на 28 ноември 2026 г."
-        },
-        "en": {
-          "title": "NOVEMBER 28: PETRECEM ROMANESTE by Reconnecting with SenS",
-          "description": "An event organized by ReConectare cu SenS to spend Romanian at Scoica at 19:00 on November 28, 2026."
-        },
-        "ro": {
-          "title": "28 NOIEMBRIE: PETRECEM ROMANESTE by ReConectare cu SenS",
-          "description": "Un eveniment organizat de ReConectare cu SenS pentru a petrece Românește la Scoica la ora 19:00 pe data de 28 noiembrie 2026."
-        }
-      },
-      "id": 819,
-      "title": "28 NOIEMBRIE: PETRECEM ROMANESTE by ReConectare cu SenS",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "location": "La Scoica",
-      "category": "other",
-      "description": "Un eveniment organizat de ReConectare cu SenS pentru a petrece Românește la Scoica la ora 19:00 pe data de 28 noiembrie 2026.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/28-noiembrie-petrecem-romaneste-by-reconectare-cu-sens/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Франсоаз Мануел и Богдан Мишкочи с Южните хлебарки",
-          "description": "Франсоаз Мануел и Богдан Мишкочи изпълняват с Южните хлебарки на концерт, насрочен на ул. Капитан Добрила Еугениу № 1, Констанца, Румъния."
-        },
-        "en": {
-          "title": "Françoise Manuel and Bogdan Mișcoci with The Southern Cockroaches",
-          "description": "Françoise Manuel and Bogdan Mișcoci perform with The Southern Cockroaches in a concert scheduled at 1 Cpt. Dobrila Eugeniu Street, Constanța, Romania."
-        },
-        "ro": {
-          "title": "Françoise Manuel și Bogdan Mișcoci alături de The Southern Cockroaches",
-          "description": "Françoise Manuel și Bogdan Mișcoci performă cu The Southern Cockroaches într-o concertă programată la Str. Cpt. Dobrilă Eugeniu nr 1, Constanța, România."
-        }
-      },
-      "id": 848,
-      "title": "Françoise Manuel și Bogdan Mișcoci alături de The Southern Cockroaches",
-      "date": "2026-11-28",
-      "time": "19:00",
-      "location": "Str. Cpt. Dobrilă Eugeniu nr 1, Constanța, Romania",
-      "category": "concert",
-      "description": "Françoise Manuel și Bogdan Mișcoci performă cu The Southern Cockroaches într-o concertă programată la Str. Cpt. Dobrilă Eugeniu nr 1, Constanța, România.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/francoise-manuel-si-bogdan-miscoci-alaturi-de-the-southern-cockroaches/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Сватба с пръчка",
-          "description": "Заяфет ку Щаиф, насрочена за 28 ноември от 9:00 часа, се провежда в Арлекин край морето."
-        },
-        "en": {
-          "title": "ZAIAFET WITH STAFF",
-          "description": "Zaiafet cu Ștaif, scheduled for November 28 at 9:00 PM, takes place at Harlequin by the Sea."
-        },
-        "ro": {
-          "title": "ZAIAFET CU ȘTAIF",
-          "description": "Zaiafet cu Ștaif, scheduled for November 28 at 9:00 PM, takes place at Harlequin by the Sea."
-        }
-      },
-      "id": 850,
-      "title": "ZAIAFET CU ȘTAIF",
-      "date": "2026-11-28",
-      "time": "21:00",
-      "location": "Harlequin by the Sea",
-      "category": "other",
-      "description": "Zaiafet cu Ștaif, scheduled for November 28 at 9:00 PM, takes place at Harlequin by the Sea.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%a5%81-zaiafet-cu-staif/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Ретро игра парти",
-          "description": "Ретро тематично парти в Клуб Дорс от 9:00 часа."
-        },
-        "en": {
-          "title": "Retro Play Party",
-          "description": "Retro-themed party at Doors Club starting at 9:00 PM."
-        },
-        "ro": {
-          "title": "Retro Play Party",
-          "description": "Retro-themed party at Doors Club starting at 9:00 PM."
-        }
-      },
-      "id": 851,
-      "title": "Retro Play Party",
-      "date": "2026-11-28",
-      "time": "21:00",
-      "location": "Doors Club",
-      "category": "adult_18+",
-      "description": "Retro-themed party at Doors Club starting at 9:00 PM.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/retro-play-party-doors/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -544,6 +169,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Караоке вечер в ресторант София",
+          "description": "Караоке вечер в ресторант София, която започва в 18:00 часа."
+        },
+        "en": {
+          "title": "Karaoke evening at Restaurant Sophia",
+          "description": "Karaoke evening at Restaurant Sophia which starts at 18:00."
+        },
+        "ro": {
+          "title": "Seară de karaoke la Restaurant Sophia",
+          "description": "Seară de karaoke la Restaurant Sophia care începe la ora 18:00."
+        }
+      },
+      "id": 871,
+      "title": "Seară de karaoke la Restaurant Sophia",
+      "date": "2026-11-29",
+      "time": "18:00",
+      "location": "Restaurant Sophia",
+      "category": "other",
+      "description": "Seară de karaoke la Restaurant Sophia care începe la ora 18:00.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/%f0%9f%8e%a4-seara-de-karaoke-la-restaurant-sophia/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Домашна стендъп комедия",
           "description": "Стендап комедийно шоу в Гроув Алт Сошъл Бар в Констанца."
         },
@@ -683,6 +338,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/cina-29-11-2026-iaki-conference-spa-hotel/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Празнуваме румънски празник с Богдан от Плоещ",
+          "description": "Концертът ще се проведе на 30 ноември от 20:00 часа в Мамая, Румъния."
+        },
+        "en": {
+          "title": "Romanian Holidays with Bogdan from Ploiesti",
+          "description": "The concert Sarbatorim Romaneste with Bogdan from Ploiesti will take place on November 30 at 20:00 in Mamaia, Romania."
+        },
+        "ro": {
+          "title": "Sarbatorim Romaneste cu Bogdan de la Ploiesti",
+          "description": "Concertul Sarbatorim Romaneste cu Bogdan de la Ploiesti va avea loc pe 30 noiembrie la ora 20:00 în Mamaia, România."
+        }
+      },
+      "id": 872,
+      "title": "Sarbatorim Romaneste cu Bogdan de la Ploiesti",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "location": "Bd. Mamaia, 900001 Mamaia, Romania",
+      "category": "concert",
+      "description": "Concertul Sarbatorim Romaneste cu Bogdan de la Ploiesti va avea loc pe 30 noiembrie la ora 20:00 în Mamaia, România.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/sarbatorim-romaneste-cu-bogdan-de-la-ploiesti-pe-30-noiembrie/"
         }
       ]
     },
@@ -898,6 +583,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/serbare-de-mos-craciun-ferma-voicu-agigea/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Черен петък 2026",
+          "description": "Събитието Черен петък ще се проведе на 1 декември 2026 г. в Ирини Хаус."
+        },
+        "en": {
+          "title": "Black Friday 2026",
+          "description": "Black Friday event taking place on December 1st, 2026, at Irini House."
+        },
+        "ro": {
+          "title": "Black Friday 2026",
+          "description": "Black Friday event taking place on December 1st, 2026, at Irini House."
+        }
+      },
+      "id": 873,
+      "title": "Black Friday 2026",
+      "date": "2026-12-01",
+      "time": "00:00",
+      "location": "Irini House",
+      "category": "other",
+      "description": "Black Friday event taking place on December 1st, 2026, at Irini House.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/black-friday-2026/"
         }
       ]
     },
@@ -1204,6 +919,36 @@
     {
       "translations": {
         "bg": {
+          "title": "\"РОДЕН(А)\" | Пърформанс инсталация",
+          "description": "Перформативна инсталация, озаглавена \"РОДЕН(А)\", която ще се проведе в четвъртък, 3 декември от 19:30 в Държавния театър в Констанца."
+        },
+        "en": {
+          "title": "\"BORN(E)\" | Performative installation",
+          "description": "Performative installation entitled \"BORN(E)\" which will take place on Thursday, December 3 at 19:30 in Constanta State Theatre."
+        },
+        "ro": {
+          "title": "„BORN(E)” | Instalație performativă",
+          "description": "Instalație performativă intitulată „BORN(E)” care va avea loc joi, 3 decembrie la 19:30 în Teatrul de Stat Constanța."
+        }
+      },
+      "id": 874,
+      "title": "„BORN(E)” | Instalație performativă",
+      "date": "2026-12-03",
+      "time": "19:30",
+      "location": "Teatrul de Stat Constanța",
+      "category": "other",
+      "description": "Instalație performativă intitulată „BORN(E)” care va avea loc joi, 3 decembrie la 19:30 în Teatrul de Stat Constanța.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/borne-instalatie-performativa/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Пътища с кръстове",
           "description": "АЛТЕРНОСФЕРА представя \"Пътища с кръстове\" в клуб \"Дорс\" на 3 декември 2026 г."
         },
@@ -1228,6 +973,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/alternosfera-drumuri-cu-cruci-3-decembrie-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Тулча: Стенд-ъп комедия с Раду Исак – \"Ценностите се връщат\"",
+          "description": "Стендап комедийно шоу с участието на Раду Исак в Тулча, Румъния. Събитието е озаглавено \"Se întorc valorile\"."
+        },
+        "en": {
+          "title": "Tulcea: Stand-Up Comedy with Radu Isac – \"The values return\"",
+          "description": "Stand-up comedy show featuring Radu Isac in Tulcea, Romania. The event is titled 'Se întorc valorile'."
+        },
+        "ro": {
+          "title": "Tulcea: Stand-Up Comedy cu Radu Isac – “Se întorc valorile”",
+          "description": "Stand-up comedy show featuring Radu Isac in Tulcea, Romania. The event is titled 'Se întorc valorile'."
+        }
+      },
+      "id": 875,
+      "title": "Tulcea: Stand-Up Comedy cu Radu Isac – “Se întorc valorile”",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "location": "STAR Tulcea",
+      "category": "other",
+      "description": "Stand-up comedy show featuring Radu Isac in Tulcea, Romania. The event is titled 'Se întorc valorile'.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/tulcea-stand-up-comedy-cu-radu-isac-se-intorc-valorile/"
         }
       ]
     },
@@ -1444,6 +1219,66 @@
     {
       "translations": {
         "bg": {
+          "title": "Въпроси и отговори за Бхакти Йога – Киртан, философия и веганско меню",
+          "description": "Събитие за йога, киртан, философия и веганско меню, което ще се проведе в ТОТАЛ - Йога и Пилатес Студио на 4 декември 2026 г. от 18:00 часа."
+        },
+        "en": {
+          "title": "Q&A in Bhakti Yoga – Kirtan, Philosophy and Vegan Menu",
+          "description": "An event of yoga, kirtan, philosophy and vegan menu that will take place in TOTAL - Yoga & Pilates Studio on December 4, 2026 at 18:00."
+        },
+        "ro": {
+          "title": "Q&A în Bhakti Yoga – Kirtan, Filosofie și Meniu Vegan",
+          "description": "Un eveniment de yoga, kirtan, filosofie și meniu vegan care va avea loc în TOTAL - Yoga & Pilates Studio pe 4 decembrie 2026 la ora 18:00."
+        }
+      },
+      "id": 876,
+      "title": "Q&A în Bhakti Yoga – Kirtan, Filosofie și Meniu Vegan",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "location": "TOTAL - Yoga & Pilates Studio",
+      "category": "other",
+      "description": "Un eveniment de yoga, kirtan, filosofie și meniu vegan care va avea loc în TOTAL - Yoga & Pilates Studio pe 4 decembrie 2026 la ora 18:00.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/qa-in-bhakti-yoga-kirtan-filosofie-si-meniu-vegan-in-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Изложба на живопис",
+          "description": "Изложба на живопис, озаглавена \"ДУХ И АРХЕТИП\", която ще се проведе в Галерия \"ЕЛПИС\" във фоайето на Театър \"Кълътюл де Мар\" в Констанца, Румъния."
+        },
+        "en": {
+          "title": "SOUL AND ARCHETYPE-Painting exhibition",
+          "description": "Painting exhibition entitled \"SOUL AND ARCHETYPE\" which will take place at the \"ELPIS\" Gallery in the foyer of the \"Căluțul de Mare\" Theatre in Constanta, Romania."
+        },
+        "ro": {
+          "title": "SUFLET ȘI ARHETIP-Expoziție de pictură",
+          "description": "Expoziție de pictură intitulată „SUFLET ȘI ARHETIP” care va avea loc la Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare” în Constanta, România."
+        }
+      },
+      "id": 877,
+      "title": "SUFLET ȘI ARHETIP-Expoziție de pictură",
+      "date": "2026-12-04",
+      "time": "18:30",
+      "location": "Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare”, Aristide Karatzali, nr 16, 900746 Constanta, Romania",
+      "category": "exhibition",
+      "description": "Expoziție de pictură intitulată „SUFLET ȘI ARHETIP” care va avea loc la Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare” în Constanta, România.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/suflet-si-arhetip-expozitie-de-pictura-la-galeria-elpis-din-foaierul-teatrului-calutul-de-mare/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Александър Андриеш и Фринедс/14 години Музика за аутизъм",
           "description": "Александру Андриеш и групата му Frineds изпълняват в Doors Club в музикално събитие за осведоменост за аутизма."
         },
@@ -1568,6 +1403,66 @@
           "source_id": "pronewsdobrich",
           "source_name": "ProNews Dobrich",
           "url": "https://pronewsdobrich.bg/matematicheskiyat-turnir-„ivan-salabashev“-sabira-uchenitsi-v-pmg-v-dobrich-na-5-dekemvri-p733146"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Сватбен панаир Констанца (Дон Корлеоне събития Мамая-близо до хотел Модерен)",
+          "description": "Сватбен панаир, който ще се проведе в Мамая, близо до хотел Модерн, между 5 и 6 декември 2026 г."
+        },
+        "en": {
+          "title": "Constanta Wedding Fair (Don Corleone Events Mamaia-langa Hotel Modern)",
+          "description": "A wedding fair that will take place in Mamaia, near Hotel Modern, between December 5 and 6, 2026."
+        },
+        "ro": {
+          "title": "Târg de Nunți Constanța (Don Corleone Events Mamaia-langa Hotel Modern)",
+          "description": "Un târg de nunti care va avea loc în Mamaia, lângă Hotel Modern, între 5 și 6 decembrie 2026."
+        }
+      },
+      "id": 878,
+      "title": "Târg de Nunți Constanța (Don Corleone Events Mamaia-langa Hotel Modern)",
+      "date": "2026-12-05",
+      "time": "",
+      "location": "Mamaia-langa Hotel Modern",
+      "category": "other",
+      "description": "Un târg de nunti care va avea loc în Mamaia, lângă Hotel Modern, între 5 și 6 decembrie 2026.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/targ-de-nunti-constanta-don-corleone-events-mamaia-langa-hotel-modern/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Събота на приказката",
+          "description": "Приказната събота е събитие, което се провежда на улица „Купеней“ в Констанца, Румъния, и започва в 11:00 часа."
+        },
+        "en": {
+          "title": "Story Saturday",
+          "description": "Story Saturday is an event that takes place in Cumpenei Street in Constanta, Romania, and starts at 11:00."
+        },
+        "ro": {
+          "title": "Sâmbăta de poveste",
+          "description": "Sâmbăta de poveste este o eveniment care are loc în Strada Cumpenei în Constanta, România, și începe la ora 11:00."
+        }
+      },
+      "id": 879,
+      "title": "Sâmbăta de poveste",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "location": "Strada Cumpenei nr.2",
+      "category": "other",
+      "description": "Sâmbăta de poveste este o eveniment care are loc în Strada Cumpenei în Constanta, România, și începe la ora 11:00.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/sambata-de-poveste/"
         }
       ]
     },
@@ -1829,6 +1724,66 @@
     {
       "translations": {
         "bg": {
+          "title": "Есенен упадък | Еуфобия и вакуум на живо в Моторпублик7",
+          "description": "Концерт с участието на групите който ще се проведе в Моторпъб7 в Констанца, Румъния на 5 декември 2026 г."
+        },
+        "en": {
+          "title": "AUTUMN DECAY | EUFOBIA & VÁTHOS LIVE AT THE MOTORPUB7",
+          "description": "A concert featuring the bands Autumn Decay, EUFOBIA, and VÁTHOS taking place at Motorpub7 in Constanta, Romania on December 5th, 2026."
+        },
+        "ro": {
+          "title": "AUTUMN DECAY | EUFOBIA & VÁTHOS LIVE LA MOTORPUB7",
+          "description": "A concert featuring the bands Autumn Decay, EUFOBIA, and VÁTHOS taking place at Motorpub7 in Constanta, Romania on December 5th, 2026."
+        }
+      },
+      "id": 880,
+      "title": "AUTUMN DECAY | EUFOBIA & VÁTHOS LIVE LA MOTORPUB7",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "location": "Motorpub7",
+      "category": "concert",
+      "description": "A concert featuring the bands Autumn Decay, EUFOBIA, and VÁTHOS taking place at Motorpub7 in Constanta, Romania on December 5th, 2026.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/%f0%9f%a4%98-autumn-decay-eufobia-vathos-live-la-motorpub7/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Група Дискотека & Диджей Андреси @двери",
+          "description": "На 5 декември от 9:00 часа в клуб „Доорс“ ще се изяви група „Дискотека“ с диджея Андреси."
+        },
+        "en": {
+          "title": "Disco & Dj Andressy @doors",
+          "description": "Trupa Discoteka performs with DJ Andressy at the Doors Club on December 5th at 9:00 PM."
+        },
+        "ro": {
+          "title": "Trupa Discoteka & Dj Andressy @doors",
+          "description": "Trupa Discoteka performs with DJ Andressy at the Doors Club on December 5th at 9:00 PM."
+        }
+      },
+      "id": 881,
+      "title": "Trupa Discoteka & Dj Andressy @doors",
+      "date": "2026-12-05",
+      "time": "21:00",
+      "location": "Doors Club",
+      "category": "adult_18+",
+      "description": "Trupa Discoteka performs with DJ Andressy at the Doors Club on December 5th at 9:00 PM.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/trupa-discoteka-dj-andressy-doors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Adriano Celentano Tribute Show by Adolfo Sebastiani",
           "description": "A tribute show to the Italian singer Adriano Celentano performed by Adolfo Sebastiani."
         },
@@ -1893,6 +1848,36 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/11/21/nad-100-uchenitsi-uchastvaha-v-turnir-po-leka-atletika-v-silistra"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Работилницата на Дядо Коледа",
+          "description": "Уъркшопът на Дядо Коледа се провежда в Констанца, Румъния на 6 декември от 02:30 часа."
+        },
+        "en": {
+          "title": "Santa's Workshop",
+          "description": "Santa Claus Workshop takes place in Constanta, Romania on December 6th at 02:30."
+        },
+        "ro": {
+          "title": "Atelierul lui Moș Nicolae",
+          "description": "Atelierul lui Moș Nicolae are loc la Constanta, Romania pe 6 decembrie la ore 02:30."
+        }
+      },
+      "id": 882,
+      "title": "Atelierul lui Moș Nicolae",
+      "date": "2026-12-06",
+      "time": "02:30",
+      "location": "Constanta, Romania",
+      "category": "other",
+      "description": "Atelierul lui Moș Nicolae are loc la Constanta, Romania pe 6 decembrie la ore 02:30.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/atelierul-lui-mos-nicolae/"
         }
       ]
     },
@@ -2279,6 +2264,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Коледен благотворителен концерт, 12-то издание",
+          "description": "Този благотворителен концерт, който е в това издание от 12-ти, ще се проведе във вторник, 8 декември от 18:00 часа в Многофункционален образователен младежки център \"Жан Константин\"."
+        },
+        "en": {
+          "title": "Christmas Charity Concert, XII-th edition",
+          "description": "This charity concert, which is in this edition from the 12th, will take place on Tuesday, December 8 at 18:00 in the Multifunctional Educational Center for Youth \"Jean Constantin\"."
+        },
+        "ro": {
+          "title": "Concert Caritabil de Craciun, editia a XII-a",
+          "description": "Acest concert caritabil, care este în această editie de la a 12-a, va avea loc marți, 8 decembrie la ora 18:00 în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”."
+        }
+      },
+      "id": 883,
+      "title": "Concert Caritabil de Craciun, editia a XII-a",
+      "date": "2026-12-08",
+      "time": "18:00",
+      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
+      "category": "concert",
+      "description": "Acest concert caritabil, care este în această editie de la a 12-a, va avea loc marți, 8 decembrie la ora 18:00 în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/concert-caritabil-de-craciun-editia-a-xii-a/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Бохеми",
           "description": "Театърна постановка "
         },
@@ -2518,6 +2533,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/tulcea-stand-up-comedy-cu-mirica-loana-luiza-virgil-ciulin-si-mitran-mai-glumim-si-noi/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Констанца: Стендап комедия със Сергей – \"Направи Олимпийските игри отново велики\"",
+          "description": "Стендап комедиен спектакъл на Сергей на тема \"Да направим Олимпийските игри отново велики\" в зала \"Арлекин край морето\"."
+        },
+        "en": {
+          "title": "Constanța: Stand-up comedy with Serghei – \"Make Olympic Great Again\"",
+          "description": "A stand-up comedy performance by Serghei with the theme \"Make Olympic Great Again\" in the Harlequin by the Sea venue."
+        },
+        "ro": {
+          "title": "Constanța: Stand-up comedy cu Serghei – “Make Olympic Great Again”",
+          "description": "Stand-up comedy performance by Serghei with the theme “Make Olympic Great Again” in the Harlequin by the Sea venue."
+        }
+      },
+      "id": 884,
+      "title": "Constanța: Stand-up comedy cu Serghei – “Make Olympic Great Again”",
+      "date": "2026-12-11",
+      "time": "20:30",
+      "location": "Harlequin by the Sea",
+      "category": "other",
+      "description": "Stand-up comedy performance by Serghei with the theme “Make Olympic Great Again” in the Harlequin by the Sea venue.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-serghei-make-olympic-great-again/"
         }
       ]
     },
@@ -3323,6 +3368,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/%f0%9f%90%b7%e2%9c%a8obiceiuri-de-ignat-%f0%9f%90%b7%e2%9c%a8/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Семинар за тийнейджъри: Диалог, граници и безопасност",
+          "description": "Семинар за тийнейджъри, който се фокусира върху теми като диалог, граници и безопасност, насрочен за 20 декември от 15:00 часа на ул. „Стефан Велики“ 63А в Констанца."
+        },
+        "en": {
+          "title": "Workshop for teenagers: Dialogue, limits and safety",
+          "description": "A workshop for teenagers that focuses on topics such as dialogue, limits and safety, scheduled on December 20 at 15:00 in Stefan cel Mare Street 63A in Constanta."
+        },
+        "ro": {
+          "title": "Atelier pentru adolescenti: Dialog, limite si siguranta",
+          "description": "Un atelier pentru adolescenti care se concentreaza pe teme precum dialog, limite si siguranta, programat in data de 20 decembrie la ora 15:00 in Strada Stefan cel mare 63A din Constanta."
+        }
+      },
+      "id": 885,
+      "title": "Atelier pentru adolescenti: Dialog, limite si siguranta",
+      "date": "2026-12-20",
+      "time": "15:00",
+      "location": "Strada Stefan cel mare 63A Constanta",
+      "category": "other",
+      "description": "Un atelier pentru adolescenti care se concentreaza pe teme precum dialog, limite si siguranta, programat in data de 20 decembrie la ora 15:00 in Strada Stefan cel mare 63A din Constanta.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/atelier-pentru-adolescenti-dialog-limite-si-siguranta/"
         }
       ]
     },
