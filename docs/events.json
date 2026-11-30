@@ -1,231 +1,6 @@
 {
-  "generated_at": "2026-11-29T13:07:51.574443+00:00",
+  "generated_at": "2026-11-30T15:37:11.785377+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "\"Престрелка в О.К. Корал\" (1957, реж. Джон Стърджс)",
-          "description": "Прожекция на филма от 1957 г. \"Сблъсък в О.К. Корал\" на режисьора Джон Стърджс, показан във ВИДЕОДОМ."
-        },
-        "en": {
-          "title": "VIDEODOME | \"GUNFIGHT AT THE O.K. CORRAL\" (1957, r: John Sturges)",
-          "description": "Gunfight at the O.K. Corral is a 1957 film directed by John Sturges."
-        },
-        "ro": {
-          "title": "VIDEODOME | „GUNFIGHT AT THE O.K. CORRAL” (1957, r: John Sturges)",
-          "description": "A screening of the 1957 film 'Gunfight at the O.K. Corral' directed by John Sturges, shown at VIDEODOME."
-        }
-      },
-      "id": 204,
-      "title": "VIDEODOME | „GUNFIGHT AT THE O.K. CORRAL” (1957, r: John Sturges)",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "VIDEODOME",
-      "category": "other",
-      "description": "Un spectacol pentru întreaga familie, în care miticul se împletește cu ludicul, cu absurdul comic și cu muzica inconfundabilă a... (Translation: A show for the whole family, where the myth is completed with the playful, with comic absurdity and with the unmistakable music...)",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/09/29/gunfight-at-the-ok-corral-john-sturges/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/o-insula/"
-        },
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/ida-nilsen-the-funkbots/p1353.html"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/22/the-last-waltz-50-de-ani-the-band/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "ВИШНЕВА ГРАДИНА",
-          "description": "Ежедневният календар на Варна за следващата Nedеля предлага програма за Вишнеева Градина."
-        },
-        "en": {
-          "title": "The Cherry Garden",
-          "description": "The daily calendar of Varna for next Sunday offers a program for the Cherry Garden."
-        },
-        "ro": {
-          "title": "Grădina de cireșe",
-          "description": "Calendarul zilnic al Varnei pentru duminica viitoare oferă un program pentru Grădina Vișei."
-        }
-      },
-      "id": 738,
-      "title": "ВИШНЕВА ГРАДИНА",
-      "date": "2026-11-29",
-      "time": "",
-      "location": "Вишнеева Градина",
-      "category": "other",
-      "description": "Ежедневният календар на Варна за следващата Nedеля предлага програма за Вишнеева Градина.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/vishneva-gradina/p1366.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Чест и Отечество",
-          "description": "Събитие, организирано в Еърсофт Хъб, което ще се проведе на 29 ноември 2026 в 09:00 часа."
-        },
-        "en": {
-          "title": "HONOR AND FATHERLAND",
-          "description": "An event at ACC Airsoft Hub, taking place on November 29, 2026 at 09:00."
-        },
-        "ro": {
-          "title": "HONOR ET PATRIA",
-          "description": "Un eveniment organizat la ACC Airsoft Hub, care are loc la 29 noiembrie 2026 la ora 09:00."
-        }
-      },
-      "id": 852,
-      "title": "HONOR ET PATRIA",
-      "date": "2026-11-29",
-      "time": "09:00",
-      "location": "ACC Airsoft Hub",
-      "category": "other",
-      "description": "Un eveniment organizat la ACC Airsoft Hub, care are loc la 29 noiembrie 2026 la ora 09:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/honor-et-patria/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Къща на Бернарде Алба",
-          "description": "Събитието ще се проведе на 29 ноември от 12:00 ч. в Дома на Бернардей Алба на ул. Йон Лаховари № 2А в Констанца, Румъния."
-        },
-        "en": {
-          "title": "CASA BERNARDEI ALBA",
-          "description": "An event taking place at Casa Bernardei Alba on Strada Ion Lahovari nr. 2A in Constanta, Romania, scheduled for November 29 at 12:00."
-        },
-        "ro": {
-          "title": "CASA BERNARDEI ALBA",
-          "description": "An event taking place at Casa Bernardei Alba on Strada Ion Lahovari nr. 2A in Constanta, Romania, scheduled for November 29 at 12:00."
-        }
-      },
-      "id": 803,
-      "title": "CASA BERNARDEI ALBA",
-      "date": "2026-11-29",
-      "time": "12:00",
-      "location": "Strada Ion Lahovari nr. 2A, 900726 Constanta, Romania",
-      "category": "other",
-      "description": "An event taking place at Casa Bernardei Alba on Strada Ion Lahovari nr. 2A in Constanta, Romania, scheduled for November 29 at 12:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/casa-bernardei-alba-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Емоции. Ароматерапия. Астрология",
-          "description": "Емоции, ароматерапия и астрология се съчетават в събитие, организирано в Култура Вайн Бар."
-        },
-        "en": {
-          "title": "Emotions. aromatherapy. astrology",
-          "description": "Emotions, aromatherapy and astrology combine in an event organized at Kultura Wine Bar."
-        },
-        "ro": {
-          "title": "Emoții. Aromaterapie. Astrologie",
-          "description": "Emoții, aromaterapie și astrologie se combină într-o evenimentă organizată la Kultura Wine Bar."
-        }
-      },
-      "id": 748,
-      "title": "Emoții. Aromaterapie. Astrologie",
-      "date": "2026-11-29",
-      "time": "15:00",
-      "location": "Kultura Wine Bar",
-      "category": "other",
-      "description": "Emoții, aromaterapie și astrologie se combină într-o evenimentă organizată la Kultura Wine Bar.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/emotii-aromaterapie-astrologie/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Караоке вечер в ресторант София",
-          "description": "Караоке вечер в ресторант София, която започва в 18:00 часа."
-        },
-        "en": {
-          "title": "Karaoke evening at Restaurant Sophia",
-          "description": "Karaoke evening at Restaurant Sophia which starts at 18:00."
-        },
-        "ro": {
-          "title": "Seară de karaoke la Restaurant Sophia",
-          "description": "Seară de karaoke la Restaurant Sophia care începe la ora 18:00."
-        }
-      },
-      "id": 871,
-      "title": "Seară de karaoke la Restaurant Sophia",
-      "date": "2026-11-29",
-      "time": "18:00",
-      "location": "Restaurant Sophia",
-      "category": "other",
-      "description": "Seară de karaoke la Restaurant Sophia care începe la ora 18:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%8e%a4-seara-de-karaoke-la-restaurant-sophia/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Домашна стендъп комедия",
-          "description": "Стендап комедийно шоу в Гроув Алт Сошъл Бар в Констанца."
-        },
-        "en": {
-          "title": "Stand-up Comedy",
-          "description": "Stand-up comedy show at Groove Alt Social Bar in Constanța."
-        },
-        "ro": {
-          "title": "Stand-up Comedy de casă",
-          "description": "Stand-up comedy show at Groove Alt Social Bar in Constanța."
-        }
-      },
-      "id": 664,
-      "title": "Stand-up Comedy de casă",
-      "date": "2026-11-29",
-      "time": "20:00",
-      "location": "Groove Alt Social Bar",
-      "category": "other",
-      "description": "Stand-up comedy show at Groove Alt Social Bar in Constanța.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/stand-up-comedy-de-casa-groove-alt-social-bar-constanta/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -268,6 +43,101 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/11/28/osem-uchenitsi-ot-pmg-v-silistra-uchastvaha-v-izlozhbata-izkustvoto-na-poznanieto"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Дружеството на художниците в Добрич открива традиционната си годишна изложба",
+          "description": "Дружеството на художниците в Добрич открива традиционната си годишна изложба."
+        },
+        "en": {
+          "title": "The Society of Artists in Dobrich opens its traditional annual exhibition",
+          "description": "The Society of Artists in Dobrich opens its traditional annual exhibition."
+        },
+        "ro": {
+          "title": "Asociația artiștilor plastici din Dobrich își deschide tradiționala expoziție anuală",
+          "description": "Asociația artiștilor din Dobrich își deschide tradiționala expoziție anuală."
+        }
+      },
+      "id": 886,
+      "title": "Дружеството на художниците в Добрич открива традиционната си годишна изложба",
+      "date": "2026-11-30",
+      "time": "",
+      "location": "Добрич",
+      "category": "exhibition",
+      "description": "Дружеството на художниците в Добрич открива традиционната си годишна изложба.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/druzhestvoto-na-hudozhnitsite-v-dobrich-otkriva-traditsionnata-si-godishna-izlozhba-p733512"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
+          "description": "Празник, вероятно съдържащ представа или представление, състоящ се на понеделник, 30 ноември 2026 година."
+        },
+        "en": {
+          "title": "Lavender Girls",
+          "description": "A holiday, possibly containing a notion or performance, taking place on Monday, November 30, 2026."
+        },
+        "ro": {
+          "title": "Fetele de lavandă",
+          "description": "O sărbătoare care conține probabil o reprezentație sau un spectacol, care are loc luni, 30 noiembrie 2026."
+        }
+      },
+      "id": 888,
+      "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
+      "date": "2026-11-30",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Празник, вероятно съдържащ представа или представление, състоящ се на понеделник, 30 ноември 2026 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/lavandulovi-momicheta/p1373.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "АФТЪР ПАРТИЙН ДИЖЕЙ РУМЪНСКА МУЗИКА",
+          "description": "От 1 декември празнуваме по румънски с музика на живо, традиционна храна и атмосфера на чест, на събитието със Силвиу & Разван Ковачи."
+        },
+        "en": {
+          "title": "Contratimp | After Party DJ Romanian Music @doors",
+          "description": "From December 1st we celebrate in Romanian with live music, traditional food and atmosphere, at the event with Silviu & Răzvan Covaci."
+        },
+        "ro": {
+          "title": "Contratimp | After Party DJ Muzică Românească @doors",
+          "description": "De 1 Decembrie sărbătorim românește cu muzică live, mâncare tradițională și atmosferă pe cinste, la evenimentul cu Silviu & Răzvan Covaci."
+        }
+      },
+      "id": 893,
+      "title": "Contratimp | After Party DJ Muzică Românească @doors",
+      "date": "2026-11-30",
+      "time": "",
+      "location": "Doors",
+      "category": "other",
+      "description": "De 1 Decembrie sărbătorim românește cu muzică live, mâncare tradițională și atmosferă pe cinste, la evenimentul cu Silviu & Răzvan Covaci.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/contratimp-after-party-dj-muzica-romaneasca-at-doors/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/silviu-razvan-covaci-at-doors/"
         }
       ]
     },
@@ -327,7 +197,7 @@
       "time": "19:30",
       "location": "Hotel IAKI, Mamaia, Romania",
       "category": "other",
-      "description": "Cina Sfantul Andrei este o evenimentul programat la Hotel IAKI în Mamaia, România, care va avea loc la 30 noiembrie 2026 la ora 19:30.",
+      "description": "Sfântul Apostol Andrei este sărbătorit pe 30 noiembrie în România, o sărbătoare bisericească națională care se desfășoară între credință și tradiții.",
       "sources": [
         {
           "source_id": "onevent_constanta",
@@ -338,6 +208,16 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/cina-29-11-2026-iaki-conference-spa-hotel/"
+        },
+        {
+          "source_id": "mangalianews_events",
+          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
+          "url": "https://www.mangalianews.ro/2026/11/30/sfantul-apostol-andrei-ocrotitorul-romaniei-30-noiembrie-sarbatoare-bisericeasca-nationala-intre-credinta-si-traditii/"
+        },
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/%f0%9f%90%9f-de-sfantul-andrei-traditia-ne-aduce-la-cherhana-pontica/"
         }
       ]
     },
@@ -589,6 +469,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Вкусът на историята, на Деня на Румъния!",
+          "description": "От 1 декември жителите на Добруджа и туристите са поканени на неповторимо гастрономическо преживяване, организирано в Корбу, в „Ла Колибе – Архаично румънско селище“. Събитието се провежда в рамките на „Деня на Румъния“ и предлага кулинарно пътешествие в древна Добруджа."
+        },
+        "en": {
+          "title": "The taste of history, the Day of Romania!",
+          "description": "From December 1st, Dobrogeans and tourists are invited to a unique gastronomic experience organized in Corbu, at \"La Colibe – Cătun Arhaic Românesc\" The event takes place within the framework of \"Romania Day\" and offers a culinary journey in ancient Dobrogea."
+        },
+        "ro": {
+          "title": "Gustul istoriei, de Ziua României!",
+          "description": "De la 1 Decembrie, dobrogenii și turiștii sunt invitați la o experiență gastronomică inedită organizată în Corbu, la „La Colibe – Cătun Arhaic Românesc”. Evenimentul se desfășoară în cadrul „Ziua României” și oferă o călătorie culinară în Dobrogea antică."
+        }
+      },
+      "id": 891,
+      "title": "Gustul istoriei, de Ziua României!",
+      "date": "2026-12-01",
+      "time": "",
+      "location": "La Colibe – Cătun Arhaic Românesc, Corbu",
+      "category": "other",
+      "description": "De la 1 Decembrie, dobrogenii și turiștii sunt invitați la o experiență gastronomică inedită organizată în Corbu, la „La Colibe – Cătun Arhaic Românesc”. Evenimentul se desfășoară în cadrul „Ziua României” și oferă o călătorie culinară în Dobrogea antică.",
+      "sources": [
+        {
+          "source_id": "mangalianews_events",
+          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
+          "url": "https://www.mangalianews.ro/2026/11/24/gustul-istoriei-de-ziua-romaniei-calatorie-culinara-in-dobrogea-antica-la-corbu/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Черен петък 2026",
           "description": "Събитието Черен петък ще се проведе на 1 декември 2026 г. в Ирини Хаус."
         },
@@ -769,6 +679,41 @@
     {
       "translations": {
         "bg": {
+          "title": "Еволюция на магията",
+          "description": "Еволюцията на магията ще се проведе в Дома на културата на синдикатите в Констанца на неопределена дата, от 19:00 часа."
+        },
+        "en": {
+          "title": "Evolution of Magic",
+          "description": "Evolution of Magic is scheduled to take place at Casa de Cultura a Sindicatelor in Constanta on an unspecified date, starting at 19:00."
+        },
+        "ro": {
+          "title": "Evolution of Magic",
+          "description": "Evolution of Magic is scheduled to take place at Casa de Cultura a Sindicatelor in Constanta on an unspecified date, starting at 19:00."
+        }
+      },
+      "id": 662,
+      "title": "Evolution of Magic",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "location": "Casa de Cultura a Sindicatelor Constanta",
+      "category": "other",
+      "description": "A performative installation titled 'On the Poetics of Touch' is taking place at the State Theatre of Constanta on December 2nd at 7:30 PM.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/evolution-of-magic-2/"
+        },
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/on-the-poetics-of-touch-instalatie-performativa-4/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Да умреш, момиче!",
           "description": "Театралната премиера на спектакъла \"Да умре Буби\" в Дома на културата на синдикатите в Констанца, насрочена за 2 декември 2026 г. от 19:00 часа."
         },
@@ -907,12 +852,72 @@
       "time": "",
       "location": "Constanța",
       "category": "other",
-      "description": "Drumuri cu Cruci explorează războaiele din jurul nostru și în interiorul fiecărei persoane, într-un discurs care se desfășoară pe platforma ALTERNOSFERA.",
+      "description": "Drumuri cu Cruci explorează războaiele care se desfășoară în jurul noastră și în fiecare dintre noi, într-un discurs care include atât războaiele externe, cât și cele interne.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/alternosfera-drumuri-cu-cruci-3-decembrie-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Годишната изложба на Дружеството на художниците в Добрич",
+          "description": "Годишната изложба на Дружеството на художниците в Добрич ще бъде открита на 3 декември."
+        },
+        "en": {
+          "title": "The Annual Exhibition of the Society of Artists in Dobrich",
+          "description": "The annual exhibition of the Society of Artists in Dobrich will be opened on December 3."
+        },
+        "ro": {
+          "title": "Expoziția anuală a Societății artiștilor din Dobrich",
+          "description": "Expoziția anuală a Asociației Artiștilor din Dobrich va fi inaugurată în 3 decembrie."
+        }
+      },
+      "id": 887,
+      "title": "Годишната изложба на Дружеството на художниците в Добрич",
+      "date": "2026-12-03",
+      "time": "",
+      "location": "Добрич",
+      "category": "exhibition",
+      "description": "Годишната изложба на Дружеството на художниците в Добрич ще бъде открита на 3 декември.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/godishnata-izlojba-na-drujestvoto-na-hudojnicite-v-dobrich-shte-byde-otkrita-na-3-dekemvri/118232"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Паралелни истории с Изабел Юпер в главната роля",
+          "description": "Изабел Юпер играе главната роля в спектакъла \"Паралелни истории\", който ще има гала премиера в Букурещ на 3 декември."
+        },
+        "en": {
+          "title": "Parallel stories, with Isabelle Huppert in the lead",
+          "description": "Isabelle Huppert plays the main role in the show \"Parallel Stories\", which will have its gala premiere in Bucharest on December 3."
+        },
+        "ro": {
+          "title": "Povești paralele, cu Isabelle Huppert în rolul principal",
+          "description": "Isabelle Huppert interpretează principalul rol în spectacul „Povești paralele”, care va avea premiera de gală la București pe 3 decembrie."
+        }
+      },
+      "id": 902,
+      "title": "Povești paralele, cu Isabelle Huppert în rolul principal",
+      "date": "2026-12-03",
+      "time": "",
+      "location": "București",
+      "category": "theater",
+      "description": "Isabelle Huppert interpretează principalul rol în spectacul „Povești paralele”, care va avea premiera de gală la București pe 3 decembrie.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/30/povesti-paralele-cu-isabelle-huppert/"
         }
       ]
     },
@@ -1093,6 +1098,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/23/daniel-si-cuptorul-de-foc/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "ДУХ И АРХЕТИП-изложба на живопис в галерия \"ЕЛПИС\" във фоайето на театър \"Морска количка\"",
+          "description": "Изложба на живопис, озаглавена \"ДУХ И АРХЕТИП\" в Галерия \"ЕЛПИС\" във фоайето на Театър \"Морската количка\"."
+        },
+        "en": {
+          "title": "SOUL AND ARCHETYPE-Painting exhibition at the \"ELPIS\" Gallery in the foyer of the \"Căluțul de Mare\" Theatre",
+          "description": "Painting exhibition entitled 'SOUL AND ARCHETYPE' at the \"ELPIS\" Gallery in the foyer of the \"Căluțul de Mare\" Theatre."
+        },
+        "ro": {
+          "title": "SUFLET ȘI ARHETIP-Expoziție de pictură la Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare”",
+          "description": "Expoziție de pictură intitulată 'SUFLET ȘI ARHETIP' la Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare”."
+        }
+      },
+      "id": 894,
+      "title": "SUFLET ȘI ARHETIP-Expoziție de pictură la Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare”",
+      "date": "2026-12-04",
+      "time": "",
+      "location": "Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare”",
+      "category": "exhibition",
+      "description": "Expoziție de pictură intitulată 'SUFLET ȘI ARHETIP' la Galeria „ELPIS” din foaierul Teatrului „Căluțul de Mare”.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/suflet-si-arhetip-expozitie-de-pictura-la-galeria-elpis-din-foaierul-teatrului-calutul-de-mare/"
         }
       ]
     },
@@ -1314,6 +1349,36 @@
     {
       "translations": {
         "bg": {
+          "title": "ВОЛТАЖ/ 14 години Музика за аутизъм",
+          "description": "Труппа Волтай организира благотворителен концерт в подкрепа на кампанията „Музика за аутизъм“ на 4 декември 2026 г. от 8:30 ч."
+        },
+        "en": {
+          "title": "VOLTAJ/ 14 years Music for Autism",
+          "description": "Trupa Voltaj organizes a charity concert to support the Music for Autism campaign on December 4, 2026, starting at 8:30 PM."
+        },
+        "ro": {
+          "title": "VOLTAJ/ 14 ani Music for Autism",
+          "description": "Trupa Voltaj organizes a charity concert to support the Music for Autism campaign on December 4, 2026, starting at 8:30 PM."
+        }
+      },
+      "id": 895,
+      "title": "VOLTAJ/ 14 ani Music for Autism",
+      "date": "2026-12-04",
+      "time": "20:30",
+      "location": "… (venue not specified in text)",
+      "category": "concert",
+      "description": "Trupa Voltaj organizes a charity concert to support the Music for Autism campaign on December 4, 2026, starting at 8:30 PM.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/voltaj-14-ani-music-for-autism/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Семинар за семейни съзвездия",
           "description": "Семинар за семейни съзвездия, който ще се проведе на две различни места в Констанца между 5 и 6 декември 2026 г."
         },
@@ -1433,6 +1498,66 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/targ-de-nunti-constanta-don-corleone-events-mamaia-langa-hotel-modern/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Свидетел на обвинението",
+          "description": "Събитие, вероятно едно изступление или представление, което се проведе на събота, 05/12/2026г. Местото и времето на изступлението не са указани в текста."
+        },
+        "en": {
+          "title": "Prosecution witness",
+          "description": "An event, probably a performance or performance that took place on Saturday, 05/12/2026 The place and time of the performance are not indicated in the text."
+        },
+        "ro": {
+          "title": "Martor al acuzării",
+          "description": "Un eveniment, probabil o prezentare sau un spectacol, care a avut loc sâmbătă, 05/12/2026. Locul și ora spectacolului nu sunt specificate în text."
+        }
+      },
+      "id": 889,
+      "title": "Свидетел на обвинението",
+      "date": "2026-12-05",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Събитие, вероятно едно изступление или представление, което се проведе на събота, 05/12/2026г. Местото и времето на изступлението не са указани в текста.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/svidetel-na-obvinenieto/p1280.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Група Дискотека & Диджей Андреси @двери",
+          "description": "В събота, 5 декември, група Дискотека и диджея Андреси се събират в клуба за танцова вечер."
+        },
+        "en": {
+          "title": "Disco & Dj Andressy @doors",
+          "description": "Saturday, December 5, Trupa Discoteka and Dj Andressy meet at the club for a dance night."
+        },
+        "ro": {
+          "title": "Trupa Discoteka & Dj Andressy @doors",
+          "description": "Sâmbătă 5 decembrie, Trupa Discoteka și Dj Andressy se întâlnesc la club pentru o noapte de dans."
+        }
+      },
+      "id": 897,
+      "title": "Trupa Discoteka & Dj Andressy @doors",
+      "date": "2026-12-05",
+      "time": "",
+      "location": "doors",
+      "category": "other",
+      "description": "Sâmbătă 5 decembrie, Trupa Discoteka și Dj Andressy se întâlnesc la club pentru o noapte de dans.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/trupa-discoteka-dj-andressy-at-doors/"
         }
       ]
     },
@@ -1602,12 +1727,17 @@
       "time": "18:30",
       "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
       "category": "other",
-      "description": "Boema este o eveniment care va avea loc la Colegiul Național de Arte \"Regina Maria\" Constanța pe data de 5 decembrie 2026, la ora 18:30.",
+      "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța organizează un spectacul intitulat „Boema”, o tulburătoare poveste de dragoste.",
       "sources": [
         {
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/boema/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/boema-3/"
         }
       ]
     },
@@ -1653,6 +1783,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/the-evolution-of-magic-3/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/29/teatrul-de-stat-constanta-born-to-touch/"
         }
       ]
     },
@@ -1707,7 +1842,7 @@
       "time": "19:00",
       "location": "Sala Studio BCR a TSC",
       "category": "other",
-      "description": "Matineu de la evenimentul ORLANDO, care va avea loc la Sala Studio BCR a TSC pe 6 decembrie la ora 12:00.",
+      "description": "ORLANDO, un tânăr aristocrat din epoca elisabetană, seducător și neliniștit, porneste într-o călătorie care sfidează timpul și identitatea.",
       "sources": [
         {
           "source_id": "onevent_constanta",
@@ -1718,6 +1853,16 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/orlando-matineu/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/orlando-4/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/orlando-matineu/"
         }
       ]
     },
@@ -2363,6 +2508,51 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-adelina-madalina-florentin-si-gabi-intre-doi-fie-vorba/"
+        },
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/stand-up-si-crowd-work-cu-gherghe-atentie-se-lucreaza-cu-publicul-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Маша и мечока",
+          "description": "Представлението на детския театър \"Маша и Урсула\" в Златното парти, организирано съвместно с детския театър Piciul Julien от Кишинев."
+        },
+        "en": {
+          "title": "Masha and the Bear – Constanta",
+          "description": "The performance of the children's theatre \"Masha and Ursula\" in the Golden Party, organized with the joint participation of the Teatrul pentru copii Piciul Julien from Chișinău."
+        },
+        "ro": {
+          "title": "Masha si Ursul – Constanta",
+          "description": "Представа на театър за деца „Маша и Урсъл“ в Golden Party, организирана със съвместно участие на Teatrul за деца Piciul Julien из Chișinău."
+        }
+      },
+      "id": 184,
+      "title": "Masha si Ursul – Constanta",
+      "date": "2026-12-11",
+      "time": "",
+      "location": "Golden Party",
+      "category": "theater",
+      "description": "Un proiect cultural care explorează populația Carlo Collodi și păpușa din perspectiva pop art, celebrând 200 de ani de la nașterea personajului Pinocchio.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/masha-si-ursul-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/24/carlo-collodi-200-ani-pinocchio/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/29/oklou-si-rob-coloana-sonora-in-waves/"
         }
       ]
     },
@@ -2443,6 +2633,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/petrecerea-de-craciun-la-tom-%f0%9f%aa%a9%f0%9f%8e%84/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "КОЛЕДЕН КОНЦЕРТ НА ПРЕДСТАВИТЕЛНИЯ ДУХОВ ОРКЕСТЪР НА ВОЕННОМОРСКИТЕ СИЛИ",
+          "description": "Коледен концерт на представителния духов оркестър на военноморските сили ще се проведе на петък, 11 декември 2026 година."
+        },
+        "en": {
+          "title": "CHRISTMAS CONCERT OF THE REPRESENTATIVE SOUL ORCHESTRA OF THE BULGARIAN NAVY",
+          "description": "Christmas concert of the representative wind orchestra of the naval forces will be held on Friday, December 11, 2026."
+        },
+        "ro": {
+          "title": "Concertul de Crăciun al Orchestrei Reprezentative Spirituale a Forțelor Navale",
+          "description": "Concertul de Crăciun al Orchestrei Reprezentative de Suflători a Forțelor Navale va avea loc vineri, 11 decembrie 2026."
+        }
+      },
+      "id": 890,
+      "title": "КОЛЕДЕН КОНЦЕРТ НА ПРЕДСТАВИТЕЛНИЯ ДУХОВ ОРКЕСТЪР НА ВОЕННОМОРСКИТЕ СИЛИ",
+      "date": "2026-12-11",
+      "time": "",
+      "location": "Представителен духов оркестър на военноморските сили",
+      "category": "concert",
+      "description": "Коледен концерт на представителния духов оркестър на военноморските сили ще се проведе на петък, 11 декември 2026 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/koleden-kontsert-na-predstavitelniya-duhov-orkesta/p1374.html"
         }
       ]
     },
@@ -3278,6 +3498,26 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/recital-de-ziua-nationala-a-romaniei/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/secretul-lui-mos-craciun-by-qfeel-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/secretul-lui-mos-craciun-ora-13-by-qfeel-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/spargatorul-de-nuci-turneu-national-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/concert-aura-sova-club-phoenix-constanta/"
         }
       ]
     },
@@ -3768,6 +4008,11 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/regal-vienez-concert-extraordinar-de-craciun-constanta-ora-1700/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/targ-caritabil-daruim-si-ajungem-mari/"
         }
       ]
     },
@@ -4728,41 +4973,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/27/horror-game-awards-2026-rezultatele/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Маша и мечока",
-          "description": "Представлението на детския театър \"Маша и Урсула\" в Златното парти, организирано съвместно с детския театър Piciul Julien от Кишинев."
-        },
-        "en": {
-          "title": "Masha and the Bear – Constanta",
-          "description": "The performance of the children's theatre \"Masha and Ursula\" in the Golden Party, organized with the joint participation of the Teatrul pentru copii Piciul Julien from Chișinău."
-        },
-        "ro": {
-          "title": "Masha si Ursul – Constanta",
-          "description": "Представа на театър за деца „Маша и Урсъл“ в Golden Party, организирана със съвместно участие на Teatrul за деца Piciul Julien из Chișinău."
-        }
-      },
-      "id": 184,
-      "title": "Masha si Ursul – Constanta",
-      "date": "",
-      "time": "",
-      "location": "Golden Party",
-      "category": "theater",
-      "description": "Un proiect cultural care explorează populația Carlo Collodi și păpușa din perspectiva pop art, celebrând 200 de ani de la nașterea personajului Pinocchio.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/masha-si-ursul-constanta/"
         },
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/24/carlo-collodi-200-ani-pinocchio/"
+          "url": "https://zilesinopti.ro/2026/11/29/halo-25-de-ani-jocuri-video/"
         }
       ]
     },
@@ -4893,6 +5108,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/20/pumpkin-spice-nails-manichiura-toamnei/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/30/simon-oslender-on-a-roll-live/"
         }
       ]
     },
@@ -8319,6 +8539,186 @@
     {
       "translations": {
         "bg": {
+          "title": "Пепеляшка- от Констанца",
+          "description": "Пепеляшка е очарователна приказка за деца на възраст от 2 до 12 години, с продължителност 60 минути, изпълнена от театрална трупа Кюфиъл."
+        },
+        "en": {
+          "title": "Cinderella- by Qfeel Constanta",
+          "description": "Cenușăreasa is a charming story for children aged 2-12, lasting 60 minutes, performed by the Qfeel theater troupe."
+        },
+        "ro": {
+          "title": "Cenușăreasa- by Qfeel Constanta",
+          "description": "Cenușăreasa is a charming story for children aged 2-12, lasting 60 minutes, performed by the Qfeel theater troupe."
+        }
+      },
+      "id": 896,
+      "title": "Cenușăreasa- by Qfeel Constanta",
+      "date": "",
+      "time": "",
+      "location": "Trupa de Teatru Qfeel",
+      "category": "theater",
+      "description": "Cenușăreasa is a charming story for children aged 2-12, lasting 60 minutes, performed by the Qfeel theater troupe.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/cenusareasa-by-qfeel-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Пинокио по Карло Колоди",
+          "description": "Пинокио, една злобна кукла, се среща със своите герои, включително добрия баща Джепето и Мъдрия щурец, базирани на историята на Карло Колоди."
+        },
+        "en": {
+          "title": "PINOCCHIO, after Carlo Collodi",
+          "description": "Pinocchio, a mischievous puppet, meets his characters, including the good father Gepetto and the wise cricket, based on the story by Carlo Collodi."
+        },
+        "ro": {
+          "title": "PINOCCHIO, după Carlo Collodi",
+          "description": "Pinocchio, o marionetă năzdrăvană, se întâlneste cu personajele sale, inclusiv bunul tată Gepetto și Greierele cel înțelept, bazat pe povestea Carlo Collodi."
+        }
+      },
+      "id": 898,
+      "title": "PINOCCHIO, după Carlo Collodi",
+      "date": "",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Pinocchio, o marionetă năzdrăvană, se întâlneste cu personajele sale, inclusiv bunul tată Gepetto și Greierele cel înțelept, bazat pe povestea Carlo Collodi.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/pinocchio-dupa-carlo-collodi/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Лешникотрошачката",
+          "description": "Лешникотрошачката е природно събитие през нощта, което се провежда в Дома на културата на профсъюзите в Констанца."
+        },
+        "en": {
+          "title": "The Nutcracker",
+          "description": "The Nutcracker is a nature event at night that takes place at the House of Culture of the Trade Unions in Constanta."
+        },
+        "ro": {
+          "title": "Spărgătorul de nuci",
+          "description": "Spărgătorul de nuci este o evenimentă de natură noaptea care are loc la Casa de Cultură a Sindicatelor din Constanţa."
+        }
+      },
+      "id": 899,
+      "title": "Spărgătorul de nuci",
+      "date": "",
+      "time": "",
+      "location": "Casa de Cultură a Sindicatelor Constanţa",
+      "category": "other",
+      "description": "Spărgătorul de nuci este o evenimentă de natură noaptea care are loc la Casa de Cultură a Sindicatelor din Constanţa.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/spargatorul-de-nuci-constanta-2/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Фуего носи духа на Коледа на сцената в националното турне \"Гласът на коледната песен\"",
+          "description": "Фуего носи духа на Коледа в националния тур \"Гласът на коледната песен\"."
+        },
+        "en": {
+          "title": "Fuego brings the spirit of Christmas on stage in the national tour \"Glas de colinda\"",
+          "description": "Fuego brings the spirit of Christmas to the national \"Carol Voice\" tour."
+        },
+        "ro": {
+          "title": "Fuego aduce spiritul Crăciunului pe scenă în cadrul turneului național „Glas de colindă”",
+          "description": "Fuego aduce spiritul Crăciunului în cadrul turneului național „Glas de colindă”."
+        }
+      },
+      "id": 900,
+      "title": "Fuego aduce spiritul Crăciunului pe scenă în cadrul turneului național „Glas de colindă”",
+      "date": "",
+      "time": "",
+      "location": "scena turneului național",
+      "category": "other",
+      "description": "Fuego aduce spiritul Crăciunului în cadrul turneului național „Glas de colindă”.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/30/fuego-aduce-spiritul-craciunului/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледният панаир на МАССА откри празничния сезон край Солницата в Турда",
+          "description": "Коледният панаир на ИССА откри празничния сезон близо до Солницата в Турда, предлагайки коледно изживяване за жителите и посетителите на района."
+        },
+        "en": {
+          "title": "ISSA Christmas Fair opened the holiday season near Turda Salina",
+          "description": "ISSA Christmas Fair opened the holiday season near Turda Salina, offering a Christmas experience for residents and visitors in the area."
+        },
+        "ro": {
+          "title": "ISSA Christmas Fair a deschis sezonul de sărbători lângă Salina Turda",
+          "description": "ISSA Christmas Fair a deschis sezonul de sărbători în apropiere de Salina Turda, oferind o experiență de crăciun pentru locuitorii și vizitatorii din zona."
+        }
+      },
+      "id": 901,
+      "title": "ISSA Christmas Fair a deschis sezonul de sărbători lângă Salina Turda",
+      "date": "",
+      "time": "",
+      "location": "lângă Salina Turda",
+      "category": "festival",
+      "description": "ISSA Christmas Fair a deschis sezonul de sărbători în apropiere de Salina Turda, oferind o experiență de crăciun pentru locuitorii și vizitatorii din zona.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/30/issa-christmas-fair-sezonul-de-sarbatori/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "\"ДЮНА\", анатомията на едно изкачване, в три действия",
+          "description": "Премиера на филмовата трилогия \"ДЮНА\" в три действия."
+        },
+        "en": {
+          "title": "\"DUNE\", the anatomy of an ascent, in three acts",
+          "description": "Premiere of the film trilogy \"DUNE\" in three acts."
+        },
+        "ro": {
+          "title": "„DUNE”, anatomia unei ascensiuni, în trei acte",
+          "description": "Premiera trilogiei cinematografice „DUNE” în trei acte."
+        }
+      },
+      "id": 903,
+      "title": "„DUNE”, anatomia unei ascensiuni, în trei acte",
+      "date": "",
+      "time": "",
+      "location": "Cinema",
+      "category": "other",
+      "description": "Premiera trilogiei cinematografice „DUNE” în trei acte.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/30/dune-partea-3-premiera-trilogie-cinema/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Ние отваряме сладолед",
           "description": "Сладоледът се отваря на адрес Принципала 123, община Сарикиой, Тулча, на церемония, насрочена за 09:00 часа."
         },
@@ -8564,36 +8964,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Еволюция на магията",
-          "description": "Еволюцията на магията ще се проведе в Дома на културата на синдикатите в Констанца на неопределена дата, от 19:00 часа."
-        },
-        "en": {
-          "title": "Evolution of Magic",
-          "description": "Evolution of Magic is scheduled to take place at Casa de Cultura a Sindicatelor in Constanta on an unspecified date, starting at 19:00."
-        },
-        "ro": {
-          "title": "Evolution of Magic",
-          "description": "Evolution of Magic is scheduled to take place at Casa de Cultura a Sindicatelor in Constanta on an unspecified date, starting at 19:00."
-        }
-      },
-      "id": 662,
-      "title": "Evolution of Magic",
-      "date": "",
-      "time": "19:00",
-      "location": "Casa de Cultura a Sindicatelor Constanta",
-      "category": "other",
-      "description": "Evolution of Magic is scheduled to take place at Casa de Cultura a Sindicatelor in Constanta on an unspecified date, starting at 19:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/evolution-of-magic-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "В гръцката механа на Елени Бд Томис 129 се оставя сек.",
           "description": "Събитие в гръцката механа на Елени на улица Томис 129, което се провежда в петък от 19:00 часа."
         },
@@ -8718,6 +9088,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/%f0%9f%a4%98-nocturnal-eternity-mental-district-live-la-motorpub7/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Констанца: Стендап комедия с Йоана Стате и Джордж Танасе",
+          "description": "Стендап комедийно шоу с участието на Йоана Стате и Джордж Танасе в Арлекин край морето."
+        },
+        "en": {
+          "title": "Constanța: Stand-Up Comedy with Ioana State and George Tănase",
+          "description": "Stand-up comedy show featuring Ioana State and George Tănase at Harlequin by the Sea."
+        },
+        "ro": {
+          "title": "Constanța: Stand-Up Comedy cu Ioana State și George Tănase",
+          "description": "Stand-up comedy show featuring Ioana State and George Tănase at Harlequin by the Sea."
+        }
+      },
+      "id": 892,
+      "title": "Constanța: Stand-Up Comedy cu Ioana State și George Tănase",
+      "date": "",
+      "time": "20:00",
+      "location": "Harlequin by the Sea",
+      "category": "other",
+      "description": "Stand-up comedy show featuring Ioana State and George Tănase at Harlequin by the Sea.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-ioana-state-si-george-tanase/"
         }
       ]
     },
