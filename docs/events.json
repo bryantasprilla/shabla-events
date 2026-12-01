@@ -1,256 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:37:11.785377+00:00",
+  "generated_at": "2026-12-01T22:35:41.855037+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "ЦИГУЛАРКАТА НА БОГА",
-          "description": "Цигуларката на Бога е планирана за понеделник, 30/11/2026."
-        },
-        "en": {
-          "title": "The Violin of God",
-          "description": "The Violinist of God is scheduled for Monday, 30/11/2026."
-        },
-        "ro": {
-          "title": "Vioara lui Dumnezeu",
-          "description": "Vioara lui Dumnezeu este programată pentru luni, 30/11/2026."
-        }
-      },
-      "id": 638,
-      "title": "ЦИГУЛАРКАТА НА БОГА",
-      "date": "2026-11-30",
-      "time": "",
-      "location": "Силистра",
-      "category": "other",
-      "description": "Осем ученици от ПМГ (Политехническото училище в Силистра) участваха в изложбата „Изкуството на познанието“. ",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/tsigularkata-na-boga/p1351.html"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/11/17/multimedijna-izlozhba-za-hrama-na-kibela-shte-bade-otkrita-v-silistra"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/11/16/izlozhba-na-akvareli-na-stefan-penchev-e-predstavena-v-silistra"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/11/28/osem-uchenitsi-ot-pmg-v-silistra-uchastvaha-v-izlozhbata-izkustvoto-na-poznanieto"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Дружеството на художниците в Добрич открива традиционната си годишна изложба",
-          "description": "Дружеството на художниците в Добрич открива традиционната си годишна изложба."
-        },
-        "en": {
-          "title": "The Society of Artists in Dobrich opens its traditional annual exhibition",
-          "description": "The Society of Artists in Dobrich opens its traditional annual exhibition."
-        },
-        "ro": {
-          "title": "Asociația artiștilor plastici din Dobrich își deschide tradiționala expoziție anuală",
-          "description": "Asociația artiștilor din Dobrich își deschide tradiționala expoziție anuală."
-        }
-      },
-      "id": 886,
-      "title": "Дружеството на художниците в Добрич открива традиционната си годишна изложба",
-      "date": "2026-11-30",
-      "time": "",
-      "location": "Добрич",
-      "category": "exhibition",
-      "description": "Дружеството на художниците в Добрич открива традиционната си годишна изложба.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/druzhestvoto-na-hudozhnitsite-v-dobrich-otkriva-traditsionnata-si-godishna-izlozhba-p733512"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
-          "description": "Празник, вероятно съдържащ представа или представление, състоящ се на понеделник, 30 ноември 2026 година."
-        },
-        "en": {
-          "title": "Lavender Girls",
-          "description": "A holiday, possibly containing a notion or performance, taking place on Monday, November 30, 2026."
-        },
-        "ro": {
-          "title": "Fetele de lavandă",
-          "description": "O sărbătoare care conține probabil o reprezentație sau un spectacol, care are loc luni, 30 noiembrie 2026."
-        }
-      },
-      "id": 888,
-      "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
-      "date": "2026-11-30",
-      "time": "",
-      "location": "",
-      "category": "other",
-      "description": "Празник, вероятно съдържащ представа или представление, състоящ се на понеделник, 30 ноември 2026 година.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/lavandulovi-momicheta/p1373.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "АФТЪР ПАРТИЙН ДИЖЕЙ РУМЪНСКА МУЗИКА",
-          "description": "От 1 декември празнуваме по румънски с музика на живо, традиционна храна и атмосфера на чест, на събитието със Силвиу & Разван Ковачи."
-        },
-        "en": {
-          "title": "Contratimp | After Party DJ Romanian Music @doors",
-          "description": "From December 1st we celebrate in Romanian with live music, traditional food and atmosphere, at the event with Silviu & Răzvan Covaci."
-        },
-        "ro": {
-          "title": "Contratimp | After Party DJ Muzică Românească @doors",
-          "description": "De 1 Decembrie sărbătorim românește cu muzică live, mâncare tradițională și atmosferă pe cinste, la evenimentul cu Silviu & Răzvan Covaci."
-        }
-      },
-      "id": 893,
-      "title": "Contratimp | After Party DJ Muzică Românească @doors",
-      "date": "2026-11-30",
-      "time": "",
-      "location": "Doors",
-      "category": "other",
-      "description": "De 1 Decembrie sărbătorim românește cu muzică live, mâncare tradițională și atmosferă pe cinste, la evenimentul cu Silviu & Răzvan Covaci.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/contratimp-after-party-dj-muzica-romaneasca-at-doors/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/silviu-razvan-covaci-at-doors/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Благотворителен концерт събра 2010 евро за „Чудната градина“ в Добрич",
-          "description": "Благотворителен концерт събрал 2010 евро за благотворителна кампания „Чудната градина“ в Добрич."
-        },
-        "en": {
-          "title": "Charity concert raised 2010 euros for \"The Wonderful Garden\" in Dobrich",
-          "description": "A charity concert raised 2010 euros for the charity campaign \"The Wonderful Garden\" in Dobrich."
-        },
-        "ro": {
-          "title": "Un concert de caritate a strâns 2010 de euro pentru \"Grădina minunată\" din Dobrici",
-          "description": "Un concert caritabil a strâns 2010 de euro pentru campania caritabilă \"Grădina minunată\" din Dobrich."
-        }
-      },
-      "id": 547,
-      "title": "Благотворителен концерт събра 2010 евро за „Чудната градина“ в Добрич",
-      "date": "2026-11-30",
-      "time": "13:50",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "Благотворителен концерт събрал 2010 евро за благотворителна кампания „Чудната градина“ в Добрич.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/blagotvoritelen-kontsert-sabra-2010-evro-za-„chudnata-gradina“-v-dobrich-p732482"
-        },
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/mladejki-grupi-iznasqt-dnes-koncert-sybirat-sredstva-za-zoocentyra-v-dobrich/117487"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Вечеря на Свети Андрей",
-          "description": "Вечеря Свети Андрей е събитие, планирано в хотел ИАКИ в Мамая, Румъния, което ще се проведе на 30 ноември 2026 г. от 19:30 часа."
-        },
-        "en": {
-          "title": "Dinner of St. Andrew",
-          "description": "Dinner St. Andrew is an event scheduled at Hotel IAKI in Mamaia, Romania, that will take place on November 30, 2026 at 19:30."
-        },
-        "ro": {
-          "title": "Cina Sfantul Andrei",
-          "description": "Cina Sfantul Andrei este o evenimentul programat la Hotel IAKI în Mamaia, România, care va avea loc la 30 noiembrie 2026 la ora 19:30."
-        }
-      },
-      "id": 711,
-      "title": "Cina Sfantul Andrei",
-      "date": "2026-11-30",
-      "time": "19:30",
-      "location": "Hotel IAKI, Mamaia, Romania",
-      "category": "other",
-      "description": "Sfântul Apostol Andrei este sărbătorit pe 30 noiembrie în România, o sărbătoare bisericească națională care se desfășoară între credință și tradiții.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cina-sfantul-andrei-30-11-2026-iaki-conference-spa-hotel/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cina-29-11-2026-iaki-conference-spa-hotel/"
-        },
-        {
-          "source_id": "mangalianews_events",
-          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
-          "url": "https://www.mangalianews.ro/2026/11/30/sfantul-apostol-andrei-ocrotitorul-romaniei-30-noiembrie-sarbatoare-bisericeasca-nationala-intre-credinta-si-traditii/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%90%9f-de-sfantul-andrei-traditia-ne-aduce-la-cherhana-pontica/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Празнуваме румънски празник с Богдан от Плоещ",
-          "description": "Концертът ще се проведе на 30 ноември от 20:00 часа в Мамая, Румъния."
-        },
-        "en": {
-          "title": "Romanian Holidays with Bogdan from Ploiesti",
-          "description": "The concert Sarbatorim Romaneste with Bogdan from Ploiesti will take place on November 30 at 20:00 in Mamaia, Romania."
-        },
-        "ro": {
-          "title": "Sarbatorim Romaneste cu Bogdan de la Ploiesti",
-          "description": "Concertul Sarbatorim Romaneste cu Bogdan de la Ploiesti va avea loc pe 30 noiembrie la ora 20:00 în Mamaia, România."
-        }
-      },
-      "id": 872,
-      "title": "Sarbatorim Romaneste cu Bogdan de la Ploiesti",
-      "date": "2026-11-30",
-      "time": "20:00",
-      "location": "Bd. Mamaia, 900001 Mamaia, Romania",
-      "category": "concert",
-      "description": "Concertul Sarbatorim Romaneste cu Bogdan de la Ploiesti va avea loc pe 30 noiembrie la ora 20:00 în Mamaia, România.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/sarbatorim-romaneste-cu-bogdan-de-la-ploiesti-pe-30-noiembrie/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -433,6 +183,11 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/11/24/monospektakalat-karvavi-petna-gostuva-v-tutrakan-na-1-dekemvri"
+        },
+        {
+          "source_id": "portal_silistra",
+          "source_name": "Portal Silistra",
+          "url": "https://www.portal-silistra.eu/news/20604"
         }
       ]
     },
@@ -523,6 +278,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/black-friday-2026/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Детско тържество и Дядо Коледа за запалването на коледната елха в Добрич",
+          "description": "Детско тържество и представа с Дядо Коледа за запалването на коледната елха в град Добрич, запланирано за 01.12.2026 г. във времето 17:51."
+        },
+        "en": {
+          "title": "Children's celebration and Santa Claus for the lighting of the Christmas tree in Dobrich",
+          "description": "Children's celebration and presentation with Santa Claus for the lighting of the Christmas tree in the city of Dobrich, scheduled for 01.12.2026 at 17:51."
+        },
+        "ro": {
+          "title": "Sărbătoarea copiilor și Moș Crăciun pentru aprinderea pomului de Crăciun în Dobrich",
+          "description": "Sărbătoarea copiilor și imaginea cu Moș Crăciun pentru aprinderea pomului de Crăciun în orașul Dobrich, programată pentru 01.12.2026 la ora 17:51."
+        }
+      },
+      "id": 904,
+      "title": "Детско тържество и Дядо Коледа за запалването на коледната елха в Добрич",
+      "date": "2026-12-01",
+      "time": "17:51",
+      "location": "Добрич",
+      "category": "other",
+      "description": "Детско тържество и представа с Дядо Коледа за запалването на коледната елха в град Добрич, запланирано за 01.12.2026 г. във времето 17:51.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/detsko-tyrjestvo-i-dqdo-koleda-za-zapalvaneto-na-kolednata-elha-v-dobrich/118259"
         }
       ]
     },
@@ -1218,6 +1003,11 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/atelier-creativ-de-arhitectura-pentru-copii-orasul-meu%f0%9f%8f%a1%f0%9f%8f%98%ef%b8%8f/"
+        },
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/o-casuta-pentru-mos-nicolae/"
         }
       ]
     },
@@ -1564,6 +1354,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Обучение за преподаватели по езикова грамотност",
+          "description": "Обучение за учители, организирано от литературния носител в Гимназия № 18 \"Жан Барт\" в Констанца."
+        },
+        "en": {
+          "title": "With literacy at hand – training for teachers",
+          "description": "Training for teachers organized by the carrier literature at the High School No. 18 \"Jean Bart\" in Constanta."
+        },
+        "ro": {
+          "title": "Cu literația la purtător – antrenament pentru profesori",
+          "description": "Antrenament pentru profesori organizat de către literatura la purtător la școala Gimnazială nr. 18 „Jean Bart” din Constanța."
+        }
+      },
+      "id": 911,
+      "title": "Cu literația la purtător – antrenament pentru profesori",
+      "date": "2026-12-05",
+      "time": "09:00",
+      "location": "Şcoala Gimnazială nr. 18 „Jean Bart” Constanţa",
+      "category": "municipal",
+      "description": "Antrenament pentru profesori organizat de către literatura la purtător la școala Gimnazială nr. 18 „Jean Bart” din Constanța.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/cu-literatia-la-purtator-antrenament-pentru-profesori/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Събота на приказката",
           "description": "Приказната събота е събитие, което се провежда на улица „Купеней“ в Констанца, Румъния, и започва в 11:00 часа."
         },
@@ -1588,6 +1408,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/sambata-de-poveste/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Панаир на добрите дела",
+          "description": "Панаирът на добрите дела се провежда в детска градина на 5 декември 2026 г. от 11:00 часа."
+        },
+        "en": {
+          "title": "Fair of Good Deeds",
+          "description": "The Fair of Good Deeds takes place at Start-Kids Kindergarten on December 5, 2026 at 11:00."
+        },
+        "ro": {
+          "title": "Târgul Faptelor Bune",
+          "description": "Târgul Faptelor Bune are loc la Gradinita Start-Kids pe 5 decembrie 2026 la 11:00."
+        }
+      },
+      "id": 912,
+      "title": "Târgul Faptelor Bune",
+      "date": "2026-12-05",
+      "time": "11:00",
+      "location": "Gradinita Start-Kids",
+      "category": "other",
+      "description": "Târgul Faptelor Bune are loc la Gradinita Start-Kids pe 5 decembrie 2026 la 11:00.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/targul-faptelor-bune/"
         }
       ]
     },
@@ -1788,6 +1638,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/29/teatrul-de-stat-constanta-born-to-touch/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/01/christian-eberhard-si-oana-o-noua-piesa/"
         }
       ]
     },
@@ -1999,6 +1854,41 @@
     {
       "translations": {
         "bg": {
+          "title": "Огнище, песен и есен във Вранино",
+          "description": "В село Вранино се проведе есенен празник, който събрал жители и гости на селото в атмосфера на топлота и споделеност. Празненството също посветено е на Деня на християнското семейство и включва изпълнения от групи за автентичен фолклор и народно пеене."
+        },
+        "en": {
+          "title": "Fireplace, song and autumn in Vranino",
+          "description": "In the village of Vranino an autumn celebration was held, which gathered residents and guests of the village in an atmosphere of warmth and sharing.The celebration is also dedicated to the Day of the Christian Family and includes performances by groups for authentic folklore and folk singing."
+        },
+        "ro": {
+          "title": "Vatra, cântec și toamnă în Vranino",
+          "description": "În satul Vranino a avut loc o sărbătoare de toamnă, care a reunit locuitorii și oaspeții satului într-o atmosferă de căldură și împărtășire. Sărbătoarea este dedicată și Zilei familiei creștine și include spectacole ale grupurilor de folclor autentic și cântece populare."
+        }
+      },
+      "id": 829,
+      "title": "Огнище, песен и есен във Вранино",
+      "date": "2026-12-06",
+      "time": "",
+      "location": "село Вранино",
+      "category": "other",
+      "description": "В село Вранино се проведе есенен празник, който събрал жители и гости на селото в атмосфера на топлота и споделеност. Празненството също посветено е на Деня на християнското семейство и включва изпълнения от групи за автентичен фолклор и народно пеене.",
+      "sources": [
+        {
+          "source_id": "kavarna_municipality",
+          "source_name": "Kavarna.bg — Novini/Aktualno/Sabitiya",
+          "url": "https://www.kavarna.bg/novini-aktualno-sybitiya/5686-ognise-pesen-i-esen-v-v-vranino-praznik-na-tradiciite-i-obicaite-ot-minaloto"
+        },
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/i-greyna-nashata-elha/p1375.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Работилницата на Дядо Коледа",
           "description": "Уъркшопът на Дядо Коледа се провежда в Констанца, Румъния на 6 декември от 02:30 часа."
         },
@@ -2149,6 +2039,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Концерт \"Възкръсваме, възкръсваме\"",
+          "description": "На 6 декември от 16:00 ч. на ул. \"Константей\" 155, Комуна Купъна, Констанца ще се състои концерт под надслов \"Колиндам, колиндам, колиндам\"."
+        },
+        "en": {
+          "title": "Concert \"Colindăm, colind, colind\"",
+          "description": "A concert titled 'Colindăm, colind, colind' is scheduled to take place on December 6th at 16:00 at Str. Constanței 155, Comuna Cumpăna, Constanța."
+        },
+        "ro": {
+          "title": "Concert “Colindăm, colind, colind”",
+          "description": "A concert titled 'Colindăm, colind, colind' is scheduled to take place on December 6th at 16:00 at Str. Constanței 155, Comuna Cumpăna, Constanța."
+        }
+      },
+      "id": 913,
+      "title": "Concert “Colindăm, colind, colind”",
+      "date": "2026-12-06",
+      "time": "16:00",
+      "location": "Str. Constanței 155, Comuna Cumpăna, Constanța",
+      "category": "concert",
+      "description": "A concert titled 'Colindăm, colind, colind' is scheduled to take place on December 6th at 16:00 at Str. Constanței 155, Comuna Cumpăna, Constanța.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/concert-colindam-colind-colind/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Поставете монета: Уличен боец се завръща",
           "description": "Филмова премиера на филма \"Уличен боец\"."
         },
@@ -2208,6 +2128,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/concert-aura-sova-club-phoenix-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Безплатен скрининг за риск от туберкулоза",
+          "description": "Безплатен скрининг за риск от туберкулоза ще се проведе в Добрич от 7 до 11 декември."
+        },
+        "en": {
+          "title": "Free screening for tuberculosis risk",
+          "description": "Free screening for tuberculosis risk will be held in Dobrich from 7 to 11 December."
+        },
+        "ro": {
+          "title": "Screening gratuit pentru riscul de tuberculoză",
+          "description": "Un screening gratuit pentru riscul tuberculozei va avea loc la Dobrich în perioada 7-11 decembrie."
+        }
+      },
+      "id": 905,
+      "title": "Безплатен скрининг за риск от туберкулоза",
+      "date": "2026-12-07",
+      "time": "",
+      "location": "Добрич",
+      "category": "municipal",
+      "description": "Безплатен скрининг за риск от туберкулоза ще се проведе в Добрич от 7 до 11 декември.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/bezplaten-skrining-za-risk-ot-tuberkuloza-shte-se-provede-v-dobrich-ot-7-do-11-dekemvri/118243"
         }
       ]
     },
@@ -2463,6 +2413,36 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/bohemi-opera/p133.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Устойчива тайна на Дядо Коледа. Изложба \"Моите творчески стъпки\" на ръчно изработени творения",
+          "description": "Изложба на ръчно изработени творби, организирана в рамките на събитието устойчиво."
+        },
+        "en": {
+          "title": "Secret Santa sustainable. My Creative Steps exhibition of handmade creations",
+          "description": "Exhibition of handmade creations organized within the Secret Santa sustainable event."
+        },
+        "ro": {
+          "title": "Secret Santa sustenabil. Expoziție My Creative Steps de creații handmade",
+          "description": "Expoziție de creații handmade organizată în cadrul evenimentului Secret Santa sustenabil."
+        }
+      },
+      "id": 914,
+      "title": "Secret Santa sustenabil. Expoziție My Creative Steps de creații handmade",
+      "date": "2026-12-10",
+      "time": "",
+      "location": "Materium Coffee&More, Constanța, Blvd. Tomis, nr.25",
+      "category": "exhibition",
+      "description": "Expoziție de creații handmade organizată în cadrul evenimentului Secret Santa sustenabil.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/secret-santa-sustenabil-expozitie-my-creative-steps-de-creatii-handmade/"
         }
       ]
     },
@@ -3094,6 +3074,66 @@
     {
       "translations": {
         "bg": {
+          "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
+          "description": "Месец Лавандулите е ежегодно събитие за майсторите на кукли в България, организирано от Варненския музей на игралището."
+        },
+        "en": {
+          "title": "Lavender Girls",
+          "description": "Lavender Month is an annual event for puppet makers in Bulgaria, organized by the Varna Playground Museum."
+        },
+        "ro": {
+          "title": "Fetele de lavandă",
+          "description": "Luna Lavandelor este un eveniment anual pentru artiștii de păpuși din Bulgaria, organizat de Muzeul de Păpuși din Varna."
+        }
+      },
+      "id": 906,
+      "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
+      "date": "2026-12-14",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Месец Лавандулите е ежегодно събитие за майсторите на кукли в България, организирано от Варненския музей на игралището.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/lavandulovi-momicheta/p1373.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледният концерт на духовия оркестър в Силистра",
+          "description": "Коледният концерт на духовия оркестър ще се проведе в Силистра на 15 декември."
+        },
+        "en": {
+          "title": "The Christmas concert of the brass orchestra in Silistra",
+          "description": "The Christmas concert of the brass orchestra will be held in Silistra on December 15."
+        },
+        "ro": {
+          "title": "Concertul de Crăciun al Orchestrei de Suflători din Silistra",
+          "description": "Concertul de Crăciun al orchestrei de suflat va avea loc la Silistra în 15 decembrie."
+        }
+      },
+      "id": 909,
+      "title": "Коледният концерт на духовия оркестър в Силистра",
+      "date": "2026-12-15",
+      "time": "",
+      "location": "Силистра",
+      "category": "concert",
+      "description": "Коледният концерт на духовия оркестър ще се проведе в Силистра на 15 декември.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/01/koledniyat-kontsert-na-duhoviya-orkestar-v-silistra-shte-bade-na-15-dekemvri"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Празнично издание: Чайковски – Лебедово езеро & Лешникотрошачката",
           "description": "Празнично издание на събитието с участието на Чайковски, \"Лебедово езеро\" и \"Лешникотрошачката\" е насрочено за 15 декември от 18:00 часа."
         },
@@ -3223,6 +3263,36 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/lyubovna-magiya/p1180.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Магията на Коледа в балетни стъпки",
+          "description": "Магията на Коледа в балетни стъпки е представление, което ще се проведе в Лумина в Констанца в 17:00 часа на 16 декември 2026 г."
+        },
+        "en": {
+          "title": "Magic of Christmas in ballet steps",
+          "description": "Magic of Christmas in ballet steps is a show that will take place at Lumina in Constanta at 17:00 on December 16, 2026."
+        },
+        "ro": {
+          "title": "Magia Craciunului în pași de balet",
+          "description": "Magia Craciunului în pași de balet este un spectacol care va avea loc la Lumina din Constanta la ora 17:00 pe 16 decembrie 2026."
+        }
+      },
+      "id": 915,
+      "title": "Magia Craciunului în pași de balet",
+      "date": "2026-12-16",
+      "time": "17:00",
+      "location": "Lumina, Constanta",
+      "category": "other",
+      "description": "Magia Craciunului în pași de balet este un spectacol care va avea loc la Lumina din Constanta la ora 17:00 pe 16 decembrie 2026.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/magia-craciunului-in-pasi-de-balet/"
         }
       ]
     },
@@ -3968,6 +4038,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/fittonia-constanta-phoenix-club/"
+        },
+        {
+          "source_id": "ziua_constanta",
+          "source_name": "Ziua de Constanta",
+          "url": "https://www.ziuaconstanta.ro/informatii/achizitii-licitatii-vanzari/alina-sorescu-spectacole-de-magie-si-artisti-pop-pe-lista-optiunilor-pentru-targul-de-craciun-din-parcul-arheologic-constanta-962470.html"
         }
       ]
     },
@@ -4214,6 +4289,101 @@
     {
       "translations": {
         "bg": {
+          "title": "Нова година 2026",
+          "description": "Ревелион е новогодишно събитие, което ще се състои на 31 декември 2026 г. от 20:00 ч. в балната зала Luxury Ten Ballroom в Констанца, Румъния."
+        },
+        "en": {
+          "title": "Revelion 2026",
+          "description": "Revelion is a New Year's Eve event at the Luxury Ten Ballroom in Constanța, Romania, scheduled for 20:00 on December 31, 2026."
+        },
+        "ro": {
+          "title": "Revelion 2026",
+          "description": "Revelion is a New Year's Eve event at the Luxury Ten Ballroom in Constanța, Romania, scheduled for 20:00 on December 31, 2026."
+        }
+      },
+      "id": 917,
+      "title": "Revelion 2026",
+      "date": "2026-12-31",
+      "time": "20:00",
+      "location": "Bulevardul Mamaia 477A, Constanta, Romania",
+      "category": "other",
+      "description": "Revelion is a New Year's Eve event at the Luxury Ten Ballroom in Constanța, Romania, scheduled for 20:00 on December 31, 2026.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelion-2026/"
+        },
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelion-%f0%9f%8c%9fluxury-ten-ballroom%f0%9f%8c%9f/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Ревелион на открито",
+          "description": "е нощно събитие, което ще се проведе на 31 декември 2026 г. от 9:00 ч. в Констанца, Румъния."
+        },
+        "en": {
+          "title": "REVELION OUTDOORS",
+          "description": "REVELION OutDOORS is a nighttime event taking place on December 31, 2026, at 9:00 PM in Constanta, Romania."
+        },
+        "ro": {
+          "title": "REVELION OutDOORS",
+          "description": "REVELION OutDOORS is a nighttime event taking place on December 31, 2026, at 9:00 PM in Constanta, Romania."
+        }
+      },
+      "id": 918,
+      "title": "REVELION OutDOORS",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "location": "Strada Traian 68A, 900716 Constanta, Romania",
+      "category": "adult_18+",
+      "description": "REVELION OutDOORS is a nighttime event taking place on December 31, 2026, at 9:00 PM in Constanta, Romania.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelion-outdoors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Нова година Ретро Игра Парти",
+          "description": "Новогодишното парти за ретро игра е нощ на новогодишни празници, организирани в клуба с акцент върху ретро стила."
+        },
+        "en": {
+          "title": "New Year's Retro Play Party",
+          "description": "The New Year’s Eve Retro Play Party is a night of New Year’s celebrations organized at Doors Club, focusing on the retro style."
+        },
+        "ro": {
+          "title": "Revelionul Retro Play Party",
+          "description": "Revelionul Retro Play Party este o noapte de festivități de anul nou organizată la Doors Club, concentrându-se pe stilul retro."
+        }
+      },
+      "id": 919,
+      "title": "Revelionul Retro Play Party",
+      "date": "2026-12-31",
+      "time": "21:00",
+      "location": "Doors Club",
+      "category": "adult_18+",
+      "description": "Revelionul Retro Play Party este o noapte de festivități de anul nou organizată la Doors Club, concentrându-se pe stilul retro.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelionul-retro-play-party-doors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Фестивал на мъглявината 2027",
           "description": "Непълнолетни лица (15-18 г.) могат да присъстват на това възрастово ограничено събитие самостоятелно, но трябва да носят декларация."
         },
@@ -4323,6 +4493,36 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/lords-of-the-sound/p1363.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Клетка за пеперуди",
+          "description": "Клетка за пеперуди съществува на сряда, 13 януари 2027 г."
+        },
+        "en": {
+          "title": "Butterfly cage",
+          "description": "Butterfly Cage exists on Wednesday, January 13, 2027"
+        },
+        "ro": {
+          "title": "Cușcă pentru fluturi",
+          "description": "Există o cușcă de fluturi miercuri, 13 ianuarie 2027"
+        }
+      },
+      "id": 907,
+      "title": "Клетка за пеперуди",
+      "date": "2027-01-13",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Клетка за пеперуди съществува на сряда, 13 януари 2027 г.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/kletka-za-peperudi/p721.html"
         }
       ]
     },
@@ -4623,6 +4823,71 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/bdlp-at-nibiru-beer-garden-27-iulie-2027/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Нова година 2027",
+          "description": "Нова година 2027 е насрочена за 31 декември от 8:00 часа на булевард Александру Лапусняну, номер 194, в Констанца."
+        },
+        "en": {
+          "title": "New Year 2027",
+          "description": "Revelion 2027 is scheduled for December 31st at 8:00 PM on Bulevardul Alexandru Lapusneanu, number 194, in Constanța."
+        },
+        "ro": {
+          "title": "Revelion 2027",
+          "description": "Revelion 2027 is scheduled for December 31st at 8:00 PM on Bulevardul Alexandru Lapusneanu, number 194, in Constanța."
+        }
+      },
+      "id": 916,
+      "title": "Revelion 2027",
+      "date": "2027-12-31",
+      "time": "00:00",
+      "location": "Traian Nr.53, Constanța",
+      "category": "other",
+      "description": "Revelion 2027 is scheduled for December 31st at 8:00 PM on Bulevardul Alexandru Lapusneanu, number 194, in Constanța.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelion-2027-13/"
+        },
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelion-2027-10/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Нова година на младежките вълни 2027",
+          "description": "Рождество Христово 2027 е насрочено за 31 декември от 9:00 часа."
+        },
+        "en": {
+          "title": "New Year's Eve Of Youth Waves 2027",
+          "description": "Revelion Ale tinereții valuri 2027 is scheduled for December 31 at 9:00 PM."
+        },
+        "ro": {
+          "title": "Revelion Ale tinereții valuri 2027",
+          "description": "Revelion Ale tinereții valuri 2027 is scheduled for December 31 at 9:00 PM."
+        }
+      },
+      "id": 920,
+      "title": "Revelion Ale tinereții valuri 2027",
+      "date": "2027-12-31",
+      "time": "21:00",
+      "location": "The place",
+      "category": "other",
+      "description": "Revelion Ale tinereții valuri 2027 is scheduled for December 31 at 9:00 PM.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/revelion-ale-tineretii-valuri-2027/"
         }
       ]
     },
@@ -5972,7 +6237,7 @@
       "time": "",
       "location": "Diva",
       "category": "other",
-      "description": "DIVA continuă să lanseze cinci noi proiecte romantice în luna noiembrie, dar nu sunt date specificate pentru aceste premiere.",
+      "description": "DIVA continuă să ofere filme festive la Crăciun, inclusiv o miniserie numită „Holidazed”. Eventul nu are o dată specifică și nu este o activitate de spectacol sau sport.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -5998,6 +6263,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/17/craciunul-la-diva-premiere-romantice/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/01/craciunul-la-diva-continua-cu-premiere/"
         }
       ]
     },
@@ -6168,6 +6438,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/17/homefront-2013-jason-statham-videodome/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/01/videodome-takers-2010-paul-walker/"
         }
       ]
     },
@@ -8233,6 +8508,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/22/nu-e-locul-tau-aici-adrian-vancica/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/01/daniel-si-cuptorul-de-foc-2/"
         }
       ]
     },
@@ -8323,36 +8603,6 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/23/angela-similea-scena-teatrului-national/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Огнище, песен и есен във Вранино",
-          "description": "В село Вранино се проведе есенен празник, който събрал жители и гости на селото в атмосфера на топлота и споделеност. Празненството също посветено е на Деня на християнското семейство и включва изпълнения от групи за автентичен фолклор и народно пеене."
-        },
-        "en": {
-          "title": "Fireplace, song and autumn in Vranino",
-          "description": "In the village of Vranino an autumn celebration was held, which gathered residents and guests of the village in an atmosphere of warmth and sharing.The celebration is also dedicated to the Day of the Christian Family and includes performances by groups for authentic folklore and folk singing."
-        },
-        "ro": {
-          "title": "Vatra, cântec și toamnă în Vranino",
-          "description": "În satul Vranino a avut loc o sărbătoare de toamnă, care a reunit locuitorii și oaspeții satului într-o atmosferă de căldură și împărtășire. Sărbătoarea este dedicată și Zilei familiei creștine și include spectacole ale grupurilor de folclor autentic și cântece populare."
-        }
-      },
-      "id": 829,
-      "title": "Огнище, песен и есен във Вранино",
-      "date": "",
-      "time": "",
-      "location": "село Вранино",
-      "category": "other",
-      "description": "В село Вранино се проведе есенен празник, който събрал жители и гости на селото в атмосфера на топлота и споделеност. Празненството също посветено е на Деня на християнското семейство и включва изпълнения от групи за автентичен фолклор и народно пеене.",
-      "sources": [
-        {
-          "source_id": "kavarna_municipality",
-          "source_name": "Kavarna.bg — Novini/Aktualno/Sabitiya",
-          "url": "https://www.kavarna.bg/novini-aktualno-sybitiya/5686-ognise-pesen-i-esen-v-v-vranino-praznik-na-tradiciite-i-obicaite-ot-minaloto"
         }
       ]
     },
@@ -8713,6 +8963,66 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/30/dune-partea-3-premiera-trilogie-cinema/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледният базар се завръща в центъра на Мангалия!",
+          "description": "Коледният панаир в Мангалия ще се проведе между 1 декември 2026 г. и 10 януари 2027 г., предлагайки щандове с деликатеси и различни дейности за цялото семейство."
+        },
+        "en": {
+          "title": "The Christmas market is back in the center of Mangalia!",
+          "description": "The Christmas Fair in Mangalia will take place between December 1, 2026 and January 10, 2027, offering stands with goodies and various activities for the whole family."
+        },
+        "ro": {
+          "title": "Târgul de Crăciun revine în centrul Mangaliei!",
+          "description": "Târgul de Crăciun din Mangalia va avea loc între 1 decembrie 2026 și 10 ianuarie 2027, oferind standuri cu bunătăți și diverse activități pentru întreaga familie."
+        }
+      },
+      "id": 910,
+      "title": "Târgul de Crăciun revine în centrul Mangaliei!",
+      "date": "",
+      "time": "",
+      "location": "centrul Mangaliei",
+      "category": "other",
+      "description": "Târgul de Crăciun din Mangalia va avea loc între 1 decembrie 2026 și 10 ianuarie 2027, oferind standuri cu bunătăți și diverse activități pentru întreaga familie.",
+      "sources": [
+        {
+          "source_id": "mangalianews_events",
+          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
+          "url": "https://www.mangalianews.ro/2026/11/30/targul-de-craciun-revine-in-centrul-mangaliei-distractie-bunatati-si-surprize-pentru-intreaga-familie-pana-pe-10-ianuarie-2027/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Зимните истории на пътешествие в света на дивата природа",
+          "description": "Среща с дивата природа по време на зимно пътуване до Природа, преживяване за възрастни."
+        },
+        "en": {
+          "title": "Winter Stories on Viasat Nature: a journey into the world of wildlife",
+          "description": "An encounter with wildlife in a winter trip at Viasat Nature, an adult experience."
+        },
+        "ro": {
+          "title": "Povești de iarnă la Viasat Nature: o călătorie în lumea vieții sălbatice",
+          "description": "O întâlnire cu viața sălbatică într-o călătorie de iarnă la Viasat Nature, o experiență adultă."
+        }
+      },
+      "id": 921,
+      "title": "Povești de iarnă la Viasat Nature: o călătorie în lumea vieții sălbatice",
+      "date": "",
+      "time": "",
+      "location": "Viasat Nature",
+      "category": "adult_18+",
+      "description": "O întâlnire cu viața sălbatică într-o călătorie de iarnă la Viasat Nature, o experiență adultă.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/01/povesti-de-iarna-la-viasat-nature/"
         }
       ]
     },
