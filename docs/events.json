@@ -1,541 +1,6 @@
 {
-  "generated_at": "2026-12-06T13:17:57.097176+00:00",
+  "generated_at": "2026-12-07T15:08:21.359521+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Adriano Celentano Tribute Show by Adolfo Sebastiani",
-          "description": "A tribute show to the Italian singer Adriano Celentano performed by Adolfo Sebastiani."
-        },
-        "en": {
-          "title": "Adriano Celentano Tribute Show by Adolfo Sebastiani",
-          "description": "A tribute show to the Italian singer Adriano Celentano performed by Adolfo Sebastiani."
-        },
-        "ro": {
-          "title": "Adriano Celentano Tribute Show de Adolfo Sebastiani",
-          "description": "Un tribut adus cântărețului italian Adriano Celentano, interpretat de Adolfo Sebastiani."
-        }
-      },
-      "id": 68,
-      "title": "Adriano Celentano Tribute Show by Adolfo Sebastiani",
-      "date": "2026-12-06",
-      "time": "",
-      "location": "Festivalul Internațional de Film de Comedie",
-      "category": "concert",
-      "description": "În cadrul Festivalului Internațional de Film de Comedie, se organizează un spectacol de teatru intitulat „Rămâne între noi",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/adriano-celentano-tribute/p1322.html"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/ramane-intre-noi-teatrul-face-show-la-festivalul-international-de-film-de-comedie/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "ГЛАСОВЕ - спектакъл по истински истории",
-          "description": "Представяне на спектакъл "
-        },
-        "en": {
-          "title": "VOICES - a show based on true stories",
-          "description": "Presentation of a show"
-        },
-        "ro": {
-          "title": "VOCI - un spectacol bazat pe povești adevărate",
-          "description": "Prezentarea unui spectacol"
-        }
-      },
-      "id": 741,
-      "title": "ГЛАСОВЕ - спектакъл по истински истории",
-      "date": "2026-12-06",
-      "time": "",
-      "location": "Силистра",
-      "category": "theater",
-      "description": "Преди един ден над 100 ученици участваха в турнир по лека атлетика в Силистра.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/glasove/p1361.html"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/11/21/nad-100-uchenitsi-uchastvaha-v-turnir-po-leka-atletika-v-silistra"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Огнище, песен и есен във Вранино",
-          "description": "В село Вранино се проведе есенен празник, който събрал жители и гости на селото в атмосфера на топлота и споделеност. Празненството също посветено е на Деня на християнското семейство и включва изпълнения от групи за автентичен фолклор и народно пеене."
-        },
-        "en": {
-          "title": "Fireplace, song and autumn in Vranino",
-          "description": "In the village of Vranino an autumn celebration was held, which gathered residents and guests of the village in an atmosphere of warmth and sharing.The celebration is also dedicated to the Day of the Christian Family and includes performances by groups for authentic folklore and folk singing."
-        },
-        "ro": {
-          "title": "Vatra, cântec și toamnă în Vranino",
-          "description": "În satul Vranino a avut loc o sărbătoare de toamnă, care a reunit locuitorii și oaspeții satului într-o atmosferă de căldură și împărtășire. Sărbătoarea este dedicată și Zilei familiei creștine și include spectacole ale grupurilor de folclor autentic și cântece populare."
-        }
-      },
-      "id": 829,
-      "title": "Огнище, песен и есен във Вранино",
-      "date": "2026-12-06",
-      "time": "",
-      "location": "село Вранино",
-      "category": "other",
-      "description": "В село Вранино се проведе есенен празник, който събрал жители и гости на селото в атмосфера на топлота и споделеност. Празненството също посветено е на Деня на християнското семейство и включва изпълнения от групи за автентичен фолклор и народно пеене.",
-      "sources": [
-        {
-          "source_id": "kavarna_municipality",
-          "source_name": "Kavarna.bg — Novini/Aktualno/Sabitiya",
-          "url": "https://www.kavarna.bg/novini-aktualno-sybitiya/5686-ognise-pesen-i-esen-v-v-vranino-praznik-na-tradiciite-i-obicaite-ot-minaloto"
-        },
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/i-greyna-nashata-elha/p1375.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Никулден събра Варна край морския храм",
-          "description": "Варна събрало се за празнуване на Никулден близо до морския храм, когато кмет Благомир Коцев уважи празника на хората на морето."
-        },
-        "en": {
-          "title": "Nikolden gathered Varna near the sea temple",
-          "description": "Varna gathered for the celebration of Nicholas Day near the sea temple, when Mayor Blagomir Kotsev honored the holiday of the people of the sea."
-        },
-        "ro": {
-          "title": "Ziua Sfântului Nicolae a adunat Varna lângă Templul Mării",
-          "description": "Varna s-a adunat pentru a sărbători Ziua Sfântului Nicolae lângă Templul Mării, când primarul Blagomir Kocev a onorat sărbătoarea oamenilor de pe mare."
-        }
-      },
-      "id": 963,
-      "title": "Никулден събра Варна край морския храм",
-      "date": "2026-12-06",
-      "time": "",
-      "location": "край морския храм",
-      "category": "other",
-      "description": "Варна събрало се за празнуване на Никулден близо до морския храм, когато кмет Благомир Коцев уважи празника на хората на морето.",
-      "sources": [
-        {
-          "source_id": "budna_varna",
-          "source_name": "Budna Varna",
-          "url": "https://www.budnavarna.com/2026/12/06/nikulden-sabra-varna-kraj-morskiya-hram-kmetat-blagomir-koczev-uvazhi-praznika-na-horata-na-moreto/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "С кулинарно майсторство и благотворителна кауза премина фестивалът „Да споделим Никулден“ във Варна",
-          "description": "Фестивалът „Да споделим Никулден“ във Варна е профил на кулинарно майсторство и благотворителна кауза."
-        },
-        "en": {
-          "title": "With culinary mastery and charitable cause passed the festival \"Let's Share Nicholas Day\" in Varna",
-          "description": "The festival \"Let's share Nikulden\" in Varna is a profile of culinary mastery and charitable cause."
-        },
-        "ro": {
-          "title": "Cu măiestrie culinară și o cauză caritabilă a trecut festivalul \"Să împărtășim Ziua Sfântului Nicolae\" în Varna",
-          "description": "Festivalul \"Să împărtășim Nikulden\" din Varna este un profil de măiestrie culinară și o cauză caritabilă."
-        }
-      },
-      "id": 964,
-      "title": "С кулинарно майсторство и благотворителна кауза премина фестивалът „Да споделим Никулден“ във Варна",
-      "date": "2026-12-06",
-      "time": "",
-      "location": "Варна",
-      "category": "festival",
-      "description": "Фестивалът „Да споделим Никулден“ във Варна е профил на кулинарно майсторство и благотворителна кауза.",
-      "sources": [
-        {
-          "source_id": "budna_varna",
-          "source_name": "Budna Varna",
-          "url": "https://www.budnavarna.com/2026/12/06/s-kulinarno-majstorstvo-i-blagotvoritelna-kauza-premina-festivala-da-spodelim-nikulden-vav-varna/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Работилницата на Дядо Коледа",
-          "description": "Уъркшопът на Дядо Коледа се провежда в Констанца, Румъния на 6 декември от 02:30 часа."
-        },
-        "en": {
-          "title": "Santa's Workshop",
-          "description": "Santa Claus Workshop takes place in Constanta, Romania on December 6th at 02:30."
-        },
-        "ro": {
-          "title": "Atelierul lui Moș Nicolae",
-          "description": "Atelierul lui Moș Nicolae are loc la Constanta, Romania pe 6 decembrie la ore 02:30."
-        }
-      },
-      "id": 882,
-      "title": "Atelierul lui Moș Nicolae",
-      "date": "2026-12-06",
-      "time": "02:30",
-      "location": "Constanta, Romania",
-      "category": "other",
-      "description": "Atelierul lui Moș Nicolae is scheduled for December 6th at 2:30 AM in Constanta, Romania.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/atelierul-lui-mos-nicolae/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/atelierul-lui-mos-nicolae-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "КЛАСИК",
-          "description": "КЛАСИКО събитие насрочено за 6 декември от 9:00 часа в АКС Еърсофт Хъб."
-        },
-        "en": {
-          "title": "CLASSIC",
-          "description": "CLASSICO event scheduled for December 6th at 9:00 AM at ACC Airsoft Hub."
-        },
-        "ro": {
-          "title": "CLASSICO",
-          "description": "CLASSICO event scheduled for December 6th at 9:00 AM at ACC Airsoft Hub."
-        }
-      },
-      "id": 950,
-      "title": "CLASSICO",
-      "date": "2026-12-06",
-      "time": "09:00",
-      "location": "ACC Airsoft Hub",
-      "category": "other",
-      "description": "CLASSICO event scheduled for December 6th at 9:00 AM at ACC Airsoft Hub.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/classico/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Ханука!",
-          "description": "Ханука! е събитие, което ще се проведе на 6 декември от 11:00 ч. на ул. „Розети” № 2 в Констанца."
-        },
-        "en": {
-          "title": "Hanukkah!",
-          "description": "Hanuka! is an event taking place on December 6th at 11:00 AM at Rosetti nr."
-        },
-        "ro": {
-          "title": "Hanuka!",
-          "description": "Hanuka! is an event taking place on December 6th at 11:00 AM at Rosetti nr. 2 in Constanța."
-        }
-      },
-      "id": 861,
-      "title": "Hanuka!",
-      "date": "2026-12-06",
-      "time": "11:00",
-      "location": "Rosetti nr. 2, Constanța",
-      "category": "other",
-      "description": "Hanuka! is an event taking place on December 6th at 11:00 AM at Rosetti nr. 2 in Constanța.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/hanuka/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Кулинарна надпревара - Празник за най-вкусна рибена чорба!",
-          "description": "Празник със вкусна рибена чорба, богата музикална програма и развлечения, организиран на събота, 6 декември."
-        },
-        "en": {
-          "title": "Culinary competition - Celebration for the most delicious fish soup!",
-          "description": "Celebration with delicious fish soup, rich musical program and entertainment, organized on Saturday, December 6."
-        },
-        "ro": {
-          "title": "Concurs culinar - Sărbătoare pentru cea mai delicioasă supă de pește!",
-          "description": "Sărbătoare cu supă de pește delicioasă, program muzical bogat și divertisment, organizată sâmbătă, 6 decembrie."
-        }
-      },
-      "id": 36,
-      "title": "Кулинарна надпревара - Празник за най-вкусна рибена чорба!",
-      "date": "2026-12-06",
-      "time": "11:30",
-      "location": "НЧ „Зора 1894\"",
-      "category": "other",
-      "description": "Празник със вкусна рибена чорба, богата музикална програма и развлечения, организиран на събота, 6 декември.",
-      "sources": [
-        {
-          "source_id": "zora1894_shabla",
-          "source_name": "NCh Zora 1894 (Shabla cultural center)",
-          "url": "https://nch-zora1894shabla.com/novini/kulinarna-nadprevara-praznik-za-nay-vkusna-ribena-chorba-elate-na-vkusen-i-vesel-praznik-s-mnogo-muzika-tanci-i-nastroenie.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Бащи, дядовци и батковци се включиха в никулденски празник в ДГ „Славейче“ в Добрич",
-          "description": "На 6 декември 2026 година в Добрич се проведе никулденски празник в ДГ „Славейче“, където ще участват бащи, дядовци и батковци."
-        },
-        "en": {
-          "title": "Fathers, grandfathers and grandmothers participated in a Christmas party at \"Slaveyche\" kindergarten in Dobrich",
-          "description": "On December 6, 2026 in Dobrich, a Christmas party was held in the \"Slaveyche\" kindergarten, where fathers, grandfathers and grandmothers will participate."
-        },
-        "ro": {
-          "title": "Părinții, bunicii și tații au participat la sărbătoarea de Crăciun în grădinița \"Slaveyche\" din Dobrich",
-          "description": "Pe 6 decembrie 2026, în Dobrich, a avut loc o sărbătoare de Crăciun în grădinița \"Slaveyche\", unde vor participa tați, bunici și bunicii."
-        }
-      },
-      "id": 962,
-      "title": "Бащи, дядовци и батковци се включиха в никулденски празник в ДГ „Славейче“ в Добрич",
-      "date": "2026-12-06",
-      "time": "13:59",
-      "location": "ДГ „Славейче“ в Добрич",
-      "category": "other",
-      "description": "На 6 декември 2026 година в Добрич се проведе никулденски празник в ДГ „Славейче“, където ще участват бащи, дядовци и батковци.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/bashti-dqdovci-i-batkovci-se-vkliuchiha-v-nikuldenski-praznik-v-dg-slaveiche-v-dobrich/118377"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "28 художници представят 57 творби в годишната изложба на Дружеството на художниците в Добрич",
-          "description": "28 художници представят 57 творби в годишната изложба на Дружеството на художниците в Добрич."
-        },
-        "en": {
-          "title": "28 artists present 57 works in the annual exhibition of the Society of Artists in Dobrich",
-          "description": "28 artists present 57 works in the annual exhibition of the Society of Artists in Dobrich."
-        },
-        "ro": {
-          "title": "28 de artiști prezintă 57 de lucrări în expoziția anuală a Societății Artiștilor din Dobrich",
-          "description": "28 de artiști au prezentat 57 de lucrări în cadrul expoziției anuale a Societății Artiștilor din Dobrich."
-        }
-      },
-      "id": 960,
-      "title": "28 художници представят 57 творби в годишната изложба на Дружеството на художниците в Добрич",
-      "date": "2026-12-06",
-      "time": "14:30",
-      "location": "Дружеството на художниците в Добрич",
-      "category": "exhibition",
-      "description": "28 художници представят 57 творби в годишната изложба на Дружеството на художниците в Добрич.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/28-hudozhnitsi-predstavyat-57-tvorbi-v-godishnata-izlozhba-na-druzhestvoto-na-hudozhnitsite-v-dobrich-p733660"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Свети Николай специален",
-          "description": "Специално събитие, посветено на Свети Никола, което ще се проведе в Констанца, Румъния, на 6 декември от 15:00 часа."
-        },
-        "en": {
-          "title": "Special St. Nicholas",
-          "description": "A special event dedicated to St. Nicholas that will take place at Tomis Nord in Constanta, Romania, on December 6 at 15:00."
-        },
-        "ro": {
-          "title": "Sfântul Nicolae deosebit",
-          "description": "Un eveniment special dedicat Sfântului Nicolae care va avea loc la Tomis Nord în Constanta, România, pe data de 6 decembrie la ora 15:00."
-        }
-      },
-      "id": 767,
-      "title": "Sfântul Nicolae deosebit",
-      "date": "2026-12-06",
-      "time": "15:00",
-      "location": "Tomis Nord, Constanta, Romania",
-      "category": "other",
-      "description": "Un eveniment special dedicat Sfântului Nicolae care va avea loc la Tomis Nord în Constanta, România, pe data de 6 decembrie la ora 15:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/sfantul-nicolae-deosebit/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Благотворителен панаир \"Даряваме и достигаме ГОЛЕМИ\"",
-          "description": "Благотворително събитие, което ще се проведе в Клуб Дорс на 6 декември 2026 г., от 16:00 часа."
-        },
-        "en": {
-          "title": "Charity Fair \"We Give and Reach BIG\"",
-          "description": "A charity event taking place at Doors Club on December 6th, 2026, starting at 16:00."
-        },
-        "ro": {
-          "title": "Târg Caritabil ”Dăruim și Ajungem MARI”",
-          "description": "A caritablie event taking place at Doors Club on December 6th, 2026, starting at 16:00."
-        }
-      },
-      "id": 869,
-      "title": "Târg Caritabil ”Dăruim și Ajungem MARI”",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "location": "Doors Club",
-      "category": "adult_18+",
-      "description": "A caritablie event taking place at Doors Club on December 6th, 2026, starting at 16:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/targ-caritabil-daruim-si-ajungem-mari/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Концерт \"Възкръсваме, възкръсваме\"",
-          "description": "На 6 декември от 16:00 ч. на ул. \"Константей\" 155, Комуна Купъна, Констанца ще се състои концерт под надслов \"Колиндам, колиндам, колиндам\"."
-        },
-        "en": {
-          "title": "Concert \"Colindăm, colind, colind\"",
-          "description": "A concert titled 'Colindăm, colind, colind' is scheduled to take place on December 6th at 16:00 at Str. Constanței 155, Comuna Cumpăna, Constanța."
-        },
-        "ro": {
-          "title": "Concert “Colindăm, colind, colind”",
-          "description": "A concert titled 'Colindăm, colind, colind' is scheduled to take place on December 6th at 16:00 at Str. Constanței 155, Comuna Cumpăna, Constanța."
-        }
-      },
-      "id": 913,
-      "title": "Concert “Colindăm, colind, colind”",
-      "date": "2026-12-06",
-      "time": "16:00",
-      "location": "Str. Constanței 155, Comuna Cumpăna, Constanța",
-      "category": "concert",
-      "description": "A concert titled 'Colindăm, colind, colind' is scheduled to take place on December 6th at 16:00 at Str. Constanței 155, Comuna Cumpăna, Constanța.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-colindam-colind-colind/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Децата на Мангалия и Йонут Галани, на сцената на Коледния панаир!",
-          "description": "В неделя, 6 декември, ще се състои концерт на коледни песни, подкрепен от децата от Мангалия и музикален рецитал, подкрепен от Йонут на Коледния панаир."
-        },
-        "en": {
-          "title": "Mangalia’s children and Ionuț Galani, on the stage of the Christmas Market!",
-          "description": "On Sunday, December 6, there will be a carols concert by children from Mangalia and a music recital by Ionuț at the Christmas Market."
-        },
-        "ro": {
-          "title": "Copiii Mangaliei și Ionuț Galani, pe scena Târgului de Crăciun!",
-          "description": "Duminică, 6 decembrie, va avea loc un concert de colinde susținut de copiii din Mangalia și un recital de muzică susținut de Ionuț la Târgul de Crăciun."
-        }
-      },
-      "id": 966,
-      "title": "Copiii Mangaliei și Ionuț Galani, pe scena Târgului de Crăciun!",
-      "date": "2026-12-06",
-      "time": "17:00",
-      "location": "Târgul de Crăciun",
-      "category": "concert",
-      "description": "Duminică, 6 decembrie, va avea loc un concert de colinde susținut de copiii din Mangalia și un recital de muzică susținut de Ionuț la Târgul de Crăciun.",
-      "sources": [
-        {
-          "source_id": "mangalianews_events",
-          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
-          "url": "https://www.mangalianews.ro/2026/12/04/copiii-mangaliei-si-ionut-galani-pe-scena-targului-de-craciun-program-artistic-special-duminica-6-decembrie/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Поставете монета: Уличен боец се завръща",
-          "description": "Филмова премиера на филма \"Уличен боец\"."
-        },
-        "en": {
-          "title": "Insert Coin: STREET FIGHTER Returns",
-          "description": "Film premiere for the movie 'Street Fighter'."
-        },
-        "ro": {
-          "title": "Insert Coin: STREET FIGHTER se întoarce",
-          "description": "Film premiere for the movie 'Street Fighter'."
-        }
-      },
-      "id": 355,
-      "title": "Insert Coin: STREET FIGHTER se întoarce",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "location": "Eleni's Greek Taverna - Tomis 129",
-      "category": "other",
-      "description": "Stand-up comedy show in Eleni's Greek Taverna - Tomis 129 in Constanța, featuring Radu Isac with the theme “Se întorc valorile”.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/15/street-fighter-2026-film-premiera/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-radu-isac-se-intorc-valorile/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Концерт Аура Сова-клуб Феникс Констанца",
-          "description": "Концертът на Аура Сова ще се проведе в Клуб Финикс на 6 декември 2026 г. от 20:00 часа."
-        },
-        "en": {
-          "title": "Concert Aura Sova-Club Phoenix in Constanta",
-          "description": "The Aura Sova concert will take place at Club Phoenix on December 6, 2026 at 20:00."
-        },
-        "ro": {
-          "title": "Concert Aura Sova-Club Phoenix Constanta",
-          "description": "Concertul Aura Sova va avea loc la Club Phoenix pe data de 6 decembrie 2026 la ora 20:00."
-        }
-      },
-      "id": 870,
-      "title": "Concert Aura Sova-Club Phoenix Constanta",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "location": "Club Phoenix",
-      "category": "concert",
-      "description": "Concertul Aura Sova va avea loc la Club Phoenix pe data de 6 decembrie 2026 la ora 20:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-aura-sova-club-phoenix-constanta/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -563,6 +28,66 @@
           "source_id": "dobrudjabg",
           "source_name": "Dobrudzha news agency",
           "url": "https://dobrudjabg.com/novina/bezplaten-skrining-za-risk-ot-tuberkuloza-shte-se-provede-v-dobrich-ot-7-do-11-dekemvri/118243"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Мария Славова представя органния концерт „Ad Parnassum“ в Добрич",
+          "description": "Мария Славова ще представи органния концерт „Ad Parnassum“ в Добрич."
+        },
+        "en": {
+          "title": "Maria Slavova presents the organ concert \"Ad Parnassum\" in Dobrich",
+          "description": "Maria Slavova will present the organ concert \"Ad Parnassum\" in Dobrich."
+        },
+        "ro": {
+          "title": "Maria Slavova prezintă concertul de orgă \"Ad Parnassum\" la Dobrich",
+          "description": "Maria Slavova va prezenta concertul de orgă \"Ad Parnassum\" la Dobrich."
+        }
+      },
+      "id": 970,
+      "title": "Мария Славова представя органния концерт „Ad Parnassum“ в Добрич",
+      "date": "2026-12-07",
+      "time": "",
+      "location": "Добрич",
+      "category": "concert",
+      "description": "Мария Славова ще представи органния концерт „Ad Parnassum“ в Добрич.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/mariya-slavova-predstavya-organniya-kontsert-„ad-parnassum“-v-dobrich-p733719"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледните концерти в Добрич събират различни музикални формации на една сцена",
+          "description": "В Добрич ще се проведат коледни концерти, при които ще се съберат различни музикални формации на една сцена."
+        },
+        "en": {
+          "title": "Christmas concerts in Dobrich bring together different musical formations on one stage",
+          "description": "Christmas concerts will be held in Dobrich, where different musical formations will be gathered on one stage."
+        },
+        "ro": {
+          "title": "Concertele de Crăciun din Dobrich reunesc diferite formații muzicale pe o singură scenă",
+          "description": "În Dobrici vor avea loc concerte de Crăciun, în cadrul cărora diferite formații muzicale se vor reuni pe aceeași scenă."
+        }
+      },
+      "id": 972,
+      "title": "Коледните концерти в Добрич събират различни музикални формации на една сцена",
+      "date": "2026-12-07",
+      "time": "14:00",
+      "location": "Добрич",
+      "category": "concert",
+      "description": "В Добрич ще се проведат коледни концерти, при които ще се съберат различни музикални формации на една сцена.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/kolednite-koncerti-v-dobrich-sybirat-razlichni-muzikalni-formacii-na-edna-scena-video-/118400"
         }
       ]
     },
@@ -1467,12 +992,17 @@
       "time": "18:30",
       "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
       "category": "other",
-      "description": "Evenimentul are loc la Colegiul Național de Arte Regina Maria în Constanța pe 12 decembrie 2026 la ora 18:30.",
+      "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța invita publicul la un spectacol care promite să ofere o explozie de dinamism, dans și umor.",
       "sources": [
         {
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/voievodul-tiganilor-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/voievodul-tiganilor-3/"
         }
       ]
     },
@@ -2173,6 +1703,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/constanta-stand-up-comedy-cu-radu-isac-se-intorc-valorile/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Духов оркестър – Добрич с Коледен концерт на 16 декември",
+          "description": "Духов оркестър ще се проведе концерт в Добрич на 16 декември."
+        },
+        "en": {
+          "title": "Duhov Orchestra – Dobrich with Christmas Concert on December 16",
+          "description": "Spiritual Orchestra will hold a concert in Dobrich on December 16."
+        },
+        "ro": {
+          "title": "Concertul de Crăciun al Orchestrei de Duet – Dobrici pe 16 decembrie",
+          "description": "Orchestra Duhovska va susține un concert la Dobrich pe 16 decembrie."
+        }
+      },
+      "id": 973,
+      "title": "Духов оркестър – Добрич с Коледен концерт на 16 декември",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "location": "Добрич",
+      "category": "concert",
+      "description": "Духов оркестър ще се проведе концерт в Добрич на 16 декември.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/duhov-orkestyr-dobrich-s-koleden-koncert-na-16-dekemvri/118388"
         }
       ]
     },
@@ -3508,6 +3068,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/10/sziget-festival-2027-primii-artisti/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/07/sziget-festival-2027-oferte-de-sarbatori/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/07/mulletul-punk-reinventat-zendaya/"
         }
       ]
     },
@@ -3568,6 +3138,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/02/bikers-for-humanity-rock-fest-2027/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Варна посреща 2027 г. с голям новогодишен концерт",
+          "description": "Варна ще организира голям новогодишен концерт за преминаване на годината 2026 г. към 2027 г."
+        },
+        "en": {
+          "title": "Varna welcomes 2027 with a big New Year’s concert",
+          "description": "Varna will organize a big New Year’s concert for the transition from 2026 to 2027"
+        },
+        "ro": {
+          "title": "Varna întâmpină 2027 cu un mare concert de Anul Nou",
+          "description": "Varna va organiza un mare concert de Anul Nou pentru trecerea din anul 2026 în 2027."
+        }
+      },
+      "id": 974,
+      "title": "Варна посреща 2027 г. с голям новогодишен концерт",
+      "date": "2027-01-01",
+      "time": "",
+      "location": "Варна",
+      "category": "concert",
+      "description": "Варна ще организира голям новогодишен концерт за преминаване на годината 2026 г. към 2027 г.",
+      "sources": [
+        {
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/07/varna-posrestha-2027-g-s-golyam-novogodishen-konczert/"
         }
       ]
     },
@@ -3723,6 +3323,41 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/parizhkata-sveta-bogoroditsa2027/p1371.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Хор „Черноморски звуци“ от Балчик с два концерта на международен фестивал в Португалия",
+          "description": "Хорът „Черноморски звуци“ от Балчик участва в международен фестивал в Португалия с два концерта."
+        },
+        "en": {
+          "title": "Chorus \"Black Sea Sounds\" from Balchik with two concerts at an international festival in Portugal",
+          "description": "The choir \"Black Sea Sounds\" from Balchik participates in an international festival in Portugal with two concerts."
+        },
+        "ro": {
+          "title": "Corul \"Sunetele Mării Negre\" din Balcic cu două concerte la festivalul internațional din Portugalia",
+          "description": "Corul \"Sunetele Mării Negre\" din Balcic participă la un festival internațional din Portugalia cu două concerte."
+        }
+      },
+      "id": 961,
+      "title": "Хор „Черноморски звуци“ от Балчик с два концерта на международен фестивал в Португалия",
+      "date": "2027-02-21",
+      "time": "",
+      "location": "Португалия",
+      "category": "concert",
+      "description": "Хорът „Черноморски звуци“ от Балчик участва в международен фестивал в Португалия с два концерта.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/hor-„chernomorski-zvutsi“-ot-balchik-s-dva-kontserta-na-mezhdunaroden-festival-v-portugaliya-p733679"
+        },
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/magiyata-na-virtuoznostta/p1376.html"
         }
       ]
     },
@@ -5095,14 +4730,19 @@
       "title": "Spectacolul 'INTERPRETUL'",
       "date": "",
       "time": "",
-      "location": "",
+      "location": "Planetariul Brașov",
       "category": "theater",
-      "description": "Comedie bulevardieră scrisă de Tristan Bernard și tradusă în limba română de Radu Beligan.",
+      "description": "Revizitațiunea imersivă a spectacolului „Pink Floyd – The Dark Side of the Moon” va avea loc din nou la Planetariul Brașov.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/interpretul-teatru/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/07/pink-floyd-revine-la-planetariul-brasov/"
         }
       ]
     },
@@ -6272,7 +5912,7 @@
       "time": "",
       "location": "Sala Radio",
       "category": "other",
-      "description": "Se anunță o seară de tango cu participarea lui Analia Selis, Mariano Castro și Big Band-ul Radio România.",
+      "description": "Martin James Bartlett, câștigător al BBC Young Musician, va prelua parte într-un dublu concerț la Sala Radio.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -6283,6 +5923,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/03/seara-de-tango-sala-radio-analia-selis/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/07/martin-james-bartlett-bbc-young-musician/"
         }
       ]
     },
@@ -7680,7 +7325,7 @@
       "title": "Коледни театрални седмици - 17-то издание",
       "date": "",
       "time": "",
-      "location": "",
+      "location": "община Крушари",
       "category": "theater",
       "description": "Коледни театрални седмици, 17-то издание, ще се провеждат от събота, 21/11/2026г. до сряда, 23/12/2026г.",
       "sources": [
@@ -7688,6 +7333,11 @@
           "source_id": "visit_varna_calendar",
           "source_name": "Visit Varna — Event Calendar",
           "url": "https://visit.varna.bg/bg/event/koledni-teatralni-sedmitsi-17-to-izdanie.html"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/priklyuchi-desetiyat-konkurs-za-detski-koledni-rakotvorstva-v-obshtina-krushari-p733722"
         }
       ]
     },
@@ -8519,36 +8169,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Хор „Черноморски звуци“ от Балчик с два концерта на международен фестивал в Португалия",
-          "description": "Хорът „Черноморски звуци“ от Балчик участва в международен фестивал в Португалия с два концерта."
-        },
-        "en": {
-          "title": "Chorus \"Black Sea Sounds\" from Balchik with two concerts at an international festival in Portugal",
-          "description": "The choir \"Black Sea Sounds\" from Balchik participates in an international festival in Portugal with two concerts."
-        },
-        "ro": {
-          "title": "Corul \"Sunetele Mării Negre\" din Balcic cu două concerte la festivalul internațional din Portugalia",
-          "description": "Corul \"Sunetele Mării Negre\" din Balcic participă la un festival internațional din Portugalia cu două concerte."
-        }
-      },
-      "id": 961,
-      "title": "Хор „Черноморски звуци“ от Балчик с два концерта на международен фестивал в Португалия",
-      "date": "",
-      "time": "",
-      "location": "Португалия",
-      "category": "concert",
-      "description": "Хорът „Черноморски звуци“ от Балчик участва в международен фестивал в Португалия с два концерта.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/hor-„chernomorski-zvutsi“-ot-balchik-s-dva-kontserta-na-mezhdunaroden-festival-v-portugaliya-p733679"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "В градината на черешите",
           "description": "ЛИВАДА ДЕ ВИШИНИ кани публиката да прекара време в Дом Чехов, пространство, подобно на капсула, където всеки участник може да изпита нещо уникално."
         },
@@ -8603,6 +8223,186 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/06/sergiana-brasov-decembrie-craciun-2026/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Национален колеж по изкуствата \"Кралица Мария\"",
+          "description": "Националният театър за опера и балет \"Олег Дановски\" Констанца организира представление с хумор, танц и динамика в Националния колеж по изкуствата \"Кралица Мария\"."
+        },
+        "en": {
+          "title": "VOIEVODUL GIGANILOR @ National College of Arts \"Regina Maria\"",
+          "description": "The National Theatre of Opera and Ballet \"Oleg Danovski\" Constanta organizes a show with humour, dance and dynamism at the National College of Arts \"Regina Maria\"."
+        },
+        "ro": {
+          "title": "VOIEVODUL TIGANILOR @ Colegiul Național de Arte „Regina Maria”",
+          "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța organizează un spectacol cu umor, dans și dinamism la Colegiul Național de Arte „Regina Maria”."
+        }
+      },
+      "id": 976,
+      "title": "VOIEVODUL TIGANILOR @ Colegiul Național de Arte „Regina Maria”",
+      "date": "",
+      "time": "",
+      "location": "Colegiul Național de Arte „Regina Maria”",
+      "category": "theater",
+      "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța organizează un spectacol cu umor, dans și dinamism la Colegiul Național de Arte „Regina Maria”.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/voievodul-tiganilor-teatrul-national-de-opera-si-balet-oleg-danovski-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Без захар – зимни традиции и трикове",
+          "description": "Без захар се провежда зимен концерт във Феникс Констанца, канейки публиката да играе с традиции и зимни навици."
+        },
+        "en": {
+          "title": "No Sugar – winter traditions and tricks",
+          "description": "Without Sugar takes place a winter concert at Phoenix Constanta, inviting the public to play with traditions and winter tricks."
+        },
+        "ro": {
+          "title": "Fără Zahăr – tradiţii şi apucături de iarnă",
+          "description": "Fără Zahăr are loc un concert iernatic la Phoenix Constanţa, invitanți pe public să se joace cu tradiții și apucături de iarnă."
+        }
+      },
+      "id": 977,
+      "title": "Fără Zahăr – tradiţii şi apucături de iarnă",
+      "date": "",
+      "time": "",
+      "location": "Phoenix CONSTANŢA",
+      "category": "concert",
+      "description": "Fără Zahăr are loc un concert iernatic la Phoenix Constanţa, invitanți pe public să se joace cu tradiții și apucături de iarnă.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/fara-zahar-traditii-si-apucaturi-de-iarna-at-phoenix-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Ето ги идващите!",
+          "description": "Спектакъл с Анета Форна и мюзикъл на Дикран Асариан, предназначен за деца от 3 до 12 години."
+        },
+        "en": {
+          "title": "HERE THEY ARE!",
+          "description": "Show with Aneta Forna and musical by Dicran Asarian, destination for children from 3 to 12 years."
+        },
+        "ro": {
+          "title": "IATĂ VIN COLINDĂTORI!",
+          "description": "Spectacol cu Aneta Forna și muzicală de Dicran Asarian, destinație pentru copii de la 3 la 12 ani."
+        }
+      },
+      "id": 978,
+      "title": "IATĂ VIN COLINDĂTORI!",
+      "date": "",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Spectacol cu Aneta Forna și muzicală de Dicran Asarian, destinație pentru copii de la 3 la 12 ani.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/iata-vin-colindatori/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Зимата има вкус на сол и мирише на ела",
+          "description": "Зимната почивка в СПА СОВАТА предлага релаксиращо преживяване с вкус на сол и аромат на ела, идеално за почивка през зимния сезон."
+        },
+        "en": {
+          "title": "Winter tastes like salt and smells like fir",
+          "description": "The winter holiday at SOVATA SPA offers a relaxing experience with the taste of salt and the smell of fir, ideal for a break during the winter season."
+        },
+        "ro": {
+          "title": "Iarna are gust de sare și miros de brad",
+          "description": "Vacanta de iarna la SOVATA SPA oferă o experiență de relaxare cu gust de sare și miros de brad, ideala pentru o pauză în timpul sezonului invernal."
+        }
+      },
+      "id": 979,
+      "title": "Iarna are gust de sare și miros de brad",
+      "date": "",
+      "time": "",
+      "location": "SOVATA SPA",
+      "category": "adult_18+",
+      "description": "Vacanta de iarna la SOVATA SPA oferă o experiență de relaxare cu gust de sare și miros de brad, ideala pentru o pauză în timpul sezonului invernal.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/07/vacanta-de-iarna-sovata-spa-craciun/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледа без сигнал: Мисията на Йойо (2016)",
+          "description": "Театрална премиера на \"По стъпките на Дядо Коледа през Коледа без сигнал: Мисията на Йойо\"."
+        },
+        "en": {
+          "title": "\"Christmas Without a Signal: Yoyo's Mission\" (2016)",
+          "description": "The theatrical premiere of \"In the footsteps of Santa Claus at Christmas without a signal: Yoyo's Mission\"."
+        },
+        "ro": {
+          "title": "PREMIERĂ | Pe urmele Moşului în „Crăciun fără semnal: Misiunea lui Yoyo”",
+          "description": "Premierarea teatrală „Pe urmele Moşului în Crăciun fără semnal: Misiunea lui Yoyo”."
+        }
+      },
+      "id": 980,
+      "title": "PREMIERĂ | Pe urmele Moşului în „Crăciun fără semnal: Misiunea lui Yoyo”",
+      "date": "",
+      "time": "",
+      "location": "„Crăciun fără semnal: Misiunea lui Yoyo”",
+      "category": "other",
+      "description": "Premierarea teatrală „Pe urmele Moşului în Crăciun fără semnal: Misiunea lui Yoyo”.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/07/craciun-fara-semnal-misiunea-lui-yoyo/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "На живо в радио залата – зрелищната среща между Амфитрио и Биг Бенд на Радио Румъния",
+          "description": "Шоу на живо между рок групата Амфитрио и Биг Бенд Радио Румъния в Радио Хол."
+        },
+        "en": {
+          "title": "Live at the Radio Hall – the spectacular meeting between Amphitrio and Big Band Radio România",
+          "description": "A live show between the rock band Amphitrio and the Big Band Radio Romania at Radio Hall."
+        },
+        "ro": {
+          "title": "Live at the Radio Hall – întâlnirea spectaculoasă dintre Amphitrio și Big Band Radio România",
+          "description": "Un spectacol live între grupa de rock Amphitrio și Big Band Radio România la Radio Hall."
+        }
+      },
+      "id": 981,
+      "title": "Live at the Radio Hall – întâlnirea spectaculoasă dintre Amphitrio și Big Band Radio România",
+      "date": "",
+      "time": "",
+      "location": "Radio Hall",
+      "category": "other",
+      "description": "Un spectacol live între grupa de rock Amphitrio și Big Band Radio România la Radio Hall.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/06/amphitrio-live-at-the-radio-hall/"
         }
       ]
     },
