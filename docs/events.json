@@ -1,168 +1,33 @@
 {
-  "generated_at": "2026-12-07T15:08:21.359521+00:00",
+  "generated_at": "2026-12-08T15:21:42.122967+00:00",
   "events": [
     {
       "translations": {
         "bg": {
-          "title": "Безплатен скрининг за риск от туберкулоза",
-          "description": "Безплатен скрининг за риск от туберкулоза ще се проведе в Добрич от 7 до 11 декември."
+          "title": "ЦСРИ покори журито и спечели титлата „Най-вкусна рибена чорба“ на четвъртото издание на Празника на рибената чорба, 2026 в Шабла",
+          "description": "ЦСРИ спечели титлата за най-вкусна рибена чорба на четвъртото издание на Празника на рибената чорба в Шабла."
         },
         "en": {
-          "title": "Free screening for tuberculosis risk",
-          "description": "Free screening for tuberculosis risk will be held in Dobrich from 7 to 11 December."
+          "title": "CSIR conquered the jury and won the title \"Most Delicious Fish Soup\" at the fourth edition of the Fish Soup Festival, 2026 in Shabla",
+          "description": "CSRI won the title of the most delicious fish soup at the fourth edition of the Fish Soup Festival in Shabla."
         },
         "ro": {
-          "title": "Screening gratuit pentru riscul de tuberculoză",
-          "description": "Un screening gratuit pentru riscul tuberculozei va avea loc la Dobrich în perioada 7-11 decembrie."
+          "title": "CSRI a cucerit juriul și a câștigat titlul \"Cea mai delicioasă supă de pește\" la cea de-a patra ediție a Festivalului de supă de pește, 2026 în Shabla",
+          "description": "CSRI a câștigat titlul de cea mai delicioasă supă de pește la cea de-a patra ediție a Festivalului Supelor de Pește din Shabla."
         }
       },
-      "id": 905,
-      "title": "Безплатен скрининг за риск от туберкулоза",
-      "date": "2026-12-07",
+      "id": 982,
+      "title": "ЦСРИ покори журито и спечели титлата „Най-вкусна рибена чорба“ на четвъртото издание на Празника на рибената чорба, 2026 в Шабла",
+      "date": "2026-12-08",
       "time": "",
-      "location": "Добрич",
-      "category": "municipal",
-      "description": "Безплатен скрининг за риск от туберкулоза ще се проведе в Добрич от 7 до 11 декември.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/bezplaten-skrining-za-risk-ot-tuberkuloza-shte-se-provede-v-dobrich-ot-7-do-11-dekemvri/118243"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Мария Славова представя органния концерт „Ad Parnassum“ в Добрич",
-          "description": "Мария Славова ще представи органния концерт „Ad Parnassum“ в Добрич."
-        },
-        "en": {
-          "title": "Maria Slavova presents the organ concert \"Ad Parnassum\" in Dobrich",
-          "description": "Maria Slavova will present the organ concert \"Ad Parnassum\" in Dobrich."
-        },
-        "ro": {
-          "title": "Maria Slavova prezintă concertul de orgă \"Ad Parnassum\" la Dobrich",
-          "description": "Maria Slavova va prezenta concertul de orgă \"Ad Parnassum\" la Dobrich."
-        }
-      },
-      "id": 970,
-      "title": "Мария Славова представя органния концерт „Ad Parnassum“ в Добрич",
-      "date": "2026-12-07",
-      "time": "",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "Мария Славова ще представи органния концерт „Ad Parnassum“ в Добрич.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/mariya-slavova-predstavya-organniya-kontsert-„ad-parnassum“-v-dobrich-p733719"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледните концерти в Добрич събират различни музикални формации на една сцена",
-          "description": "В Добрич ще се проведат коледни концерти, при които ще се съберат различни музикални формации на една сцена."
-        },
-        "en": {
-          "title": "Christmas concerts in Dobrich bring together different musical formations on one stage",
-          "description": "Christmas concerts will be held in Dobrich, where different musical formations will be gathered on one stage."
-        },
-        "ro": {
-          "title": "Concertele de Crăciun din Dobrich reunesc diferite formații muzicale pe o singură scenă",
-          "description": "În Dobrici vor avea loc concerte de Crăciun, în cadrul cărora diferite formații muzicale se vor reuni pe aceeași scenă."
-        }
-      },
-      "id": 972,
-      "title": "Коледните концерти в Добрич събират различни музикални формации на една сцена",
-      "date": "2026-12-07",
-      "time": "14:00",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "В Добрич ще се проведат коледни концерти, при които ще се съберат различни музикални формации на една сцена.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/kolednite-koncerti-v-dobrich-sybirat-razlichni-muzikalni-formacii-na-edna-scena-video-/118400"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Констанца: Паула Селинг – \"Коледната магия\"",
-          "description": "Паула Селинг се представя в Младежкия мултифункционален образователен център \"Жан Константин\" със своя спектакъл \"Коледната магия\" на 7 декември от 18:00 часа."
-        },
-        "en": {
-          "title": "Constanta: Paula Seling – \"The Magic of Christmas\"",
-          "description": "Paula Seling presents in the Multifunctional Educational Center for Youth \"Jean Constantin\" with her show \"The Magic of Christmas\" on December 7 at 18:00."
-        },
-        "ro": {
-          "title": "Constanta: Paula Seling – “Magia Crăciunului”",
-          "description": "Paula Seling se prezentă în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin” cu spectacolul său „Magia Crăciunului” la data de 7 decembrie la ora 18:00."
-        }
-      },
-      "id": 808,
-      "title": "Constanta: Paula Seling – “Magia Crăciunului”",
-      "date": "2026-12-07",
-      "time": "18:00",
-      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
+      "location": "Шабла",
       "category": "other",
-      "description": "Paula Seling se prezentă în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin” cu spectacolul său „Magia Crăciunului” la data de 7 decembrie la ora 18:00.",
+      "description": "ЦСРИ спечели титлата за най-вкусна рибена чорба на четвъртото издание на Празника на рибената чорба в Шабла.",
       "sources": [
         {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-paula-seling-magia-craciunului/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-paula-seling-magia-craciunului-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледен панаир в Констанца 2026 – Археологически парк",
-          "description": "Коледа в Констанца 2026 ще се проведе в Археологическия парк от 7 декември до 27 декември."
-        },
-        "en": {
-          "title": "Christmas Fair in Constanta 2026 – Archaeological Park",
-          "description": "Christmas in Constanta 2026 will take place in the Archaeological Park from December 7th to December 27th."
-        },
-        "ro": {
-          "title": "Târgul de Crăciun din Constanța 2026 – Parcul Arheologic",
-          "description": "Crăciunul din Constanța 2026 se va desfășura în Parcul Arheologic din 7 decembrie până la 27 decembrie."
-        }
-      },
-      "id": 795,
-      "title": "Târgul de Crăciun din Constanța 2026 – Parcul Arheologic",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "location": "Parcul Arheologic Constanta",
-      "category": "other",
-      "description": "Turneu național de spargator de nuci care va avea loc la Casa de Cultură a Sindicatelor din Constanța pe 6 decembrie 2026 la ora 19:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/targul-de-craciun-din-constanta-2026-parcul-arheologic/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/spargatorul-de-nuci-turneu-national-constanta/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/old-love-constanta/"
+          "source_id": "shabla_novini",
+          "source_name": "Shabla.bg — Novini (News)",
+          "url": "https://shabla.bg/czsri-pokori-zhurito-i-specheli-titlata-naj-vkusna-ribena-chorba-na-chetvartoto-izdanie-na-praznika-na-ribenata-chorba-2026-v-shabla/"
         }
       ]
     },
@@ -358,6 +223,36 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/bohemi-opera/p133.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледната изложба на художниците в Силистра",
+          "description": "Коледната изложба на художниците в Силистра ще се открива на 9 декември."
+        },
+        "en": {
+          "title": "The Christmas exhibition of the artists in Silistra",
+          "description": "The Christmas exhibition of the artists in Silistra will open on December 9."
+        },
+        "ro": {
+          "title": "Expoziția de Crăciun a artiștilor din Silistra",
+          "description": "Expoziția de Crăciun a artiștilor din Silistra va fi inaugurată în 9 decembrie."
+        }
+      },
+      "id": 985,
+      "title": "Коледната изложба на художниците в Силистра",
+      "date": "2026-12-09",
+      "time": "",
+      "location": "Силистра",
+      "category": "exhibition",
+      "description": "Коледната изложба на художниците в Силистра ще се открива на 9 декември.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/08/kolednata-izlozhba-na-hudozhnitsite-v-silistra-se-otkriva-na-9-dekemvri"
         }
       ]
     },
@@ -2683,6 +2578,11 @@
           "source_id": "ziua_constanta",
           "source_name": "Ziua de Constanta",
           "url": "https://www.ziuaconstanta.ro/informatii/achizitii-licitatii-vanzari/alina-sorescu-spectacole-de-magie-si-artisti-pop-pe-lista-optiunilor-pentru-targul-de-craciun-din-parcul-arheologic-constanta-962470.html"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/regina-mama-constanta/"
         }
       ]
     },
@@ -4128,6 +4028,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/piazzolla-tango-night-concert-de-tango-argentinian-pian-si-bandoneon/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/08/regal-vienez-regina-mama-sa-moara-bubi/"
         }
       ]
     },
@@ -4648,6 +4553,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/25/hexe-regatul-magiei-hexed-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/08/jim-morrison-o-ruga-americana/"
         }
       ]
     },
@@ -5178,6 +5088,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/05/holidazed-acasa-de-sarbatori-serial/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/08/filme-de-craciun-diva-program-decembrie/"
         }
       ]
     },
@@ -5622,7 +5537,7 @@
       "time": "",
       "location": "VIDEODOME",
       "category": "other",
-      "description": "Показване на видеохудожническите работи „Прям до ада“ и „Прям до ада върнеше“ от Алекс Коц.",
+      "description": "A screening of the 2012 film 'Astérix and Obélix: God Save Britannia' directed by Laurent Tirard.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -5633,6 +5548,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/24/straight-to-hell-returns-alex-cox-punk/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/08/asterix-obelix-god-save-britannia/"
         }
       ]
     },
@@ -7768,6 +7688,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/spargatorul-de-nuci-constanta-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/raoul-casa-sindicatelor-constanta/"
         }
       ]
     },
@@ -8067,7 +7992,7 @@
       "time": "",
       "location": "",
       "category": "theater",
-      "description": "Old Love” is a romantic comedy in two acts with personal drama notes, telling the story with a happy ending.",
+      "description": "Old Love” is a romantic comedy in two acts with personal drama notes, telling a happily-ever-after story in a minimalist, austere setting with a few white furniture pieces.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -8403,6 +8328,96 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/06/amphitrio-live-at-the-radio-hall/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Шахматистите на Балчик с призови класирания в шест турнира през октомври и ноември",
+          "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания."
+        },
+        "en": {
+          "title": "Chess players of Balchik with prize placements in six tournaments in October and November",
+          "description": "Chess players from Balchik will compete in six tournaments in October and November, with prize money for the runner-ups."
+        },
+        "ro": {
+          "title": "Șahisții din Balcic au obținut premii în șase turnee din octombrie și noiembrie",
+          "description": "Șahisții din Balcic vor concura în șase turnee în octombrie și noiembrie, cu turnee de calificare."
+        }
+      },
+      "id": 983,
+      "title": "Шахматистите на Балчик с призови класирания в шест турнира през октомври и ноември",
+      "date": "",
+      "time": "",
+      "location": "Балчик",
+      "category": "other",
+      "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/shahmatistite-na-balchik-s-prizovi-klasiraniya-v-shest-turnira-prez-oktomvri-i-noemvri-p733766"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
+          "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра."
+        },
+        "en": {
+          "title": "Young chess players from the ODC in Silistra competed in a tournament",
+          "description": "Young chess players from ODK (Odessa Chess Club) compete in a tournament in Silistra."
+        },
+        "ro": {
+          "title": "Tinerii jucători de șah de la ODK din Silistra și-au măsurat forțele într-un turneu",
+          "description": "Tinerii jucători de șah de la ODK (Odessa Druzina Kalitvenici) concurează într-un turneu în Silistra."
+        }
+      },
+      "id": 984,
+      "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
+      "date": "",
+      "time": "",
+      "location": "Силистра",
+      "category": "other",
+      "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/08/mladite-shahmatisti-ot-odk-v-silistra-premeriha-sili-v-turnir"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Пет града, пет пълни зали: завършват първия етап от турнето си „Изкуство и прецизност“",
+          "description": "B.U.G. Mafia завършват първия етап от турнето си с изпълнения в пет различни зали в пет града под надслов \"Изкуство и прецизност\"."
+        },
+        "en": {
+          "title": "Five cities, five full halls: B.U.G. Mafia finishes the first stage of the \"Art And Precision\" tour",
+          "description": "B.U.G. Mafia concludes the first stage of its tour with performances in five different venues in five cities, under the name \"Art And Precision\"."
+        },
+        "ro": {
+          "title": "Cinci orașe, cinci săli pline: B.U.G. Mafia încheie prima etapă a turneului „Artă Și Precizie”",
+          "description": "B.U.G. Mafia încheie prima etapă a turneului său cu spectacole în cinci diferite săli din cinci orașe, sub numele de „Artă Și Precizie”."
+        }
+      },
+      "id": 986,
+      "title": "Cinci orașe, cinci săli pline: B.U.G. Mafia încheie prima etapă a turneului „Artă Și Precizie”",
+      "date": "",
+      "time": "",
+      "location": "Cinci săli diferite în cinci orașe",
+      "category": "other",
+      "description": "B.U.G. Mafia încheie prima etapă a turneului său cu spectacole în cinci diferite săli din cinci orașe, sub numele de „Artă Și Precizie”.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/08/b-u-g-mafia-incheie-prima-etapa-turneu/"
         }
       ]
     },
