@@ -1,201 +1,6 @@
 {
-  "generated_at": "2026-12-08T15:21:42.122967+00:00",
+  "generated_at": "2026-12-09T17:54:41.106015+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "ЦСРИ покори журито и спечели титлата „Най-вкусна рибена чорба“ на четвъртото издание на Празника на рибената чорба, 2026 в Шабла",
-          "description": "ЦСРИ спечели титлата за най-вкусна рибена чорба на четвъртото издание на Празника на рибената чорба в Шабла."
-        },
-        "en": {
-          "title": "CSIR conquered the jury and won the title \"Most Delicious Fish Soup\" at the fourth edition of the Fish Soup Festival, 2026 in Shabla",
-          "description": "CSRI won the title of the most delicious fish soup at the fourth edition of the Fish Soup Festival in Shabla."
-        },
-        "ro": {
-          "title": "CSRI a cucerit juriul și a câștigat titlul \"Cea mai delicioasă supă de pește\" la cea de-a patra ediție a Festivalului de supă de pește, 2026 în Shabla",
-          "description": "CSRI a câștigat titlul de cea mai delicioasă supă de pește la cea de-a patra ediție a Festivalului Supelor de Pește din Shabla."
-        }
-      },
-      "id": 982,
-      "title": "ЦСРИ покори журито и спечели титлата „Най-вкусна рибена чорба“ на четвъртото издание на Празника на рибената чорба, 2026 в Шабла",
-      "date": "2026-12-08",
-      "time": "",
-      "location": "Шабла",
-      "category": "other",
-      "description": "ЦСРИ спечели титлата за най-вкусна рибена чорба на четвъртото издание на Празника на рибената чорба в Шабла.",
-      "sources": [
-        {
-          "source_id": "shabla_novini",
-          "source_name": "Shabla.bg — Novini (News)",
-          "url": "https://shabla.bg/czsri-pokori-zhurito-i-specheli-titlata-naj-vkusna-ribena-chorba-na-chetvartoto-izdanie-na-praznika-na-ribenata-chorba-2026-v-shabla/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "УСМИВКАТА НА МУЗИКАТА – Национален театър за опера и балет \"Олег Дановски\" Констанца",
-          "description": "Когато музиката се усмихва, сцената се превръща: \"Усмивката на музиката"
-        },
-        "en": {
-          "title": "THE SMILE OF MUSIC – National Theatre of Opera and Ballet \"Oleg Danovski\" Constanta",
-          "description": "When the music smiles, the scene turns: \"The Smile of Music"
-        },
-        "ro": {
-          "title": "ZAMBETUL MUZICII – Teatrul Național de Operă și Balet „Oleg Danovski” Constanta",
-          "description": "Când muzica zâmbește, scena se transformă: „Zâmbetul Muzicii"
-        }
-      },
-      "id": 133,
-      "title": "ZAMBETUL MUZICII – Teatrul Național de Operă și Balet „Oleg Danovski” Constanta",
-      "date": "2026-12-08",
-      "time": "17:00",
-      "location": "Colegiul Național de Arte Regina Maria",
-      "category": "other",
-      "description": "byron este una dintre cele mai consistente și inventive prezențe din muzica românească a ultimelor două decenii. A fișierat în 2006 și a crescut organic, construind o comunitate loială și implicată în jurul muzicii sale.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/zambetul-muzicii-teatrul-national-de-opera-si-balet-oleg-danovski-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/11/unklfnkl-maria-mashuka-spooky-spooky/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/16/incepe-festivalul-national-de-teatru-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/18/encens-roi-parfumul-lunii-octombrie-2026/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/23/jocurile-perfecte-de-halloween/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/stand-up-comedy-cu-dracea-carje-moise-si-drobota/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/29/calendarul-de-advent-care-se-potriveste/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/pisica-doldora-de-bani-si-nepotii-ei-orfani/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/concert-aniversar-byron-20-de-ani/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/03/pauza-de-care-hormonii-tai-aveau-nevoie/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/10/spargatorul-de-nuci-in-turneu-national/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/mofturi-si-moftangii-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/13/east-of-eden-netflix-florence-pugh/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/spectacol-de-balet/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/14/isabelle-huppert-in-povesti-paralele/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/arta-elegantei-workshop-de-stil/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/printesa-purcelusa-de-dumitru-crudu/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/two-men-show-natanticu-si-edi-radoi/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/26/sex-pistols-anarchy-in-the-uk-50-de-ani/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/26/cocktailuri-cu-saramura/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/caravana-coca-cola-de-craciun-2026/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/03/corul-madrigal-turneul-craciun/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледен благотворителен концерт, 12-то издание",
-          "description": "Този благотворителен концерт, който е в това издание от 12-ти, ще се проведе във вторник, 8 декември от 18:00 часа в Многофункционален образователен младежки център \"Жан Константин\"."
-        },
-        "en": {
-          "title": "Christmas Charity Concert, XII-th edition",
-          "description": "This charity concert, which is in this edition from the 12th, will take place on Tuesday, December 8 at 18:00 in the Multifunctional Educational Center for Youth \"Jean Constantin\"."
-        },
-        "ro": {
-          "title": "Concert Caritabil de Craciun, editia a XII-a",
-          "description": "Acest concert caritabil, care este în această editie de la a 12-a, va avea loc marți, 8 decembrie la ora 18:00 în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”."
-        }
-      },
-      "id": 883,
-      "title": "Concert Caritabil de Craciun, editia a XII-a",
-      "date": "2026-12-08",
-      "time": "18:00",
-      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
-      "category": "concert",
-      "description": "Acest concert caritabil, care este în această editie de la a 12-a, va avea loc marți, 8 decembrie la ora 18:00 în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-caritabil-de-craciun-editia-a-xii-a/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -253,6 +58,66 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/12/08/kolednata-izlozhba-na-hudozhnitsite-v-silistra-se-otkriva-na-9-dekemvri"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Фермерският пазар в Добрич отбелязва Деня на Майката Земя с празник на българския боб",
+          "description": "Фермерският пазар в Добрич организира празник за Деня на Майката Земя, посветен на българския боб."
+        },
+        "en": {
+          "title": "The Farmers Market in Dobrich Celebrates Mother Earth Day with a Celebration of Bulgarian Beans",
+          "description": "The Farmers’ Market in Dobrich organized a celebration for Mother Earth’s Day dedicated to Bulgarian beans."
+        },
+        "ro": {
+          "title": "Piața fermierilor din Dobrici sărbătorește Ziua Mamei Pământ cu o sărbătoare a fasolei bulgare",
+          "description": "Piața fermierilor din Dobrich organizează o sărbătoare de Ziua Mamei Pământ, dedicată fasolei bulgare."
+        }
+      },
+      "id": 988,
+      "title": "Фермерският пазар в Добрич отбелязва Деня на Майката Земя с празник на българския боб",
+      "date": "2026-12-09",
+      "time": "",
+      "location": "Добрич",
+      "category": "other",
+      "description": "Фермерският пазар в Добрич организира празник за Деня на Майката Земя, посветен на българския боб.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/fermerskiqt-pazar-v-dobrich-otbelqzva-denq-na-maikata-zemq-s-praznik-na-bylgarskiq-bob/118455"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Васил Петров - специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“",
+          "description": "Васил Петров ще бъде специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“ на 09.12.2026 г. в 10:22 ч."
+        },
+        "en": {
+          "title": "Vasil Petrov - special guest at the concert of BKO – Dobrich and the Children's Choir \"Maestro Zahari Mednikarov\"",
+          "description": "Vasil Petrov will be a special guest at the concert of BCO – Dobrich and the Children's Choir \"Maestro Zahari Mednikarov\" on 09.12.2026 at 10:22 a.m."
+        },
+        "ro": {
+          "title": "Vasil Petrov - invitat special la concertul BKO - Dobrich și Corul de Copii \"Maestro Zahari Mednikarov\"",
+          "description": "Vasil Petrov va fi invitat special la concertul BKO – Dobrich și Corul de Copii \"Maestro Zahari Mednikarov\" pe 09.12.2026 la ora 10:22."
+        }
+      },
+      "id": 989,
+      "title": "Васил Петров - специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“",
+      "date": "2026-12-09",
+      "time": "10:22",
+      "location": "БКО – Добрич",
+      "category": "concert",
+      "description": "Васил Петров ще бъде специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“ на 09.12.2026 г. в 10:22 ч.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/vasil-petrov-specialen-gost-na-koncerta-na-bko-dobrich-i-detski-hor-maestro-zahari-mednikarov/118450"
         }
       ]
     },
@@ -383,6 +248,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/02/harry-potter-si-piatra-filosofala-serial/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/sebastian-stan-edward-aninaru-premii/"
         }
       ]
     },
@@ -1958,6 +1828,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/constanta-concert-de-colinde-paula-hriscu-domnu-pamantului-invitat-alexandru-zarandean/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/raoul-de-dragul-tau-constanta/"
         }
       ]
     },
@@ -2978,6 +2853,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/07/mulletul-punk-reinventat-zendaya/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/kinedok-incheie-un-an-de-documentare/"
         }
       ]
     },
@@ -4033,6 +3913,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/08/regal-vienez-regina-mama-sa-moara-bubi/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/manichiura-cherry-cola-tendinte-unghii/"
         }
       ]
     },
@@ -8418,6 +8303,96 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/08/b-u-g-mafia-incheie-prima-etapa-turneu/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Безплатна бира задава тона на комедията \"Късмет два пъти\" с нова песен, \"Веднъж в живота\"",
+          "description": "Безплатна бира започва да насърчава нова комедийна пиеса, \"Веднъж в живота\", в сериозно шоу."
+        },
+        "en": {
+          "title": "Free Beer sets the tone for the comedy \"Lucky Twice\" with a new track, \"Once in a Lifetime\"",
+          "description": "Free Beer begins to promote a new comedy play, \"Once in a Lifetime,\" in a series of shows."
+        },
+        "ro": {
+          "title": "Bere Gratis dă tonul comediei „Norocos de două ori” cu o nouă piesă, „O dată în viață”",
+          "description": "Bere Gratis începe să promoveze o nouă piesă de comediă, „O dată în viață”, într-o serioasă de spectacole."
+        }
+      },
+      "id": 991,
+      "title": "Bere Gratis dă tonul comediei „Norocos de două ori” cu o nouă piesă, „O dată în viață”",
+      "date": "",
+      "time": "",
+      "location": "Bere Gratis",
+      "category": "other",
+      "description": "Bere Gratis începe să promoveze o nouă piesă de comediă, „O dată în viață”, într-o serioasă de spectacole.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/bere-gratis-da-tonul-comediei-noua-piesa/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "ПРАЗНУВАЙТЕ: Олтре предлага празничен гардероб, в който черното е главният герой",
+          "description": "Освен това насочва празничен гардероб, в който черните цветове са основните презентации, насърчаващи тематично нощно преживяване."
+        },
+        "en": {
+          "title": "SHINE & CELEBRATE: Oltre proposes a festive wardrobe in which black is the protagonist",
+          "description": "Beyond directs a festive wardrobe in which black colors are the main presentations, promoting a themed night experience."
+        },
+        "ro": {
+          "title": "SHINE & CELEBRATE: Oltre propune o garderobă festivă în care negrul este protagonistul",
+          "description": "Oltre îndreaptă o garderobă festivă în care culorile negre sunt prezentăriile principale, promovând o experiență de noapte tematică."
+        }
+      },
+      "id": 992,
+      "title": "SHINE & CELEBRATE: Oltre propune o garderobă festivă în care negrul este protagonistul",
+      "date": "",
+      "time": "",
+      "location": "Oltre",
+      "category": "adult_18+",
+      "description": "Oltre îndreaptă o garderobă festivă în care culorile negre sunt prezentăriile principale, promovând o experiență de noapte tematică.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/oltre-colectia-party-2026-revelion/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "2-ри живот, приготвен за красота",
+          "description": "Нов проект, който превръща съставка от пивоварната индустрия в история за красота в козметиката."
+        },
+        "en": {
+          "title": "Life Brewed to Beauty",
+          "description": "A new project that transforms an ingredient from the beer industry into a beauty story in the field of cosmetics."
+        },
+        "ro": {
+          "title": "2nd Life Brewed to Beauty",
+          "description": "Un nou proiect care transformă un ingredient din industria berii într-o poveste de frumusețe în domeniul cosmeticii."
+        }
+      },
+      "id": 993,
+      "title": "2nd Life Brewed to Beauty",
+      "date": "",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Un nou proiect care transformă un ingredient din industria berii într-o poveste de frumusețe în domeniul cosmeticii.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/2nd-life-brewed-to-beauty-cosmetice/"
         }
       ]
     },
