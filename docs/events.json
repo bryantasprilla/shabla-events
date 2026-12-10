@@ -1,123 +1,68 @@
 {
-  "generated_at": "2026-12-09T17:54:41.106015+00:00",
+  "generated_at": "2026-12-10T19:26:03.169668+00:00",
   "events": [
     {
       "translations": {
         "bg": {
-          "title": "Бохеми",
-          "description": "Театърна постановка "
+          "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
+          "description": "Легендарният артист Неда Украден приежда в Варна за летен концерт."
         },
         "en": {
-          "title": "Bohemians",
-          "description": "Theatre production"
+          "title": "The legendary Neda Ukraden arrives in Varna for an unforgettable summer concert!",
+          "description": "The legendary artist Neda Ukradena is coming to Varna for a summer concert."
         },
         "ro": {
-          "title": "Boemia",
-          "description": "O producție de teatru"
+          "title": "Legendara Neda Ukraden sosește la Varna pentru un concert de vară de neuitat!",
+          "description": "Artista legendară Neda Ukradena vine la Varna pentru un concert de vară."
         }
       },
-      "id": 742,
-      "title": "Бохеми",
-      "date": "2026-12-09",
+      "id": 995,
+      "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
+      "date": "2026-12-10",
       "time": "",
-      "location": "",
-      "category": "theater",
-      "description": "Театърна постановка ",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/bohemi-opera/p133.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледната изложба на художниците в Силистра",
-          "description": "Коледната изложба на художниците в Силистра ще се открива на 9 декември."
-        },
-        "en": {
-          "title": "The Christmas exhibition of the artists in Silistra",
-          "description": "The Christmas exhibition of the artists in Silistra will open on December 9."
-        },
-        "ro": {
-          "title": "Expoziția de Crăciun a artiștilor din Silistra",
-          "description": "Expoziția de Crăciun a artiștilor din Silistra va fi inaugurată în 9 decembrie."
-        }
-      },
-      "id": 985,
-      "title": "Коледната изложба на художниците в Силистра",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Силистра",
-      "category": "exhibition",
-      "description": "Коледната изложба на художниците в Силистра ще се открива на 9 декември.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/08/kolednata-izlozhba-na-hudozhnitsite-v-silistra-se-otkriva-na-9-dekemvri"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Фермерският пазар в Добрич отбелязва Деня на Майката Земя с празник на българския боб",
-          "description": "Фермерският пазар в Добрич организира празник за Деня на Майката Земя, посветен на българския боб."
-        },
-        "en": {
-          "title": "The Farmers Market in Dobrich Celebrates Mother Earth Day with a Celebration of Bulgarian Beans",
-          "description": "The Farmers’ Market in Dobrich organized a celebration for Mother Earth’s Day dedicated to Bulgarian beans."
-        },
-        "ro": {
-          "title": "Piața fermierilor din Dobrici sărbătorește Ziua Mamei Pământ cu o sărbătoare a fasolei bulgare",
-          "description": "Piața fermierilor din Dobrich organizează o sărbătoare de Ziua Mamei Pământ, dedicată fasolei bulgare."
-        }
-      },
-      "id": 988,
-      "title": "Фермерският пазар в Добрич отбелязва Деня на Майката Земя с празник на българския боб",
-      "date": "2026-12-09",
-      "time": "",
-      "location": "Добрич",
-      "category": "other",
-      "description": "Фермерският пазар в Добрич организира празник за Деня на Майката Земя, посветен на българския боб.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/fermerskiqt-pazar-v-dobrich-otbelqzva-denq-na-maikata-zemq-s-praznik-na-bylgarskiq-bob/118455"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Васил Петров - специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“",
-          "description": "Васил Петров ще бъде специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“ на 09.12.2026 г. в 10:22 ч."
-        },
-        "en": {
-          "title": "Vasil Petrov - special guest at the concert of BKO – Dobrich and the Children's Choir \"Maestro Zahari Mednikarov\"",
-          "description": "Vasil Petrov will be a special guest at the concert of BCO – Dobrich and the Children's Choir \"Maestro Zahari Mednikarov\" on 09.12.2026 at 10:22 a.m."
-        },
-        "ro": {
-          "title": "Vasil Petrov - invitat special la concertul BKO - Dobrich și Corul de Copii \"Maestro Zahari Mednikarov\"",
-          "description": "Vasil Petrov va fi invitat special la concertul BKO – Dobrich și Corul de Copii \"Maestro Zahari Mednikarov\" pe 09.12.2026 la ora 10:22."
-        }
-      },
-      "id": 989,
-      "title": "Васил Петров - специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“",
-      "date": "2026-12-09",
-      "time": "10:22",
-      "location": "БКО – Добрич",
+      "location": "Варна",
       "category": "concert",
-      "description": "Васил Петров ще бъде специален гост на концерта на БКО – Добрич и Детски хор „Маестро Захари Медникаров“ на 09.12.2026 г. в 10:22 ч.",
+      "description": "Легендарният артист Неда Украден приежда в Варна за летен концерт.",
       "sources": [
         {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/vasil-petrov-specialen-gost-na-koncerta-na-bko-dobrich-i-detski-hor-maestro-zahari-mednikarov/118450"
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/10/legendarnata-neda-ukraden-pristiga-vav-varna-za-nezabravim-leten-konczert/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Международен Шекспиров фестивал Крайова",
+          "description": "Международният фестивал \"Шекспир\" в Крайова спечели Златната награда за високи постижения на румънската награда за връзки с обществеността 2026 г., но няма подробности за датата и мястото на събитието."
+        },
+        "en": {
+          "title": "International Shakespeare festival Craiova",
+          "description": "The International Shakespeare Festival Craiova won the Golden Award for Excellence at the Romanian PR Award 2026, but there are no details about the date and place of the event."
+        },
+        "ro": {
+          "title": "Festivalul Internațional Shakespeare Craiova",
+          "description": "Festivalul Internațional Shakespeare Craiova a câștigat premiul Golden Award for Excellence la Romanian PR Award 2026, dar nu sunt detaliile despre data și locul evenimentului."
+        }
+      },
+      "id": 838,
+      "title": "Festivalul Internațional Shakespeare Craiova",
+      "date": "2026-12-10",
+      "time": "17:00",
+      "location": "Festivalul Românesc de Judo",
+      "category": "other",
+      "description": "Festivalul Internațional Shakespeare Craiova a câștigat premiul Golden Award for Excellence la Romanian PR Award 2026, dar nu sunt detaliile despre data și locul evenimentului.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/24/shakespeare-craiova-romanian-pr-award/"
+        },
+        {
+          "source_id": "ziua_constanta",
+          "source_name": "Ziua de Constanta",
+          "url": "https://www.ziuaconstanta.ro/stiri/sport/cs-marina-constanta-eric-nitica-pe-podium-la-festivalul-romanesc-de-judo-clasare-buna-si-pentru-eduard-fratila-galerie-foto-video-963588.html"
         }
       ]
     },
@@ -209,6 +154,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Над 100 участници ще се включат в коледните концерти на НЧ „Йордан Йовков – 1870 г.“ в Добрич",
+          "description": "Более 100 участников примчатся к концертам в честь Йордан Йовков в Добрич, которые пройдут 10 декабря в 19:40."
+        },
+        "en": {
+          "title": "More than 100 participants will take part in the Christmas concerts of the National Choir \"Jordan Yovkov - 1870\" in Dobrich",
+          "description": "More than 100 participants will join the concerts in honor of Jordan Yovkov in Dobrich, which will take place on December 10 at 19:40."
+        },
+        "ro": {
+          "title": "Peste 100 de participanți vor participa la concertele de Crăciun ale CN \"Jordan Yovkov - 1870\" din Dobrici",
+          "description": "Peste 100 de participanți se vor alătura concertelor în onoarea lui Iordan Iovkov la Dobrici, care vor avea loc pe 10 decembrie la ora 19:40."
+        }
+      },
+      "id": 994,
+      "title": "Над 100 участници ще се включат в коледните концерти на НЧ „Йордан Йовков – 1870 г.“ в Добрич",
+      "date": "2026-12-10",
+      "time": "19:40",
+      "location": "НЧ „Йордан Йовков – 1870 г.“",
+      "category": "concert",
+      "description": "Более 100 участников примчатся к концертам в честь Йордан Йовков в Добрич, которые пройдут 10 декабря в 19:40.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/nad-100-uchastnitsi-shte-se-vklyuchat-v-kolednite-kontserti-na-nch-„yordan-yovkov-–-1870-g“-v-dobrich-p733861"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Маша и мечока",
           "description": "Представлението на детския театър \"Маша и Урсула\" в Златното парти, организирано съвместно с детския театър Piciul Julien от Кишинев."
         },
@@ -253,46 +228,6 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/09/sebastian-stan-edward-aninaru-premii/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "На хубавия син Дунав",
-          "description": "An event titled 'На хубавия син Дунав' scheduled for Friday, December 11, 2026 in Varna."
-        },
-        "en": {
-          "title": "On the beautiful son Danube",
-          "description": "An event titled 'Na хубавия син Дунав' scheduled for Friday, December 11, 2026 in Varna."
-        },
-        "ro": {
-          "title": "Pe frumosul fiu al Dunării",
-          "description": "Un eveniment intitulat 'На хубавия син Дунав' programat pentru vineri, 11 decembrie 2026 în Varna."
-        }
-      },
-      "id": 625,
-      "title": "На хубавия син Дунав",
-      "date": "2026-12-11",
-      "time": "",
-      "location": "Varna",
-      "category": "other",
-      "description": "Изложбата се посветява на магията на бусинската керамика и е организирана в Историческия музей в Каварна.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/na-hubaviya-sin-dunav/p1350.html"
-        },
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/trima-krale/p1356.html"
-        },
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/magiyata-na-businskata-keramika-ozhivyava-v-izlozhba-v-istoricheskiya-muzey-v-kavarna-p733077"
         }
       ]
     },
@@ -513,6 +448,51 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/tudor-gheorghe-iarna-10/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "На хубавия син Дунав",
+          "description": "An event titled 'На хубавия син Дунав' scheduled for Friday, December 11, 2026 in Varna."
+        },
+        "en": {
+          "title": "On the beautiful son Danube",
+          "description": "An event titled 'Na хубавия син Дунав' scheduled for Friday, December 11, 2026 in Varna."
+        },
+        "ro": {
+          "title": "Pe frumosul fiu al Dunării",
+          "description": "Un eveniment intitulat 'На хубавия син Дунав' programat pentru vineri, 11 decembrie 2026 în Varna."
+        }
+      },
+      "id": 625,
+      "title": "На хубавия син Дунав",
+      "date": "2026-12-11",
+      "time": "19:36",
+      "location": "Varna",
+      "category": "other",
+      "description": "Изложбата се посветява на магията на бусинската керамика и е организирана в Историческия музей в Каварна.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/na-hubaviya-sin-dunav/p1350.html"
+        },
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/trima-krale/p1356.html"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/magiyata-na-businskata-keramika-ozhivyava-v-izlozhba-v-istoricheskiya-muzey-v-kavarna-p733077"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/koledno-valshebstvo-ozhivyava-v-izlozhba-na-mladite-talanti-ot-odk-–-kavarna-p733860"
         }
       ]
     },
@@ -7304,36 +7284,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Международен Шекспиров фестивал Крайова",
-          "description": "Международният фестивал \"Шекспир\" в Крайова спечели Златната награда за високи постижения на румънската награда за връзки с обществеността 2026 г., но няма подробности за датата и мястото на събитието."
-        },
-        "en": {
-          "title": "International Shakespeare festival Craiova",
-          "description": "The International Shakespeare Festival Craiova won the Golden Award for Excellence at the Romanian PR Award 2026, but there are no details about the date and place of the event."
-        },
-        "ro": {
-          "title": "Festivalul Internațional Shakespeare Craiova",
-          "description": "Festivalul Internațional Shakespeare Craiova a câștigat premiul Golden Award for Excellence la Romanian PR Award 2026, dar nu sunt detaliile despre data și locul evenimentului."
-        }
-      },
-      "id": 838,
-      "title": "Festivalul Internațional Shakespeare Craiova",
-      "date": "",
-      "time": "",
-      "location": "",
-      "category": "other",
-      "description": "Festivalul Internațional Shakespeare Craiova a câștigat premiul Golden Award for Excellence la Romanian PR Award 2026, dar nu sunt detaliile despre data și locul evenimentului.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/24/shakespeare-craiova-romanian-pr-award/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "Виенският крал носи магията на Коледа",
           "description": "Регал Виенез организира 39 концерта през декември в 27 града в Румъния, носейки магията на Коледа."
         },
@@ -7823,36 +7773,6 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/craciun-casa-lemnului-domeniul-peles/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Моят град: Богата коледна програма с концерти и събития в Добрич през декември",
-          "description": "Мunicipal announcement for a rich Christmas program with concerts and events in Dobrich in December."
-        },
-        "en": {
-          "title": "My city: Rich Christmas program with concerts and events in Dobrich in December",
-          "description": "The city announced a rich Christmas program with concerts and events in Dobrich in December."
-        },
-        "ro": {
-          "title": "Orașul meu: Program bogat de Crăciun cu concerte și evenimente în Dobrich în decembrie",
-          "description": "Anunțul municipal pentru un bogat program de Crăciun cu concerte și evenimente în Dobrich în decembrie."
-        }
-      },
-      "id": 946,
-      "title": "Моят град: Богата коледна програма с концерти и събития в Добрич през декември",
-      "date": "",
-      "time": "",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "Мunicipal announcement for a rich Christmas program with concerts and events in Dobrich in December.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/moqt-grad-bogata-koledna-programa-s-koncerti-i-sybitiq-v-dobrich-prez-dekemvri-video-/118346"
         }
       ]
     },
@@ -8393,6 +8313,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/09/2nd-life-brewed-to-beauty-cosmetice/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Художниците в Силистра откриха годишната си коледна изложба",
+          "description": "Художниците в Силистра отвориха годишната си коледна изложба."
+        },
+        "en": {
+          "title": "Artists in Silistra opened their annual Christmas exhibition",
+          "description": "The artists in Silistra opened their annual Christmas exhibition."
+        },
+        "ro": {
+          "title": "Artiștii din Silistra își deschid expoziția anuală de Crăciun",
+          "description": "Artiștii din Silistra au inaugurat expoziția anuală de Crăciun."
+        }
+      },
+      "id": 996,
+      "title": "Художниците в Силистра откриха годишната си коледна изложба",
+      "date": "",
+      "time": "",
+      "location": "Силистра",
+      "category": "exhibition",
+      "description": "Художниците в Силистра отвориха годишната си коледна изложба.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/10/hudozhnitsite-v-silistra-otkriha-godishnata-si-koledna-izlozhba"
         }
       ]
     },
