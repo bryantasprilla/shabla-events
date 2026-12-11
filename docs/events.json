@@ -1,186 +1,6 @@
 {
-  "generated_at": "2026-12-10T19:26:03.169668+00:00",
+  "generated_at": "2026-12-11T20:49:24.272535+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
-          "description": "Легендарният артист Неда Украден приежда в Варна за летен концерт."
-        },
-        "en": {
-          "title": "The legendary Neda Ukraden arrives in Varna for an unforgettable summer concert!",
-          "description": "The legendary artist Neda Ukradena is coming to Varna for a summer concert."
-        },
-        "ro": {
-          "title": "Legendara Neda Ukraden sosește la Varna pentru un concert de vară de neuitat!",
-          "description": "Artista legendară Neda Ukradena vine la Varna pentru un concert de vară."
-        }
-      },
-      "id": 995,
-      "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
-      "date": "2026-12-10",
-      "time": "",
-      "location": "Варна",
-      "category": "concert",
-      "description": "Легендарният артист Неда Украден приежда в Варна за летен концерт.",
-      "sources": [
-        {
-          "source_id": "budna_varna",
-          "source_name": "Budna Varna",
-          "url": "https://www.budnavarna.com/2026/12/10/legendarnata-neda-ukraden-pristiga-vav-varna-za-nezabravim-leten-konczert/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Международен Шекспиров фестивал Крайова",
-          "description": "Международният фестивал \"Шекспир\" в Крайова спечели Златната награда за високи постижения на румънската награда за връзки с обществеността 2026 г., но няма подробности за датата и мястото на събитието."
-        },
-        "en": {
-          "title": "International Shakespeare festival Craiova",
-          "description": "The International Shakespeare Festival Craiova won the Golden Award for Excellence at the Romanian PR Award 2026, but there are no details about the date and place of the event."
-        },
-        "ro": {
-          "title": "Festivalul Internațional Shakespeare Craiova",
-          "description": "Festivalul Internațional Shakespeare Craiova a câștigat premiul Golden Award for Excellence la Romanian PR Award 2026, dar nu sunt detaliile despre data și locul evenimentului."
-        }
-      },
-      "id": 838,
-      "title": "Festivalul Internațional Shakespeare Craiova",
-      "date": "2026-12-10",
-      "time": "17:00",
-      "location": "Festivalul Românesc de Judo",
-      "category": "other",
-      "description": "Festivalul Internațional Shakespeare Craiova a câștigat premiul Golden Award for Excellence la Romanian PR Award 2026, dar nu sunt detaliile despre data și locul evenimentului.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/24/shakespeare-craiova-romanian-pr-award/"
-        },
-        {
-          "source_id": "ziua_constanta",
-          "source_name": "Ziua de Constanta",
-          "url": "https://www.ziuaconstanta.ro/stiri/sport/cs-marina-constanta-eric-nitica-pe-podium-la-festivalul-romanesc-de-judo-clasare-buna-si-pentru-eduard-fratila-galerie-foto-video-963588.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Стендап комедия @двери",
-          "description": "Стендап комедия в клуб Дорс на четвъртък, 10 декември от 7:00 часа."
-        },
-        "en": {
-          "title": "Stand-up comedy @doors",
-          "description": "Stand-up comedy performance at Doors Club on Thursday, December 10th at 7:00 PM."
-        },
-        "ro": {
-          "title": "Stand-up comedy @doors",
-          "description": "Stand-up comedy performance at Doors Club on Thursday, December 10th at 7:00 PM."
-        }
-      },
-      "id": 429,
-      "title": "Stand-up comedy @doors",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "location": "Doors Club",
-      "category": "other",
-      "description": "Stand-up comedy show featuring Mirică, loana Luiza, Virgil Ciulin, and Mitran at Doors Club in Constanța on December 10th at 7:00 PM.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/stand-up-comedy-doors/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-natanticu-si-edi-radoiu-two-men-show/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-mirica-loana-luiza-virgil-ciulin-si-mitran-mai-glumim-si-noi/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-adelina-madalina-florentin-si-gabi-intre-doi-fie-vorba/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/stand-up-si-crowd-work-cu-gherghe-atentie-se-lucreaza-cu-publicul-constanta/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Устойчива тайна на Дядо Коледа. Изложба \"Моите творчески стъпки\" на ръчно изработени творения",
-          "description": "Изложба на ръчно изработени творби, организирана в рамките на събитието устойчиво."
-        },
-        "en": {
-          "title": "Secret Santa sustainable. My Creative Steps exhibition of handmade creations",
-          "description": "Exhibition of handmade creations organized within the Secret Santa sustainable event."
-        },
-        "ro": {
-          "title": "Secret Santa sustenabil. Expoziție My Creative Steps de creații handmade",
-          "description": "Expoziție de creații handmade organizată în cadrul evenimentului Secret Santa sustenabil."
-        }
-      },
-      "id": 914,
-      "title": "Secret Santa sustenabil. Expoziție My Creative Steps de creații handmade",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "location": "Materium Coffee&More, Constanța, Blvd. Tomis, nr.25",
-      "category": "exhibition",
-      "description": "An event titled 'LIVADA DE VIȘINI' is scheduled for December 11, 2026, at 19:00 on Strada Ion Lahovari nr. 2A in Constanta, Romania.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/secret-santa-sustenabil-expozitie-my-creative-steps-de-creatii-handmade/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/livada-de-visini-3/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Над 100 участници ще се включат в коледните концерти на НЧ „Йордан Йовков – 1870 г.“ в Добрич",
-          "description": "Более 100 участников примчатся к концертам в честь Йордан Йовков в Добрич, которые пройдут 10 декабря в 19:40."
-        },
-        "en": {
-          "title": "More than 100 participants will take part in the Christmas concerts of the National Choir \"Jordan Yovkov - 1870\" in Dobrich",
-          "description": "More than 100 participants will join the concerts in honor of Jordan Yovkov in Dobrich, which will take place on December 10 at 19:40."
-        },
-        "ro": {
-          "title": "Peste 100 de participanți vor participa la concertele de Crăciun ale CN \"Jordan Yovkov - 1870\" din Dobrici",
-          "description": "Peste 100 de participanți se vor alătura concertelor în onoarea lui Iordan Iovkov la Dobrici, care vor avea loc pe 10 decembrie la ora 19:40."
-        }
-      },
-      "id": 994,
-      "title": "Над 100 участници ще се включат в коледните концерти на НЧ „Йордан Йовков – 1870 г.“ в Добрич",
-      "date": "2026-12-10",
-      "time": "19:40",
-      "location": "НЧ „Йордан Йовков – 1870 г.“",
-      "category": "concert",
-      "description": "Более 100 участников примчатся к концертам в честь Йордан Йовков в Добрич, которые пройдут 10 декабря в 19:40.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/nad-100-uchastnitsi-shte-se-vklyuchat-v-kolednite-kontserti-na-nch-„yordan-yovkov-–-1870-g“-v-dobrich-p733861"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -304,6 +124,66 @@
     {
       "translations": {
         "bg": {
+          "title": "Коледен концерт събра жители и гости на село Кардам",
+          "description": "Коледен концерт събрал жители и гости на село Кардам."
+        },
+        "en": {
+          "title": "Christmas concert gathered residents and guests of the village of Kardam",
+          "description": "A Christmas concert gathered residents and guests of Kardam village."
+        },
+        "ro": {
+          "title": "Concertul de Crăciun a reunit locuitorii și oaspeții satului Kardam",
+          "description": "Un concert de Crăciun a adunat locuitorii și oaspeții satului Kardam."
+        }
+      },
+      "id": 998,
+      "title": "Коледен концерт събра жители и гости на село Кардам",
+      "date": "2026-12-11",
+      "time": "",
+      "location": "село Кардам",
+      "category": "concert",
+      "description": "Коледен концерт събрал жители и гости на село Кардам.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/koleden-kontsert-sabra-zhiteli-i-gosti-na-selo-kardam-p733898"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Футзален турнир „Dulovo Cup“ в Дулово",
+          "description": "Футзален турнир „Dulovo Cup“ ще се проведе в Дулово от 11 до 13 декември 2026 година."
+        },
+        "en": {
+          "title": "Futsal tournament \"Dulovo Cup\" in Dulovo",
+          "description": "The futsal tournament \"Dulovo Cup\" will be held in Dulovo from 11 to 13 December 2026."
+        },
+        "ro": {
+          "title": "Turneul de futsal \"Cupa Dulovo\" la Dulovo",
+          "description": "Turneul de futsal \"Dulovo Cup\" va avea loc la Dulovo în perioada 11-13 decembrie 2026."
+        }
+      },
+      "id": 1002,
+      "title": "Футзален турнир „Dulovo Cup“ в Дулово",
+      "date": "2026-12-11",
+      "time": "",
+      "location": "Дулово",
+      "category": "sports",
+      "description": "Футзален турнир „Dulovo Cup“ ще се проведе в Дулово от 11 до 13 декември 2026 година.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/11/futzalen-turnir-dulovo-cup-v-dulovo-ot-11-do-13-dekemvri"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Открийте Хатха Йога 💫 Петък, 11 декември",
           "description": "Събитието в петък, 11 декември, започва в 05:00 и се намира на ул. Калугарени № 22, Констанца."
         },
@@ -328,6 +208,116 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/descopera-hatha-yoga-%f0%9f%92%ab-vineri-11-decembrie/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледно вълшебство",
+          "description": "Изложба на младите таланти в ОДК – Каварна, което ще се проведе на 11 декември 2026 г. от 10:14 ч."
+        },
+        "en": {
+          "title": "A Christmas Magic",
+          "description": "Exhibition of young talents in ODK – Kavarna, which will be held on December 11, 2026 from 10:14 a.m."
+        },
+        "ro": {
+          "title": "Magie de Crăciun",
+          "description": "Expoziția tinerilor talente în ODK – Kavarna, care va avea loc pe 11 decembrie 2026 de la ora 10:14"
+        }
+      },
+      "id": 999,
+      "title": "Коледно вълшебство",
+      "date": "2026-12-11",
+      "time": "10:14",
+      "location": "ОДК – Каварна",
+      "category": "exhibition",
+      "description": "Изложба на младите таланти в ОДК – Каварна, което ще се проведе на 11 декември 2026 г. от 10:14 ч.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/koledno-vylshebstvo-v-izlojba-na-mladite-talanti-ot-odk-kavarna/118502"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Рибарите на перли",
+          "description": "Песцултории де перле - страст, саможертва и съдба на сцената на Констанца. Национален театър за опера и балет \"Олег Дановски\""
+        },
+        "en": {
+          "title": "Pearl Fishermen",
+          "description": "The National Opera and Ballet Theatre \"Oleg Danovski\" (Constanţa, Romania) presents \"The Pearl Seekers - passion, sacrifice and destiny on the Constanţa stage.\""
+        },
+        "ro": {
+          "title": "Pescuitorii de perle",
+          "description": "Песцулторii de perle - pașiune, sacrificiu și destin pe scenă constănțeană. (Pescuitorii de perle - passion, sacrifice and destiny on the Constanța stage.) The National Opera and Ballet Theatre „Oleg Danovski"
+        }
+      },
+      "id": 181,
+      "title": "Pescuitorii de perle",
+      "date": "2026-12-11",
+      "time": "17:00",
+      "location": "Teatrul Național de Operă și Balet „Oleg Danovski",
+      "category": "theater",
+      "description": "Песцулторii de perle - pașiune, sacrificiu și destin pe scenă constănțeană. (Pescuitorii de perle - passion, sacrifice and destiny on the Constanța stage.) The National Opera and Ballet Theatre „Oleg Danovski",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/pescuitorii-de-perle-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/27/giorgio-de-chirico-in-romania-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/27/horror-game-awards-2026-rezultatele/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/29/halo-25-de-ani-jocuri-video/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/02/faq-500-foreo-terapia-lumina-rosie/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/02/violent-night-2-craciun-de-cosmar-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/03/behemoth-2026-pedro-pascal-premiera/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/piazzolla-tango-night-concert-de-tango-argentinian-pian-si-bandoneon/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/08/regal-vienez-regina-mama-sa-moara-bubi/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/09/manichiura-cherry-cola-tendinte-unghii/"
+        },
+        {
+          "source_id": "ziua_constanta",
+          "source_name": "Ziua de Constanta",
+          "url": "https://www.ziuaconstanta.ro/stiri/sport/constanta-alina-pesu-arbitru-fifa-da-startul-cupei-de-iarna-a-arbitrilor-dobrogeni-programul-complet-al-turneului-963706.html"
         }
       ]
     },
@@ -472,7 +462,7 @@
       "time": "19:36",
       "location": "Varna",
       "category": "other",
-      "description": "Изложбата се посветява на магията на бусинската керамика и е организирана в Историческия музей в Каварна.",
+      "description": "Изложбата на творчеството на децата от ЦПЛР – ОДК – Каварна обединява въображението, креативността и художествените умения на възпитаници от различни художествени групи. Изложбата може да бъде разгледана всеки работен ден до края на месец януари.",
       "sources": [
         {
           "source_id": "varna_culture",
@@ -493,6 +483,11 @@
           "source_id": "pronewsdobrich",
           "source_name": "ProNews Dobrich",
           "url": "https://pronewsdobrich.bg/koledno-valshebstvo-ozhivyava-v-izlozhba-na-mladite-talanti-ot-odk-–-kavarna-p733860"
+        },
+        {
+          "source_id": "kavarna_municipality",
+          "source_name": "Kavarna.bg — Novini/Aktualno/Sabitiya",
+          "url": "https://www.kavarna.bg/novini-aktualno-sybitiya/5753-koledno-v-lsebstvo-v-izlozba-na-mladite-talanti-ot-odk-kavarna"
         }
       ]
     },
@@ -713,6 +708,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/constanta-madrigal-concert-extraordinar-de-craciun/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "С юбилеен концерт хор „Добруджански звуци“ отбеляза 125 години от своето създаване (СНИМКИ)",
+          "description": "Хор „Добруджански звуци“ организира юбилейен концерт за отбелязване на 125-годишната годишнина на своето създаване."
+        },
+        "en": {
+          "title": "With a jubilee concert \"Dobrudzhanski Sounds\" choir marked 125 years of its creation (PHOTOS)",
+          "description": "Chorus \"Dobrudzhanski Sounds\" organized a jubilee concert to mark the 125th anniversary of its creation."
+        },
+        "ro": {
+          "title": "Cu un concert jubiliar, corul \"Sunetele din Dobrogea\" a sărbătorit 125 de ani de la înființarea sa (FOTO)",
+          "description": "Corul \"Sunetele din Dobrogea\" a organizat un concert jubiliar pentru a marca aniversarea a 125 de ani de la înființarea sa."
+        }
+      },
+      "id": 997,
+      "title": "С юбилеен концерт хор „Добруджански звуци“ отбеляза 125 години от своето създаване (СНИМКИ)",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "location": "Не указано",
+      "category": "concert",
+      "description": "Хор „Добруджански звуци“ организира юбилейен концерт за отбелязване на 125-годишната годишнина на своето създаване.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/s-yubileen-kontsert-hor-„dobrudzhanski-zvutsi“-otbelyaza-125-godini-ot-svoeto-sazdavane-(snimki)-p733899"
         }
       ]
     },
@@ -1524,6 +1549,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Балет „Аксел“ кани на коледен концерт в Силистра",
+          "description": "Балет „Аксел“ призиват на коледен концерт в Силистра на 17 декември."
+        },
+        "en": {
+          "title": "Ballet \"Axel\" invites to a Christmas concert in Silistra",
+          "description": "Ballet \"Axel\" invite you to a Christmas concert in Silistra on December 17."
+        },
+        "ro": {
+          "title": "Baletul \"Axel\" invită la un concert de Crăciun în Silistra",
+          "description": "Baletul Axel invită la un concert de Crăciun în Silistra în 17 decembrie."
+        }
+      },
+      "id": 1001,
+      "title": "Балет „Аксел“ кани на коледен концерт в Силистра",
+      "date": "2026-12-17",
+      "time": "",
+      "location": "Силистра",
+      "category": "other",
+      "description": "Балет „Аксел“ призиват на коледен концерт в Силистра на 17 декември.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/11/balet-aksel-kani-na-koleden-kontsert-v-silistra-na-17-dekemvri"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Коледна Партия: От Уроците в Насоки!",
           "description": "Коледно парти, организирано от ТНУДА, с представления и дейности от класните стаи в предавания на живо."
         },
@@ -1679,6 +1734,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Коледна дискотека | Сорин Лупашку",
+          "description": "Коледна дискотека с Сорин Лупашку, която ще се проведе в петък, 18 декември."
+        },
+        "en": {
+          "title": "Christmas disco | Sorin Lupașcu",
+          "description": "A festive disco party with Sorin Lupașcu, which will take place on Friday, December 18."
+        },
+        "ro": {
+          "title": "Christmas Disco | Sorin Lupașcu",
+          "description": "Un petrecere de disco pentru sărbători alături de Sorin Lupașcu, care va avea loc vineri, 18 decembrie."
+        }
+      },
+      "id": 1004,
+      "title": "Christmas Disco | Sorin Lupașcu",
+      "date": "2026-12-18",
+      "time": "",
+      "location": "Doors",
+      "category": "other",
+      "description": "Un petrecere de disco pentru sărbători alături de Sorin Lupașcu, care va avea loc vineri, 18 decembrie.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/christmas-disco-sorin-lupascu/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Благотворителен коледен концерт „Заедно в името на живота“",
           "description": "Благотворителен коледен концерт с име „Заедно в името на живота“, което ще се проведе на 18 декември 2026 г. във Народното читалище Зора 1894 в Шабла."
         },
@@ -1813,6 +1898,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/raoul-de-dragul-tau-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/magia-umbrelor-de-craciun-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-7/"
         }
       ]
     },
@@ -1837,12 +1932,17 @@
       "time": "20:00",
       "location": "Rock Halle, Constanța",
       "category": "concert",
-      "description": "Rock Halle in Constanța hosts a concert featuring the band DOOMNEZEU and their album 'The Wise Become Fools'.",
+      "description": "Dragi credincioși și necredincioși, Rock Halle deschide porțile pentru lansarea oficială a celui... (Dragi vârsta și necredincioși, Rock Halle deschide porțile pentru lansarea oficială a celui... in Romanian)",
       "sources": [
         {
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/doomnezeu-the-wise-become-fools-rock-halle-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/doomnezeu-the-wise-become-fools-at-rock-halle-constanta/"
         }
       ]
     },
@@ -3184,6 +3284,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
+          "description": "Балканската музикална звезда Неда Украден ще даде голям концерт в Летния театър във Варна на 14 юли 2027 г."
+        },
+        "en": {
+          "title": "The legendary Neda Ukraden arrives in Varna for an unforgettable summer concert!",
+          "description": "Balkan music star Neda Ukradena will give a big concert at the Summer Theatre in Varna on July 14, 2027."
+        },
+        "ro": {
+          "title": "Legendara Neda Ukraden sosește la Varna pentru un concert de vară de neuitat!",
+          "description": "Starul muzicii balcanice Neda Ukradena va susține un mare concert la Teatrul de Vară din Varna pe 14 iulie 2027."
+        }
+      },
+      "id": 1000,
+      "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
+      "date": "2027-07-14",
+      "time": "",
+      "location": "Летния театър",
+      "category": "concert",
+      "description": "Балканската музикална звезда Неда Украден ще даде голям концерт в Летния театър във Варна на 14 юли 2027 г.",
+      "sources": [
+        {
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/10/legendarnata-neda-ukraden-pristiga-vav-varna-za-nezabravim-leten-konczert/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Юлий Нямцу в Бирената градина Нибиру",
           "description": "Юли Нямцу ще се проведе в пивоварната Нибиру на 15 юли 2027 г. между 22:00 и 00:00 часа, без възрастови ограничения."
         },
@@ -3268,6 +3398,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/luis-gabriel-at-nibiru-beer-garden-18-iulie-2027/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/10/peter-gabriel-recenzie-oi-2026/"
         }
       ]
     },
@@ -3823,81 +3958,6 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/classic-jazz-voyage-teatrul-national-de-opera-si-balet-oleg-danovski-constanta/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Рибарите на перли",
-          "description": "Песцултории де перле - страст, саможертва и съдба на сцената на Констанца. Национален театър за опера и балет \"Олег Дановски\""
-        },
-        "en": {
-          "title": "Pearl Fishermen",
-          "description": "The National Opera and Ballet Theatre \"Oleg Danovski\" (Constanţa, Romania) presents \"The Pearl Seekers - passion, sacrifice and destiny on the Constanţa stage.\""
-        },
-        "ro": {
-          "title": "Pescuitorii de perle",
-          "description": "Песцулторii de perle - pașiune, sacrificiu și destin pe scenă constănțeană. (Pescuitorii de perle - passion, sacrifice and destiny on the Constanța stage.) The National Opera and Ballet Theatre „Oleg Danovski"
-        }
-      },
-      "id": 181,
-      "title": "Pescuitorii de perle",
-      "date": "",
-      "time": "",
-      "location": "Teatrul Național de Operă și Balet „Oleg Danovski",
-      "category": "theater",
-      "description": "Песцулторii de perle - pașiune, sacrificiu și destin pe scenă constănțeană. (Pescuitorii de perle - passion, sacrifice and destiny on the Constanța stage.) The National Opera and Ballet Theatre „Oleg Danovski",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/pescuitorii-de-perle-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/27/giorgio-de-chirico-in-romania-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/27/horror-game-awards-2026-rezultatele/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/29/halo-25-de-ani-jocuri-video/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/02/faq-500-foreo-terapia-lumina-rosie/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/02/violent-night-2-craciun-de-cosmar-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/03/behemoth-2026-pedro-pascal-premiera/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/piazzolla-tango-night-concert-de-tango-argentinian-pian-si-bandoneon/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/08/regal-vienez-regina-mama-sa-moara-bubi/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/09/manichiura-cherry-cola-tendinte-unghii/"
         }
       ]
     },
@@ -5012,12 +5072,17 @@
       "time": "",
       "location": "Orchestrei de Cameră Radio",
       "category": "other",
-      "description": "Celebrul harpist francez Xavier de Maistre deschide o nouă stagione la Orchestrei de Cameră Radio într-o spectaculoasă prezentare.",
+      "description": "Într-o echipă de programatori care dezvoltă o inteligență artificială, zvonul unei concedieri tulbură și pune la încercare convingerile fiecăruia.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/10/12/xavier-de-maistre-deschide-noua-stagiune/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/noua-lume-noua/"
         }
       ]
     },
@@ -8343,6 +8408,66 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/12/10/hudozhnitsite-v-silistra-otkriha-godishnata-si-koledna-izlozhba"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Моцарт, Шуберт и двама носители на международни награди в Радиозалата",
+          "description": "В радиозалата ще се състои концерт с класическа музика от Моцарт и Шуберт, заедно с двама международно известни изпълнители."
+        },
+        "en": {
+          "title": "Mozart, Schubert and two internationally awarded artists at the Radio Hall",
+          "description": "A concert with classical music from the compositions of Mozart and Schubert, alongside two internationally successful artists, will take place at the Radio Hall."
+        },
+        "ro": {
+          "title": "Mozart, Schubert și doi artiști premiați internațional, la Sala Radio",
+          "description": "Un concerț cu muzica clasică de la componiții lui Mozart și Schubert, alături de doi artiști internațional de succes, va avea loc la Sala Radio."
+        }
+      },
+      "id": 1005,
+      "title": "Mozart, Schubert și doi artiști premiați internațional, la Sala Radio",
+      "date": "",
+      "time": "",
+      "location": "Sala Radio",
+      "category": "concert",
+      "description": "Un concerț cu muzica clasică de la componiții lui Mozart și Schubert, alături de doi artiști internațional de succes, va avea loc la Sala Radio.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/10/mozart-schubert-la-sala-radio/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледа в НИБИРУ изпревари големите коледни панаири в търсенията в Гугъл",
+          "description": "НИБИРУ е изпреварил коледните пазари в търсенията в Гугъл, което го прави популярна дестинация за празничния сезон."
+        },
+        "en": {
+          "title": "Christmas at NIBIRU surpassed the big Christmas fairs in Google searches",
+          "description": "NIBIRU has surpassed the Christmas markets in Google searches, making it a popular destination for the holiday season."
+        },
+        "ro": {
+          "title": "Crăciunul la NIBIRU a depășit în căutările pe Google marile târguri de Crăciun",
+          "description": "NIBIRU has surpassed the Christmas markets in Google searches, making it a popular destination for the holiday season."
+        }
+      },
+      "id": 1006,
+      "title": "Crăciunul la NIBIRU a depășit în căutările pe Google marile târguri de Crăciun",
+      "date": "",
+      "time": "",
+      "location": "NIBIRU",
+      "category": "other",
+      "description": "NIBIRU has surpassed the Christmas markets in Google searches, making it a popular destination for the holiday season.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/11/craciun-nibiru-topul-cautarilor-google/"
         }
       ]
     },
