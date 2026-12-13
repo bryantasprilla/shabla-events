@@ -1,428 +1,63 @@
 {
-  "generated_at": "2026-12-12T19:28:11.810557+00:00",
+  "generated_at": "2026-12-13T19:04:18.761956+00:00",
   "events": [
     {
       "translations": {
         "bg": {
-          "title": "Концерт-спектакъл \"Танцът\" - 20 години танцово изкуство в СУ за ХНИ \"К.Преславски\"",
-          "description": "Концерт-спектакъл, посветен на 20 години танцово изкуство в СУ за ХНИ \"К.Преславски\"."
+          "title": "Карго Коледен Рок 14 години Музика за Аутизъм @Клуб Финикс",
+          "description": "Благотворителен рок концерт за Коледа 2026, организиран от КАРГО в подкрепа на аутизма."
         },
         "en": {
-          "title": "Concert-performance \"The Dance\" - 20 years of dance art in the \"K.Preslavski\" University of Arts",
-          "description": "A concert-performance dedicated to 20 years of dance art at the \"K. Preslavsky\" University of Performing Arts."
+          "title": "CARGO Christmas Rock 14 years Music for Autism @Club Phoenix",
+          "description": "A charity rock concert for Christmas 2026, organized by CARGO, which supports autism."
         },
         "ro": {
-          "title": "Concert-spectacol \"Dansul\" - 20 de ani de artă a dansului în Școala Superioară de Artă \"K. Preslavski\"",
-          "description": "Concert-spectacol dedicat celor 20 de ani de artă a dansului la Școala Superioară de Artă \"K. Preslavski\"."
+          "title": "CARGO Christmas Rock 14 ani Music for Autism @Club Phoenix",
+          "description": "Un caritabil concert de rock pentru Crăciunul 2026, organizat de CARGO, care susține autismul."
         }
       },
-      "id": 830,
-      "title": "Концерт-спектакъл \"Танцът\" - 20 години танцово изкуство в СУ за ХНИ \"К.Преславски\"",
-      "date": "2026-12-12",
+      "id": 1012,
+      "title": "CARGO Christmas Rock 14 ani Music for Autism @Club Phoenix",
+      "date": "2026-12-13",
       "time": "",
-      "location": "СУ за ХНИ \"К.Преславски\"",
+      "location": "Club Phoenix",
       "category": "other",
-      "description": "Концерт-спектакъл, посветен на 20 години танцово изкуство в СУ за ХНИ \"К.Преславски\".",
+      "description": "Un caritabil concert de rock pentru Crăciunul 2026, organizat de CARGO, care susține autismul.",
       "sources": [
         {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/kontsert-spektakal-tantsat/p1370.html"
-        },
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/mecho-puh/p1143.html"
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/cargo-christmas-rock-14-ani-music-for-autism-at-club-phoenix/"
         }
       ]
     },
     {
       "translations": {
         "bg": {
-          "title": "Кукленият спектакъл „Коледни гости“",
-          "description": "Театърното представление „Коледни гости“ ще се проведе на 12 декември в Силистра."
+          "title": "Ученици от СУ „Никола Й. Вапцаров“ с коледен концерт в Генерал Тошево",
+          "description": "Учениците от Студенческото училище „Никола Й. Вапцаров“ ще организират коледен концерт в Генерал Тошево на 13 декември 2026 г. във време на 09:52."
         },
         "en": {
-          "title": "The Puppet Show \"Christmas Guests\"",
-          "description": "The theatre performance \"Christmas Guests\" will take place on December 12 in Silistra."
+          "title": "Pupils from \"Nikola Y. Vaptsarov\" Secondary School with Christmas concert in General Toshevo",
+          "description": "Pupils from the Student School \"Nikola Y. Vaptsarov\" will organize a Christmas concert in General Toshevo on December 13, 2026 at 09:52."
         },
         "ro": {
-          "title": "Spectacolul de păpuși \"Oaspeții de Crăciun\"",
-          "description": "Spectacolul de teatru \"Oaspeții de Crăciun\" va avea loc în 12 decembrie la Silistra."
+          "title": "Elevii de la Școala Generală \"Nikola Y. Vaptsarov\" cu un concert de Crăciun în General Toshevo",
+          "description": "Elevii de la Școala Studențească \"Nikola Y. Vaptsarov\" vor organiza un concert de Crăciun în General Toshevo pe 13 decembrie 2026 la ora 09:52."
         }
       },
-      "id": 965,
-      "title": "Кукленият спектакъл „Коледни гости“",
-      "date": "2026-12-12",
-      "time": "",
-      "location": "Силистра",
-      "category": "theater",
-      "description": "Театърното представление „Коледни гости“ ще се проведе на 12 декември в Силистра.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/06/kukleniyat-spektakal-koledni-gosti-na-12-dekemvri-v-silistra"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Футболна коледа, 2026 г.",
-          "description": "Футболна коледа, која ќе се одржи на 12 декември 2026 година од 10:00 часови во спортскиот комплекс во Шабла."
-        },
-        "en": {
-          "title": "Football Christmas, 2026",
-          "description": "The final will be held on 12 December 2016 at 10:00 a.m. at the Sports Complex in Shabla."
-        },
-        "ro": {
-          "title": "Crăciunul fotbalului, 2026",
-          "description": "Finala Campionatului Mondial de Fotbal 2018 s-a desfășurat pe 12 decembrie 2017, de la ora 10:00, pe Stadionul Olimpic din Moscova."
-        }
-      },
-      "id": 469,
-      "title": "Футболна коледа, 2026 г.",
-      "date": "2026-12-12",
-      "time": "10:00",
-      "location": "Спортен комплекс, гр. Шабла",
-      "category": "sports",
-      "description": "Футболна коледа, која ќе се одржи на 12 декември 2026 година од 10:00 часови во спортскиот комплекс во Шабла.",
-      "sources": [
-        {
-          "source_id": "shabla_sabitiya",
-          "source_name": "Shabla.bg — Sabitiya (Events archive)",
-          "url": "https://shabla.bg/events/futbolna-koleda-2026-g/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "МОТОПОРК 2026 – Прасенца, коледни песни и парти със ЗВУК",
-          "description": "МОТОПОРК 2026 е събитие, включващо състезания с прасета, тържества и парти с групата в Констанца, Румъния."
-        },
-        "en": {
-          "title": "MOTOPORK 2026 – Pigs, carols and party with SOUNDEE",
-          "description": "MOTOPORK 2026 is an event featuring pig races, celebrations, and a party with the band SOUNDEE in Constanta, Romania."
-        },
-        "ro": {
-          "title": "MOTOPORK 2026 – Porcării, colinde și party cu SOUNDEE",
-          "description": "MOTOPORK 2026 is an event featuring pig races, celebrations, and a party with the band SOUNDEE in Constanta, Romania."
-        }
-      },
-      "id": 858,
-      "title": "MOTOPORK 2026 – Porcării, colinde și party cu SOUNDEE",
-      "date": "2026-12-12",
-      "time": "11:00",
-      "location": "Prelungirea Nicolae Filimon nr. 3A, Constanta, Romania",
-      "category": "other",
-      "description": "MOTOPORK 2026 is an event featuring pig races, celebrations, and a party with the band SOUNDEE in Constanta, Romania.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/motopork-2026-porcarii-colinde-si-party-cu-soundee/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Вокална школа VoiceRoom Nelly Gregory с коледен концерт в Добрич",
-          "description": "VoiceRoom Nelly Gregory ще организира коледен концерт в Добрич на 12 декември 2026 г. във времето 11:47."
-        },
-        "en": {
-          "title": "Vocal School VoiceRoom Nelly Gregory with Christmas concert in Dobrich",
-          "description": "VoiceRoom Nelly Gregory will organize a Christmas concert in Dobrich on December 12, 2026 at 11:47."
-        },
-        "ro": {
-          "title": "Școala Vocală VoiceRoom Nelly Gregory cu un concert de Crăciun în Dobrich",
-          "description": "VoiceRoom Nelly Gregory va organiza un concert de Crăciun în Dobrich pe 12 decembrie 2026 la ora 11:47."
-        }
-      },
-      "id": 1007,
-      "title": "Вокална школа VoiceRoom Nelly Gregory с коледен концерт в Добрич",
-      "date": "2026-12-12",
-      "time": "11:47",
-      "location": "Добрич",
+      "id": 1009,
+      "title": "Ученици от СУ „Никола Й. Вапцаров“ с коледен концерт в Генерал Тошево",
+      "date": "2026-12-13",
+      "time": "09:52",
+      "location": "Генерал Тошево",
       "category": "concert",
-      "description": "VoiceRoom Nelly Gregory ще организира коледен концерт в Добрич на 12 декември 2026 г. във времето 11:47.",
+      "description": "Учениците от Студенческото училище „Никола Й. Вапцаров“ ще организират коледен концерт в Генерал Тошево на 13 декември 2026 г. във време на 09:52.",
       "sources": [
         {
           "source_id": "dobrudjabg",
           "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/vokalna-shkola-voiceroom-nelly-gregory-s-koleden-koncert-v-dobrich/118535"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "КОНСТАНЦА | МАДРИД – ИЗКЛЮЧИТЕЛЕН КОЛЕДЕН КОНЦЕРТ",
-          "description": "Мадрид ще се проведе извънреден коледен концерт в Многофункционалния образователен център за младежта \"Жан Константин\"."
-        },
-        "en": {
-          "title": "CONSTANȚA | MADRIGAL – EXTRAORDINARY CHRISTMAS CONCERT",
-          "description": "Madrigal will hold an extraordinary Christmas concert in the Multifunctional Educational Center for Youth \"Jean Constantin\"."
-        },
-        "ro": {
-          "title": "CONSTANȚA | MADRIGAL – CONCERT EXTRAORDINAR DE CRĂCIUN",
-          "description": "Madrigal se va desfășura un concert extraordinar de Crăciun în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”."
-        }
-      },
-      "id": 859,
-      "title": "CONSTANȚA | MADRIGAL – CONCERT EXTRAORDINAR DE CRĂCIUN",
-      "date": "2026-12-12",
-      "time": "18:00",
-      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
-      "category": "concert",
-      "description": "Madrigal se va desfășura un concert extraordinar de Crăciun în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-madrigal-concert-extraordinar-de-craciun/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "С юбилеен концерт хор „Добруджански звуци“ отбеляза 125 години от своето създаване (СНИМКИ)",
-          "description": "Хор „Добруджански звуци“ организира юбилейен концерт за отбелязване на 125-годишната годишнина на своето създаване."
-        },
-        "en": {
-          "title": "With a jubilee concert \"Dobrudzhanski Sounds\" choir marked 125 years of its creation (PHOTOS)",
-          "description": "Chorus \"Dobrudzhanski Sounds\" organized a jubilee concert to mark the 125th anniversary of its creation."
-        },
-        "ro": {
-          "title": "Cu un concert jubiliar, corul \"Sunetele din Dobrogea\" a sărbătorit 125 de ani de la înființarea sa (FOTO)",
-          "description": "Corul \"Sunetele din Dobrogea\" a organizat un concert jubiliar pentru a marca aniversarea a 125 de ani de la înființarea sa."
-        }
-      },
-      "id": 997,
-      "title": "С юбилеен концерт хор „Добруджански звуци“ отбеляза 125 години от своето създаване (СНИМКИ)",
-      "date": "2026-12-12",
-      "time": "18:00",
-      "location": "Не указано",
-      "category": "concert",
-      "description": "Хор „Добруджански звуци“ организира юбилейен концерт за отбелязване на 125-годишната годишнина на своето създаване.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/s-yubileen-kontsert-hor-„dobrudzhanski-zvutsi“-otbelyaza-125-godini-ot-svoeto-sazdavane-(snimki)-p733899"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Войводата на циганите",
-          "description": "Събитието ще се проведе в Националния колеж по изкуства „Кралица Мария“ в Констанца на 12 декември 2026 г. от 18:30 часа."
-        },
-        "en": {
-          "title": "The Voivode of the Gypsies",
-          "description": "The event takes place at the Regina Maria National College of Arts in Constanta on December 12, 2026 at 18:30 pm."
-        },
-        "ro": {
-          "title": "Voievodul țiganilor",
-          "description": "Evenimentul are loc la Colegiul Național de Arte Regina Maria în Constanța pe 12 decembrie 2026 la ora 18:30."
-        }
-      },
-      "id": 937,
-      "title": "Voievodul țiganilor",
-      "date": "2026-12-12",
-      "time": "18:30",
-      "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
-      "category": "other",
-      "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța invita publicul la un spectacol care promite să ofere o explozie de dinamism, dans și umor.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/voievodul-tiganilor-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/voievodul-tiganilor-3/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Голямото коледно завръщане",
-          "description": "Голямото коледно завръщане е събитие, което ще се проведе в Констанца, Румъния, на 12 декември от 19:00 часа."
-        },
-        "en": {
-          "title": "The Great Christmas Return",
-          "description": "The Great Christmas Revival is an event that will take place in Constanta, Romania, on December 12 at 19:00."
-        },
-        "ro": {
-          "title": "Marea Reveneală de Crăciun",
-          "description": "Marea Reveneală de Crăciun este o evenimentă care va avea loc la Constanta, România, pe data de 12 decembrie la ora 19:00."
-        }
-      },
-      "id": 677,
-      "title": "Marea Reveneală de Crăciun",
-      "date": "2026-12-12",
-      "time": "19:00",
-      "location": "Constanta, Romania",
-      "category": "other",
-      "description": "Gratuită mini sesiune de make-up cu Lala Chirilă care va avea loc la Incinta Portul în Constanța, România, pe data de 13 decembrie la ora 15:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/marea-reveneala-de-craciun/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/gratuit-mini-sesiune-de-make-up-cu-lala-chirila/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/gratuit-mini-sesiune-de-make-up-cu-lala-chirila-2/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/livada-de-visini-4/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/livada-de-visini-5/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Остани между нас",
-          "description": "Театрална пиеса с актрисата Ана Одагиу и актьорите Доина Теодору и Серджиу Костаче."
-        },
-        "en": {
-          "title": "Stay between us",
-          "description": "Play with the actress Ana Odagiu and the actors Doina Teodoru and Sergiu Costache."
-        },
-        "ro": {
-          "title": "Rămâne între noi",
-          "description": "Piesă de teatru cu actrița Ana Odagiu și actorii Doina Teodoru și Sergiu Costache."
-        }
-      },
-      "id": 938,
-      "title": "Rămâne între noi",
-      "date": "2026-12-12",
-      "time": "19:30",
-      "location": "Harlequin by the Sea",
-      "category": "theater",
-      "description": "Piesă de teatru cu actrița Ana Odagiu și actorii Doina Teodoru și Sergiu Costache.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-ramane-intre-noi-piesa-de-teatru-cu-ana-odagiu-doina-teodoru-si-sergiu-costache/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Остани между нас – пиеса с Ана Одагиу, Дойна Теодору и Серджиу Костаче",
-          "description": "Театър с участието на актьорите Ана Одагиу, Доина Теодору и Серджиу Костаче."
-        },
-        "en": {
-          "title": "It remains between us – Play with Ana Odagiu, Doina Teodoru and Sergiu Costache",
-          "description": "Theatre with the participation of actors Ana Odagiu, Doina Teodoru and Sergiu Costache."
-        },
-        "ro": {
-          "title": "Rămâne între noi – Piesă de teatru cu Ana Odagiu, Doina Teodoru și Sergiu Costache",
-          "description": "Teatru cu participarea actorilor Ana Odagiu, Doina Teodoru și Sergiu Costache."
-        }
-      },
-      "id": 954,
-      "title": "Rămâne între noi – Piesă de teatru cu Ana Odagiu, Doina Teodoru și Sergiu Costache",
-      "date": "2026-12-12",
-      "time": "19:30",
-      "location": "Harlequin Mamaia",
-      "category": "theater",
-      "description": "Teatru cu participarea actorilor Ana Odagiu, Doina Teodoru și Sergiu Costache.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%8e%ad-ramane-intre-noi-piesa-de-teatru-cu-ana-odagiu-doina-teodoru-si-sergiu-costache/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Без захар – зимни традиции и трикове",
-          "description": "\"Без захар\" е събитие, което се провежда в клуб \"Феникс\" в Констанца и се фокусира върху местните традиции и зимни занаяти."
-        },
-        "en": {
-          "title": "No Sugar – winter traditions and tricks",
-          "description": "Fără Zahăr is an event that takes place at the Phoenix club in Constanţa, focusing on local traditions and winter tricks."
-        },
-        "ro": {
-          "title": "Fără Zahăr – tradiţii şi apucături de iarnă",
-          "description": "Fără Zahăr este un eveniment care se desfăşoară la Phoenix clubul din Constanţa, concentrându-se pe tradiţii locale şi apucături de iarnă."
-        }
-      },
-      "id": 571,
-      "title": "Fără Zahăr – tradiţii şi apucături de iarnă",
-      "date": "2026-12-12",
-      "time": "20:30",
-      "location": "Phoenix",
-      "category": "adult_18+",
-      "description": "Fără Zahăr este un eveniment care se desfăşoară la Phoenix clubul din Constanţa, concentrându-se pe tradiţii locale şi apucături de iarnă.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%8e%99%ef%b8%8ffara-zahar-traditii-si-apucaturi-de-iarna-phoenix-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/tudor-gheorghe-iarna-2026-5/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Овидиу Липан Цандриче и Стелу Енахе",
-          "description": "Концерт с участието на Овидиу Липан Цъндарика и Стелу Енаке на дата, която предстои да бъде определена, насрочена за 21:00 часа в Арлекин край морето."
-        },
-        "en": {
-          "title": "OVIDIU LIPAN ȚÂNDĂRICĂ & STELU ENACHE",
-          "description": "Concert featuring Ovidiu Lipan Țăndărică and Stelu Enache on a date to be determined, scheduled for 21:00 at Harlequin by the Sea."
-        },
-        "ro": {
-          "title": "OVIDIU LIPAN ȚĂNDĂRICĂ & STELU ENACHE",
-          "description": "Concert featuring Ovidiu Lipan Țăndărică and Stelu Enache on a date to be determined, scheduled for 21:00 at Harlequin by the Sea."
-        }
-      },
-      "id": 953,
-      "title": "OVIDIU LIPAN ȚĂNDĂRICĂ & STELU ENACHE",
-      "date": "2026-12-12",
-      "time": "21:00",
-      "location": "Harlequin by the Sea",
-      "category": "concert",
-      "description": "Concert featuring Ovidiu Lipan Țăndărică and Stelu Enache on a date to be determined, scheduled for 21:00 at Harlequin by the Sea.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%a5%81-ovidiu-lipan-tandarica-stelu-enache/"
+          "url": "https://dobrudjabg.com/novina/uchenici-ot-su-nikola-i-vapcarov-s-koleden-koncert-v-general-toshevo/118546"
         }
       ]
     },
@@ -593,6 +228,36 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/lavandulovi-momicheta/p1373.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
+          "description": "Балканската музикална звезда Неда Украден ще се предъстави с голям концерт във Варна."
+        },
+        "en": {
+          "title": "The legendary Neda Ukraden arrives in Varna for an unforgettable summer concert!",
+          "description": "Balkan music star Neda Ukradena will present herself with a big concert in Varna."
+        },
+        "ro": {
+          "title": "Legendara Neda Ukraden sosește la Varna pentru un concert de vară de neuitat!",
+          "description": "Starul muzicii balcanice Neda Ukradena va susține un concert major la Varna."
+        }
+      },
+      "id": 1010,
+      "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
+      "date": "2026-12-14",
+      "time": "",
+      "location": "Варна",
+      "category": "concert",
+      "description": "Балканската музикална звезда Неда Украден ще се предъстави с голям концерт във Варна.",
+      "sources": [
+        {
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/10/legendarnata-neda-ukraden-pristiga-vav-varna-za-nezabravim-leten-konczert/"
         }
       ]
     },
@@ -1327,7 +992,7 @@
       "time": "18:30",
       "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
       "category": "concert",
-      "description": "Evenimentul sub titlul 'Minciuna nu are picioare atât de lungi' are programat pentru Casa de Cultură a Sindicatelor în Constanța, cu o programare pentru 25 noiembrie la ora 19:00.",
+      "description": "Sergiu Floroaia discută despre procesul de scriere a unei comedii cu un milion de euro, sub titlul „Norocos de două ori”. Eventul pare să fie o conversație sau o prezentare, dar nu are date sau locație specificate.",
       "sources": [
         {
           "source_id": "onevent_constanta",
@@ -1423,6 +1088,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-7/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/13/meet-the-beat-concerte-de-percutie/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/13/sergiu-floroaia-norocos-de-doua-ori/"
         }
       ]
     },
@@ -1648,6 +1323,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/cargo-christmas-rock-14-ani-music-for-autism/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Джаз Коледа - Елена Гатчин | Андрей Райлан | Мариан Ганеску | Кристи Завал",
+          "description": "Джаз Коледа е джаз събитие на живо с участието на Елена Гатчин, Андрей Райлен, Мариан Ганеску и Кристи Завал, за да отпразнуват Коледа."
+        },
+        "en": {
+          "title": "Jazzy Christmas by Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
+          "description": "Jazzy Christmas is a live jazz event featuring Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval to celebrate Christmas."
+        },
+        "ro": {
+          "title": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
+          "description": "Jazzy Christmas is a live jazz event featuring Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval to celebrate Christmas."
+        }
+      },
+      "id": 1013,
+      "title": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
+      "date": "2026-12-22",
+      "time": "",
+      "location": "Doors",
+      "category": "other",
+      "description": "Jazzy Christmas is a live jazz event featuring Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval to celebrate Christmas.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/jazzy-christmas-elena-gatcin-andrei-railean-marian-ganescu-cristi-zaval/"
         }
       ]
     },
@@ -3478,6 +3183,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/classic-jazz-voyage-teatrul-national-de-opera-si-balet-oleg-danovski-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/spectacol-de-balet-contemporan-premiera/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/13/u2-carnaval-de-luz-recenzie/"
         }
       ]
     },
@@ -7988,6 +7703,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/11/craciun-nibiru-topul-cautarilor-google/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Кармен.",
+          "description": "Националният театър за опера и балет \"Олег Дановски\" Констанца започва своя стаж за 2026-2027 със спектакъла \"Кармен"
+        },
+        "en": {
+          "title": "Carmen",
+          "description": "The National Theatre of Opera and Ballet \"Oleg Danovski\" Constanta starts its 2026-2027 season with the show \"Carmen"
+        },
+        "ro": {
+          "title": "Carmen",
+          "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța începe stagia sa pentru 2026-2027 cu spectacolul „Carmen"
+        }
+      },
+      "id": 1011,
+      "title": "Carmen",
+      "date": "",
+      "time": "",
+      "location": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța",
+      "category": "theater",
+      "description": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța începe stagia sa pentru 2026-2027 cu spectacolul „Carmen",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/carmen-6/"
         }
       ]
     },
