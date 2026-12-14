@@ -1,171 +1,6 @@
 {
-  "generated_at": "2026-12-13T19:04:18.761956+00:00",
+  "generated_at": "2026-12-14T20:42:14.624191+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Карго Коледен Рок 14 години Музика за Аутизъм @Клуб Финикс",
-          "description": "Благотворителен рок концерт за Коледа 2026, организиран от КАРГО в подкрепа на аутизма."
-        },
-        "en": {
-          "title": "CARGO Christmas Rock 14 years Music for Autism @Club Phoenix",
-          "description": "A charity rock concert for Christmas 2026, organized by CARGO, which supports autism."
-        },
-        "ro": {
-          "title": "CARGO Christmas Rock 14 ani Music for Autism @Club Phoenix",
-          "description": "Un caritabil concert de rock pentru Crăciunul 2026, organizat de CARGO, care susține autismul."
-        }
-      },
-      "id": 1012,
-      "title": "CARGO Christmas Rock 14 ani Music for Autism @Club Phoenix",
-      "date": "2026-12-13",
-      "time": "",
-      "location": "Club Phoenix",
-      "category": "other",
-      "description": "Un caritabil concert de rock pentru Crăciunul 2026, organizat de CARGO, care susține autismul.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/cargo-christmas-rock-14-ani-music-for-autism-at-club-phoenix/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Ученици от СУ „Никола Й. Вапцаров“ с коледен концерт в Генерал Тошево",
-          "description": "Учениците от Студенческото училище „Никола Й. Вапцаров“ ще организират коледен концерт в Генерал Тошево на 13 декември 2026 г. във време на 09:52."
-        },
-        "en": {
-          "title": "Pupils from \"Nikola Y. Vaptsarov\" Secondary School with Christmas concert in General Toshevo",
-          "description": "Pupils from the Student School \"Nikola Y. Vaptsarov\" will organize a Christmas concert in General Toshevo on December 13, 2026 at 09:52."
-        },
-        "ro": {
-          "title": "Elevii de la Școala Generală \"Nikola Y. Vaptsarov\" cu un concert de Crăciun în General Toshevo",
-          "description": "Elevii de la Școala Studențească \"Nikola Y. Vaptsarov\" vor organiza un concert de Crăciun în General Toshevo pe 13 decembrie 2026 la ora 09:52."
-        }
-      },
-      "id": 1009,
-      "title": "Ученици от СУ „Никола Й. Вапцаров“ с коледен концерт в Генерал Тошево",
-      "date": "2026-12-13",
-      "time": "09:52",
-      "location": "Генерал Тошево",
-      "category": "concert",
-      "description": "Учениците от Студенческото училище „Никола Й. Вапцаров“ ще организират коледен концерт в Генерал Тошево на 13 декември 2026 г. във време на 09:52.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/uchenici-ot-su-nikola-i-vapcarov-s-koleden-koncert-v-general-toshevo/118546"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Начало - Сутрин",
-          "description": "Сутринта на черешова градина, планирана на улица Йон Лаховари № 2А в Констанца, Румъния."
-        },
-        "en": {
-          "title": "The Cherry Orchard – Morning",
-          "description": "Cherry orchard morning scheduled at Ion Lahovari Street no. 2A in Constanta, Romania."
-        },
-        "ro": {
-          "title": "LIVADA DE VIȘINI – MATINEU",
-          "description": "Matineu de livadă de vișini programat la Strada Ion Lahovari nr. 2A în Constanta, România."
-        }
-      },
-      "id": 932,
-      "title": "LIVADA DE VIȘINI – MATINEU",
-      "date": "2026-12-13",
-      "time": "12:30",
-      "location": "Strada Ion Lahovari nr. 2A, 900726 Constanta, Romania",
-      "category": "other",
-      "description": "Matineu de livadă de vișini programat la Strada Ion Lahovari nr. 2A în Constanta, România.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/livada-de-visini-5/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Хория Бренчиу и НБ Оркестър | Рок Симфония Коледа 2026",
-          "description": "Концерт с участието на Хория Бренчиу и оркестъра, изпълняващ рок симфония за Коледа 2026."
-        },
-        "en": {
-          "title": "Horia Brenciu and HB Orchestra | ROCK SYMPHONY CHRISTMAS 2026",
-          "description": "A concert featuring Horia Brenciu and the HB Orchestra performing a rock symphony for Christmas 2026."
-        },
-        "ro": {
-          "title": "Horia Brenciu & HB Orchestra |ROCK SYMPHONY CHRISTMAS 2026",
-          "description": "A concert featuring Horia Brenciu and the HB Orchestra performing a rock symphony for Christmas 2026."
-        }
-      },
-      "id": 645,
-      "title": "Horia Brenciu & HB Orchestra |ROCK SYMPHONY CHRISTMAS 2026",
-      "date": "2026-12-13",
-      "time": "19:00",
-      "location": "Fratelli Constanta (Lounge&Club)",
-      "category": "concert",
-      "description": "A concert featuring Horia Brenciu and the HB Orchestra performing a rock symphony for Christmas 2026.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/horia-brenciu-hb-orchestra-rock-symphony-christmas-2026/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/balul-iernii-2026/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "ДЕЦА НА СВЕТА",
-          "description": "Месецята Декември е празник на децата, който се отпразнува на първата неделя на декември."
-        },
-        "en": {
-          "title": "CHILDREN OF THE WORLD",
-          "description": "Months December is a holiday of children, which is celebrated on the first Sunday of December."
-        },
-        "ro": {
-          "title": "Copiii lumii",
-          "description": "Luni Decembrie este o sărbătoare pentru copii, care este sărbătorită în prima duminică a lunii decembrie."
-        }
-      },
-      "id": 626,
-      "title": "ДЕЦА НА СВЕТА",
-      "date": "2026-12-13",
-      "time": "20:28",
-      "location": "Добрич",
-      "category": "other",
-      "description": "Празник за занаятчиите, организиран в Коледното градче на „Стария Добрич“, състоял се на 12 декември 2026 г. във времето 20:28.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/deca-na-sveta/p1347.html"
-        },
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/praznichni-kontserti-shte-zaradvat-zhitelite-na-dobrich-prez-dekemvri-–-vizhte-programata-p733021"
-        },
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/praznik-na-zanaqtchiite-sybra-malki-i-golemi-v-kolednoto-gradche-na-stariq-dobrich-snimki-/118543"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -323,6 +158,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/tudor-gheorghe-iarna-14/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Деца майсторят коледна украса и подаръци в празнична работилница в Каварна",
+          "description": "Деца ще майсторят коледни украси и подаръци в празнична работилница в Каварна."
+        },
+        "en": {
+          "title": "Children craft Christmas decorations and gifts in a festive workshop in Kavarna",
+          "description": "Children will craft Christmas decorations and gifts in a festive workshop in Kavarna."
+        },
+        "ro": {
+          "title": "Copiii fac decorațiuni de Crăciun și cadouri într-un atelier de sărbători din Kavarna",
+          "description": "Copiii vor crea decorațiuni de Crăciun și cadouri într-un atelier de sărbători din Kavarna."
+        }
+      },
+      "id": 1014,
+      "title": "Деца майсторят коледна украса и подаръци в празнична работилница в Каварна",
+      "date": "2026-12-14",
+      "time": "19:25",
+      "location": "Каварна",
+      "category": "other",
+      "description": "Деца ще майсторят коледни украси и подаръци в празнична работилница в Каварна.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/detsa-maystoryat-koledna-ukrasa-i-podaratsi-v-praznichna-rabotilnitsa-v-kavarna-p733987"
         }
       ]
     },
@@ -642,7 +507,7 @@
       "time": "20:00",
       "location": "Добрич",
       "category": "concert",
-      "description": "Духов оркестър ще се проведе концерт в Добрич на 16 декември.",
+      "description": "Духов оркестър ще изпълни коледни песни в Добрич на 16 декември.",
       "sources": [
         {
           "source_id": "dobrudjabg",
@@ -1098,6 +963,21 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/13/sergiu-floroaia-norocos-de-doua-ori/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-9/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/regal-vienez-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/14/marian-ralea-magicianul-copilariei-ica/"
         }
       ]
     },
@@ -1538,6 +1418,11 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/my-queen-tribute-rock-the-christmas-rock-halle/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/my-queen-tribute-rock-the-christmas-at-rock-halle/"
         }
       ]
     },
@@ -3563,6 +3448,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/03/carlas-dreams-revine/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/14/yakushimas-illusion-film-naomi-kawase/"
         }
       ]
     },
@@ -3742,12 +3632,17 @@
       "time": "",
       "location": "Sala Palatului",
       "category": "adult_18+",
-      "description": "Cenaclul Flacăra, un eveniment de natură adultă, va avea o apariție nouă la Sala Palatului.",
+      "description": "Russell McGregor va prelua controlul la un instrument de peste 300 de ani într-un concert intitulat 'Best of Vienna' la Sala Palatului.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/10/04/cenaclul-flacara-revine-sala-palatului/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/14/russell-mcgregor-va-canta-la-o-vioara/"
         }
       ]
     },
@@ -7733,6 +7628,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/carmen-6/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Концерт, театър или вечеря в града? Правилната прическа и какво да правите с косата на следващия ден",
+          "description": "Статията обсъжда възможности за вечерни дейности като концерт, театрално представление или вечеря и споменава място, наречено Coafura potrivită, но не предоставя конкретни подробности за предстоящо събитие."
+        },
+        "en": {
+          "title": "Concert, theater or dinner in the city: the right hairstyle and what to do with your hair the next day",
+          "description": "The article discusses options for evening activities such as a concert, theater performance, or dinner, and mentions a place called Coafura potrivită, but does not provide specific details about an upcoming event."
+        },
+        "ro": {
+          "title": "Concert, teatru sau cină în oraș? Coafura potrivită și ce faci cu părul a doua zi",
+          "description": "The article discusses options for evening activities such as a concert, theater performance, or dinner, and mentions a place called Coafura potrivită, but does not provide specific details about an upcoming event."
+        }
+      },
+      "id": 1015,
+      "title": "Concert, teatru sau cină în oraș? Coafura potrivită și ce faci cu părul a doua zi",
+      "date": "",
+      "time": "",
+      "location": "Coafura potrivită",
+      "category": "other",
+      "description": "The article discusses options for evening activities such as a concert, theater performance, or dinner, and mentions a place called Coafura potrivită, but does not provide specific details about an upcoming event.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/14/concert-cina-in-oras-coafura-potrivita/"
         }
       ]
     },
