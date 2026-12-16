@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:23:08.142040+00:00",
+  "generated_at": "2026-12-16T15:19:00.674390+00:00",
   "events": [
     {
       "translations": {
@@ -54,15 +54,20 @@
       "id": 831,
       "title": "Любовна магия",
       "date": "2026-12-16",
-      "time": "",
-      "location": "",
+      "time": "10:58",
+      "location": "Добрич",
       "category": "other",
-      "description": "Един събитие, вероятно спектакъл или представа, състоящ се на сряда, 16 декември 2026 година.",
+      "description": "Благотворителното събитие „Коледна магия“ ще се проведе в Добрич на 16 декември 2026 г. във времето 10:58.",
       "sources": [
         {
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/lyubovna-magiya/p1180.html"
+        },
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/blagotvoritelnoto-sybitie-koledna-magiq-shte-zaradva-deca-i-mladeji-v-dobrich/118616"
         }
       ]
     },
@@ -518,6 +523,66 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/walter-ghicolescu-at-doors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Варна избира своите топ лица за 2026 година",
+          "description": "Финалът на конкурса „Мис и Мистър Топ Лица на Варна 2026“ ще се проведе на 19 декември."
+        },
+        "en": {
+          "title": "Varna chooses its top people for 2026",
+          "description": "The final of the contest \"Miss and Mr. Top Faces of Varna 2026\" will be held on December 19."
+        },
+        "ro": {
+          "title": "Varna își alege personalitățile de top pentru 2026",
+          "description": "Finala concursului \"Miss și Mr Top Faces of Varna 2026\" va avea loc pe 19 decembrie."
+        }
+      },
+      "id": 1030,
+      "title": "Варна избира своите топ лица за 2026 година",
+      "date": "2026-12-19",
+      "time": "",
+      "location": "Варна",
+      "category": "other",
+      "description": "Финалът на конкурса „Мис и Мистър Топ Лица на Варна 2026“ ще се проведе на 19 декември.",
+      "sources": [
+        {
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/16/varna-izbira-svoite-top-licza-za-2026-godina/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "XXX фестивал на коледарските групи „Стани нине, господине“",
+          "description": "XXX фестивал на коледарските групи ще се проведе на 19 декември в Силистра."
+        },
+        "en": {
+          "title": "XXX Festival of Christmas Bands \"Stani njene, gospodine\"",
+          "description": "The 30th festival of Christmas bands will be held on December 19 in Silistra."
+        },
+        "ro": {
+          "title": "Cel de-al 30-lea festival al grupurilor de colindători \"Stani njene, gospodine\"",
+          "description": "Cel de-al 30-lea festival al grupurilor de colindători va avea loc în 19 decembrie la Silistra."
+        }
+      },
+      "id": 1032,
+      "title": "XXX фестивал на коледарските групи „Стани нине, господине“",
+      "date": "2026-12-19",
+      "time": "",
+      "location": "Силистра",
+      "category": "festival",
+      "description": "XXX фестивал на коледарските групи ще се проведе на 19 декември в Силистра.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/16/xxx-festival-na-koledarskite-grupi-stani-nine-gospodine-shte-se-provede-na-19-dekemvri-v-silistra"
         }
       ]
     },
@@ -1888,6 +1953,36 @@
           "source_id": "budna_varna",
           "source_name": "Budna Varna",
           "url": "https://www.budnavarna.com/2026/12/07/varna-posrestha-2027-g-s-golyam-novogodishen-konczert/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Пинк Мартини и Сторм Лоуърд се завръщат в Румъния",
+          "description": "„Пинк Мартини“ и „Сторм Лайър“ се срещат отново в Румъния за концерт в „Сала Палату“ през следващата година."
+        },
+        "en": {
+          "title": "Pink Martini and Storm Large are back in Romania",
+          "description": "Pink Martini and Storm Large meet again in Romania for a concert at Sala Palatului next year."
+        },
+        "ro": {
+          "title": "Pink Martini și Storm Large revin în România",
+          "description": "Pink Martini și Storm Large se întâlnesc din nou în România pentru un concert la Sala Palatului în anul viitor."
+        }
+      },
+      "id": 1036,
+      "title": "Pink Martini și Storm Large revin în România",
+      "date": "2027-01-01",
+      "time": "",
+      "location": "Sala Palatului",
+      "category": "concert",
+      "description": "Pink Martini și Storm Large se întâlnesc din nou în România pentru un concert la Sala Palatului în anul viitor.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/16/pink-martini-storm-large-revin-romania/"
         }
       ]
     },
@@ -4093,6 +4188,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/ovidiu-lipan-tandarica-stelu-enache-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/16/3-coafuri-elegante-pentru-sezonul-festiv/"
         }
       ]
     },
@@ -7733,6 +7833,96 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/15/concert-final-de-an-andrea-sanguineti/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Ученици закриват коледната програма в Ген. Тошево",
+          "description": "Учениците закриват коледната програма в Ген. Тошево, като базарът ще работи до 23.12."
+        },
+        "en": {
+          "title": "Students close the Christmas program in Gen. Toshevo",
+          "description": "The students close the Christmas program in Gen. Toshevo, as the bazaar will work until 23.12."
+        },
+        "ro": {
+          "title": "Elevii încheie programul de Crăciun din Gen. Tosevo",
+          "description": "Elevii închid programul de Crăciun în Gen. Tosevo, iar bazarul va funcționa până la 23.12."
+        }
+      },
+      "id": 1029,
+      "title": "Ученици закриват коледната програма в Ген. Тошево",
+      "date": "",
+      "time": "",
+      "location": "Ген. Тошево",
+      "category": "other",
+      "description": "Учениците закриват коледната програма в Ген. Тошево, като базарът ще работи до 23.12.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/uchenitsi-zakrivat-kolednata-programa-v-gen-toshevo-bazarat-shte-raboti-do-2312-p734035"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Три дни празник в Мангалия! Концерти с Проконсул и Лидия Бубле, традиции и...",
+          "description": "Кметството на община Мангалия организира три специални дни с музика, традиции и изненади за всички възрасти през декември 2026."
+        },
+        "en": {
+          "title": "Three days of celebration in Mangalia! Concerts with Proconsul and Lidia Buble,...",
+          "description": "The City Hall of Mangalia Municipality organizes three special days with music, traditions and surprises for all ages in December 2026."
+        },
+        "ro": {
+          "title": "Trei zile de sărbătoare la Mangalia! Concerte cu Proconsul și Lidia Buble, tradiții și...",
+          "description": "Primăria Municipiului Mangalia organizează trei zile speciale cu muzică, tradiții și surprize pentru toate vârstele în decembrie 2026."
+        }
+      },
+      "id": 1033,
+      "title": "Trei zile de sărbătoare la Mangalia! Concerte cu Proconsul și Lidia Buble, tradiții și...",
+      "date": "",
+      "time": "",
+      "location": "Mangalia",
+      "category": "concert",
+      "description": "Primăria Municipiului Mangalia organizează trei zile speciale cu muzică, tradiții și surprize pentru toate vârstele în decembrie 2026.",
+      "sources": [
+        {
+          "source_id": "mangalianews_events",
+          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
+          "url": "https://www.mangalianews.ro/2026/12/12/trei-zile-de-sarbatoare-la-mangalia-concerte-cu-proconsul-si-lidia-buble-traditii-si-peste-3-000-de-cadouri-pentru-copii/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Гринч в Коледната страна",
+          "description": "Мистериозен шум се намеси в работилницата на Дядо Коледа преди началото на Коледа, опитвайки се да наруши празничната атмосфера."
+        },
+        "en": {
+          "title": "Grinch in Christmasland – Constanta",
+          "description": "A mysterious noise intervened in Santa's workshop before the beginning of Christmas, trying to disturb the festive atmosphere."
+        },
+        "ro": {
+          "title": "Grinch în Țara Crăciunului – Constanta",
+          "description": "Un zgomot misterios a intervenit în atelierul Moșului Crăciun înainte de începerea Crăciunului, încercând să perturbe atmosfera festivă."
+        }
+      },
+      "id": 1035,
+      "title": "Grinch în Țara Crăciunului – Constanta",
+      "date": "",
+      "time": "",
+      "location": "Atelierul lui Moș Crăciun",
+      "category": "other",
+      "description": "Un zgomot misterios a intervenit în atelierul Moșului Crăciun înainte de începerea Crăciunului, încercând să perturbe atmosfera festivă.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/grinch-in-tara-craciunului-constanta/"
         }
       ]
     },
