@@ -1,361 +1,6 @@
 {
-  "generated_at": "2026-12-14T20:42:14.624191+00:00",
+  "generated_at": "2026-12-16T00:23:08.142040+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "ТРАДИЦИЯ С БЪДЕЩЕ",
-          "description": "Традиция с бъдеще е планирана за понеделник, 14 декември 2026 година."
-        },
-        "en": {
-          "title": "A TRADITION WITH A FUTURE",
-          "description": "A tradition with a future is planned for Monday, December 14, 2026."
-        },
-        "ro": {
-          "title": "O TRADIȚIE CU VIITOR",
-          "description": "O tradiție cu viitor este planificată pentru luni, 14 decembrie 2026."
-        }
-      },
-      "id": 743,
-      "title": "ТРАДИЦИЯ С БЪДЕЩЕ",
-      "date": "2026-12-14",
-      "time": "",
-      "location": "Силистра",
-      "category": "other",
-      "description": "Традиция с бъдеще е планирана за понеделник, 14 декември 2026 година.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/tradicii/p1362.html"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/11/20/uchenicheskite-igri-v-silistra-zapochnaha-s-futbolen-turnir"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
-          "description": "Месец Лавандулите е ежегодно събитие за майсторите на кукли в България, организирано от Варненския музей на игралището."
-        },
-        "en": {
-          "title": "Lavender Girls",
-          "description": "Lavender Month is an annual event for puppet makers in Bulgaria, organized by the Varna Playground Museum."
-        },
-        "ro": {
-          "title": "Fetele de lavandă",
-          "description": "Luna Lavandelor este un eveniment anual pentru artiștii de păpuși din Bulgaria, organizat de Muzeul de Păpuși din Varna."
-        }
-      },
-      "id": 906,
-      "title": "ЛАВАНДУЛОВИ МОМИЧЕТА",
-      "date": "2026-12-14",
-      "time": "",
-      "location": "",
-      "category": "other",
-      "description": "Месец Лавандулите е ежегодно събитие за майсторите на кукли в България, организирано от Варненския музей на игралището.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/lavandulovi-momicheta/p1373.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
-          "description": "Балканската музикална звезда Неда Украден ще се предъстави с голям концерт във Варна."
-        },
-        "en": {
-          "title": "The legendary Neda Ukraden arrives in Varna for an unforgettable summer concert!",
-          "description": "Balkan music star Neda Ukradena will present herself with a big concert in Varna."
-        },
-        "ro": {
-          "title": "Legendara Neda Ukraden sosește la Varna pentru un concert de vară de neuitat!",
-          "description": "Starul muzicii balcanice Neda Ukradena va susține un concert major la Varna."
-        }
-      },
-      "id": 1010,
-      "title": "Легендарната Неда Украден пристига във Варна за незабравим летен концерт!",
-      "date": "2026-12-14",
-      "time": "",
-      "location": "Варна",
-      "category": "concert",
-      "description": "Балканската музикална звезда Неда Украден ще се предъстави с голям концерт във Варна.",
-      "sources": [
-        {
-          "source_id": "budna_varna",
-          "source_name": "Budna Varna",
-          "url": "https://www.budnavarna.com/2026/12/10/legendarnata-neda-ukraden-pristiga-vav-varna-za-nezabravim-leten-konczert/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "КРАЛИЦА МАМА – Констанца",
-          "description": "Музикалният концерт е насрочен в Дома на културата на синдикатите в Констанца на 14 декември 2026 г., от 19:00 часа."
-        },
-        "en": {
-          "title": "REGINA MAMA – Constanta",
-          "description": "The REGINA MAMA music concert is scheduled at the House of Culture of the Trade Unions in Constanta on December 14, 2026, starting at 19:00."
-        },
-        "ro": {
-          "title": "REGINA MAMA – Constanta",
-          "description": "Concertul de muzică REGINA MAMA este programat la Casa de Cultură a Sindicatelor în Constanta la data de 14 decembrie 2026, începând cu ora 19:00."
-        }
-      },
-      "id": 923,
-      "title": "REGINA MAMA – Constanta",
-      "date": "2026-12-14",
-      "time": "19:00",
-      "location": "Casa de Cultură a Sindicatelor Constanța",
-      "category": "concert",
-      "description": "Concertul de muzică REGINA MAMA este programat la Casa de Cultură a Sindicatelor în Constanta la data de 14 decembrie 2026, începând cu ora 19:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regina-mama-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/constanta-paula-seling-magia-craciunului/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Категория:Зимни спортове",
-          "description": "Музикалният концерт с участието на Тудор Георге ще се проведе в Многофункционалния образователен център за младежта \"Жан Константин\" в 19:00 часа на 14 декември 2026 г."
-        },
-        "en": {
-          "title": "Tudor Gheorghe: Iarna",
-          "description": "The music concert with the participation of Tudor Gheorghe will take place in the Multifunctional Educational Center for Youth \"Jean Constantin\" at 19:00 on December 14, 2026."
-        },
-        "ro": {
-          "title": "Tudor Gheorghe: Iarna",
-          "description": "Concertul de muzică cu participarea lui Tudor Gheorghe va avea loc în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin” la ora 19:00 pe data de 14 decembrie 2026."
-        }
-      },
-      "id": 924,
-      "title": "Tudor Gheorghe: Iarna",
-      "date": "2026-12-14",
-      "time": "19:00",
-      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
-      "category": "concert",
-      "description": "Concertul de muzică cu participarea lui Tudor Gheorghe va avea loc în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin” la ora 19:00 pe data de 14 decembrie 2026.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/tudor-gheorghe-iarna-14/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Деца майсторят коледна украса и подаръци в празнична работилница в Каварна",
-          "description": "Деца ще майсторят коледни украси и подаръци в празнична работилница в Каварна."
-        },
-        "en": {
-          "title": "Children craft Christmas decorations and gifts in a festive workshop in Kavarna",
-          "description": "Children will craft Christmas decorations and gifts in a festive workshop in Kavarna."
-        },
-        "ro": {
-          "title": "Copiii fac decorațiuni de Crăciun și cadouri într-un atelier de sărbători din Kavarna",
-          "description": "Copiii vor crea decorațiuni de Crăciun și cadouri într-un atelier de sărbători din Kavarna."
-        }
-      },
-      "id": 1014,
-      "title": "Деца майсторят коледна украса и подаръци в празнична работилница в Каварна",
-      "date": "2026-12-14",
-      "time": "19:25",
-      "location": "Каварна",
-      "category": "other",
-      "description": "Деца ще майсторят коледни украси и подаръци в празнична работилница в Каварна.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/detsa-maystoryat-koledna-ukrasa-i-podaratsi-v-praznichna-rabotilnitsa-v-kavarna-p733987"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледният концерт на духовия оркестър в Силистра",
-          "description": "Коледният концерт на духовия оркестър ще се проведе в Силистра на 15 декември."
-        },
-        "en": {
-          "title": "The Christmas concert of the brass orchestra in Silistra",
-          "description": "The Christmas concert of the brass orchestra will be held in Silistra on December 15."
-        },
-        "ro": {
-          "title": "Concertul de Crăciun al Orchestrei de Suflători din Silistra",
-          "description": "Concertul de Crăciun al orchestrei de suflat va avea loc la Silistra în 15 decembrie."
-        }
-      },
-      "id": 909,
-      "title": "Коледният концерт на духовия оркестър в Силистра",
-      "date": "2026-12-15",
-      "time": "",
-      "location": "Силистра",
-      "category": "concert",
-      "description": "Коледният концерт на духовия оркестър ще се проведе в Силистра на 15 декември.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/01/koledniyat-kontsert-na-duhoviya-orkestar-v-silistra-shte-bade-na-15-dekemvri"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Лебедово езеро",
-          "description": "Езеро Лебедово на вторник, 15 декември 2026 година."
-        },
-        "en": {
-          "title": "Swan Lake",
-          "description": "Lake Lebedovo on Tuesday, December 15, 2026."
-        },
-        "ro": {
-          "title": "Lacul Lebedelor",
-          "description": "Lacul Lebedovo marți, 15 decembrie 2026."
-        }
-      },
-      "id": 947,
-      "title": "Лебедово езеро",
-      "date": "2026-12-15",
-      "time": "",
-      "location": "",
-      "category": "other",
-      "description": "Езеро Лебедово на вторник, 15 декември 2026 година.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/lebedovo-ezero-1/p537.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Царят на царете – детска кинопрожекция",
-          "description": "Детска кинопрожекция на филма „Царят на царете“ в Народното читалище Зора 1894 в Шабла."
-        },
-        "en": {
-          "title": "The King of Kings – children’s film projection",
-          "description": "Children's screening of the film \"The King of Kings\" in the Zora 1894 Community Center in Shabla."
-        },
-        "ro": {
-          "title": "Regele Regilor – Proiecție pentru copii",
-          "description": "Proiecție cinematografică pentru copii a filmului \"Regele regilor\" în Centrul Cultural Zora 1894 din Șabla."
-        }
-      },
-      "id": 922,
-      "title": "Царят на царете – детска кинопрожекция",
-      "date": "2026-12-15",
-      "time": "16:00",
-      "location": "Народно читалище Зора 1894, гр. Шабла",
-      "category": "other",
-      "description": "Детска кинопрожекция на филма „Царят на царете“ в Народното читалище Зора 1894 в Шабла.",
-      "sources": [
-        {
-          "source_id": "shabla_sabitiya",
-          "source_name": "Shabla.bg — Sabitiya (Events archive)",
-          "url": "https://shabla.bg/events/czaryat-na-czarete-detska-kinoprozhekcziya/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Празнично издание: Чайковски – Лебедово езеро & Лешникотрошачката",
-          "description": "Празнично издание на събитието с участието на Чайковски, \"Лебедово езеро\" и \"Лешникотрошачката\" е насрочено за 15 декември от 18:00 часа."
-        },
-        "en": {
-          "title": "Festive Edition: Tchaikovsky – Swan Lake & The Nutcracker",
-          "description": "A festive edition event featuring Ceaikovski, Swan Lake, and The Nutcracker scheduled for December 15th at 18:00."
-        },
-        "ro": {
-          "title": "Festive Edition: Ceaikovski – Lacul lebedelor & Spărgătorul de nuci",
-          "description": "A festive edition event featuring Ceaikovski, Lacul lebedelor, and Spărgătorul de nuci scheduled for December 15th at 18:00."
-        }
-      },
-      "id": 572,
-      "title": "Festive Edition: Ceaikovski – Lacul lebedelor & Spărgătorul de nuci",
-      "date": "2026-12-15",
-      "time": "18:00",
-      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
-      "category": "other",
-      "description": "A festive edition event featuring Ceaikovski, Lacul lebedelor, and Spărgătorul de nuci scheduled for December 15th at 18:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/festive-edition-ceaikovski-lacul-lebedelor-spargatorul-de-nuci-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Какво правим с толкова много глупаци? – Теодор Палеологу",
-          "description": "Теодор Палеологу ще проведе конференция в Казино Констанца, озаглавена \"Ce ne facem cu atâția proști?\""
-        },
-        "en": {
-          "title": "Paleologu House Conferences | What do we do with so many fools? – Theodor Paleologu",
-          "description": "Theodor Paleologu will hold a conference at Cazinoul Constanța titled 'What do we do with so many fools?'"
-        },
-        "ro": {
-          "title": "Conferințele Casei Paleologu | Ce ne facem cu atâția proști? – Theodor Paleologu",
-          "description": "Theodor Paleologu will hold a conference at Cazinoul Constanța titled 'Ce ne facem cu atâția proști?'"
-        }
-      },
-      "id": 465,
-      "title": "Conferințele Casei Paleologu | Ce ne facem cu atâția proști? – Theodor Paleologu",
-      "date": "2026-12-15",
-      "time": "19:30",
-      "location": "Cazinoul Constanța",
-      "category": "other",
-      "description": "Theodor Paleologu will hold a conference at Cazinoul Constanța on December 15, 2026, at 19:30, discussing the topic of what to do with so many fools.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/conferintele-casei-paleologu-ce-ne-facem-cu-atatia-prosti-theodor-paleologu-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/ce-o-fi-o-fi-premiera-cu-doru-octavian-dumitru-constanta/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cum-ne-pacaleste-mintea/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/darul-prezentei-seara-cu-parintii/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -507,12 +152,17 @@
       "time": "20:00",
       "location": "Добрич",
       "category": "concert",
-      "description": "Духов оркестър ще изпълни коледни песни в Добрич на 16 декември.",
+      "description": "Децата от Добрич Градина „Звънче“ представиха коледния театрален спектакъл „Живите корени“ в Добрич на 15 декември 2026 г. във време на 19:00.",
       "sources": [
         {
           "source_id": "dobrudjabg",
           "source_name": "Dobrudzha news agency",
           "url": "https://dobrudjabg.com/novina/duhov-orkestyr-dobrich-s-koleden-koncert-na-16-dekemvri/118388"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/detsata-ot-dg-„zvanche“-predstaviha-koledniya-teatralen-spektakal-„zhivite-koreni“-v-dobrich-p734020"
         }
       ]
     },
@@ -589,6 +239,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Коледа в песни и танци",
+          "description": "Жителите на Житница събраха за коледен фестивал с песни и танци. Празникът продължава утре в Батово."
+        },
+        "en": {
+          "title": "Christmas in songs and dances",
+          "description": "The residents of Zhitnitsa gathered for a Christmas festival with songs and dances, which continues tomorrow in Batovo."
+        },
+        "ro": {
+          "title": "Crăciunul în cântece și dansuri",
+          "description": "Locuitorii din Zitnica s-au adunat pentru un festival de Crăciun cu cântece și dansuri, care continuă mâine la Batovo."
+        }
+      },
+      "id": 1016,
+      "title": "Коледа в песни и танци",
+      "date": "2026-12-17",
+      "time": "",
+      "location": "Батово",
+      "category": "other",
+      "description": "Жителите на Житница събраха за коледен фестивал с песни и танци. Празникът продължава утре в Батово.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/„koleda-v-pesni-i-tantsi“-sabra-zhitelite-na-zhitnitsa-utre-praznikat-prodalzhava-v-batovo-p734017"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Коледна Партия: От Уроците в Насоки!",
           "description": "Коледно парти, организирано от ТНУДА, с представления и дейности от класните стаи в предавания на живо."
         },
@@ -637,12 +317,17 @@
       "time": "19:00",
       "location": "Cazino Constanța",
       "category": "concert",
-      "description": "Un concert caritabil de Crăciun care va avea loc joi, 17 decembrie la 19:00 în Cazino Constanța pentru a dăruia aripi.",
+      "description": "O spectacul de muzică, umor și eleganță bazată pe piesa „Liliacul” de Johann Strauss, programată pentru finalul anului la Teatrul Național din Constanța.",
       "sources": [
         {
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/concert-caritabil-de-craciun-daruieste-aripi/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/liliacul-4/"
         }
       ]
     },
@@ -978,6 +663,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/14/marian-ralea-magicianul-copilariei-ica/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/15/tiff-lanseaza-microscope/"
         }
       ]
     },
@@ -1769,6 +1459,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Лебедово езеро",
+          "description": "Езеро Лебедово на вторник, 29 декември 2026 година."
+        },
+        "en": {
+          "title": "Swan Lake",
+          "description": "Lake Lebedovo on Tuesday, December 29, 2026."
+        },
+        "ro": {
+          "title": "Lacul Lebedelor",
+          "description": "Lacul Lebedovo marți, 29 decembrie 2026."
+        }
+      },
+      "id": 1018,
+      "title": "Лебедово езеро",
+      "date": "2026-12-29",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Езеро Лебедово на вторник, 29 декември 2026 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/lebedovo-ezero-1/p537.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Стендап комедия – Дан Туту и Кристи Манолеску",
           "description": "Стендап комедиен спектакъл на Дан Туту и Кристи Манолеску в Арлекин Мамая."
         },
@@ -1823,6 +1543,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/food-lovers-constanta-intalnirea-iubitorilor-de-mancare-maximum-10-participanti/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Новогодишен концерт на площад „Независимост“",
+          "description": "Новогодишен концерт, организиран на площад „Независимост“, ще се проведе на четвъртък, 31 декември 2026 година."
+        },
+        "en": {
+          "title": "New Year's Concert at Independence Square",
+          "description": "A New Year's concert, organized on Independence Square, will be held on Thursday, December 31, 2026."
+        },
+        "ro": {
+          "title": "Concert de Anul Nou în Piața Independenței",
+          "description": "Concertul de Anul Nou, organizat în Piața Independenței, va avea loc joi, 31 decembrie 2026."
+        }
+      },
+      "id": 1019,
+      "title": "Новогодишен концерт на площад „Независимост“",
+      "date": "2026-12-31",
+      "time": "",
+      "location": "Площ „Независимост“",
+      "category": "concert",
+      "description": "Новогодишен концерт, организиран на площад „Независимост“, ще се проведе на четвъртък, 31 декември 2026 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/novogodishen-kontsert-na-ploshtad/p1379.html"
         }
       ]
     },
@@ -2209,6 +1959,101 @@
     {
       "translations": {
         "bg": {
+          "title": "ЖЕНА МИ СЕ КАЗВА БОРИС",
+          "description": "Един събитие, вероятно споделение на история или представа, с име ЖЕНА МИ СЕ КАЗВА БОРИС, което се проведе на сряда, 13 януари 2027 година."
+        },
+        "en": {
+          "title": "My wife's name is Boris.",
+          "description": "An event, possibly sharing a story or idea, named MY WOMAN'S NAME IS BORIS, which took place on Wednesday, January 13, 2027."
+        },
+        "ro": {
+          "title": "Soția mea se numește Boris.",
+          "description": "Un eveniment, probabil împărtășirea unei povești sau a unei idei, numit SOȚIA MEA SE NUMESTE BORIS, care a avut loc pe miercuri, 13 ianuarie 2027."
+        }
+      },
+      "id": 1020,
+      "title": "ЖЕНА МИ СЕ КАЗВА БОРИС",
+      "date": "2027-01-13",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Един събитие, вероятно споделение на история или представа, с име ЖЕНА МИ СЕ КАЗВА БОРИС, което се проведе на сряда, 13 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/zhena-mi-se-kazva-boris/p852.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
+          "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра."
+        },
+        "en": {
+          "title": "Young chess players from the ODC in Silistra competed in a tournament",
+          "description": "Young chess players from ODK (Odessa Chess Club) compete in a tournament in Silistra."
+        },
+        "ro": {
+          "title": "Tinerii jucători de șah de la ODK din Silistra și-au măsurat forțele într-un turneu",
+          "description": "Tinerii jucători de șah de la ODK (Odessa Druzina Kalitvenici) concurează într-un turneu în Silistra."
+        }
+      },
+      "id": 984,
+      "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
+      "date": "2027-01-16",
+      "time": "",
+      "location": "Силистра",
+      "category": "other",
+      "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/08/mladite-shahmatisti-ot-odk-v-silistra-premeriha-sili-v-turnir"
+        },
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/nay-dobroto-ot-hans-tsimer/p1385.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Код \"ЖЪЛТО\"",
+          "description": "Код \"Жълто\" е намерен на календъра на Варна за文化活动，这不符合题目要求，因为它是中文。请允许我将其翻译成 Bulgarian 并重新格式化为 JSON。"
+        },
+        "en": {
+          "title": "Code \"YELLOW\"",
+          "description": "Code \"Жълто\" е намерен на календара на Варна за културни събития, което не отговаря на тематичните изисквания, защото е на български. Please allow me to translate it into Bulgarian and reformat it to JSON."
+        },
+        "ro": {
+          "title": "Cod galben",
+          "description": "Code \"Жълто\" е намерен на календаря на Варна за културни събития, което не отговаря на предметните изисквания, тъй като е на китайски."
+        }
+      },
+      "id": 1021,
+      "title": "Код \"ЖЪЛТО\"",
+      "date": "2027-01-17",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Код \"Жълто\" е намерен на календъра на Варна за文化活动，这不符合题目要求，因为它是中文。请允许我将其翻译成 Bulgarian 并重新格式化为 JSON。",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/kod-zhalto/p1386.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Градски легенди",
           "description": "Градски легенди е едно събитие, което се проведе на понеделник, 18 януари 2027 година, но детайли за местоположение и описанието на събитието не са предоставени."
         },
@@ -2269,6 +2114,221 @@
     {
       "translations": {
         "bg": {
+          "title": "ПОДАРЪКЪТ",
+          "description": "Един събитие, наречено \"ПОДАРЪКЪТ\", ще се проведе на петък, 22 януари 2027 година."
+        },
+        "en": {
+          "title": "THE GIFT",
+          "description": "An event called \"THE GIFT\" will take place on Friday, January 22, 2027."
+        },
+        "ro": {
+          "title": "Cadoul",
+          "description": "Un eveniment numit \"CADOUL\" va avea loc vineri, 22 ianuarie 2027."
+        }
+      },
+      "id": 1022,
+      "title": "ПОДАРЪКЪТ",
+      "date": "2027-01-22",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Един събитие, наречено \"ПОДАРЪКЪТ\", ще се проведе на петък, 22 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/podarakat/p1382.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "МЕЧО ПУХ - мюзикъл за деца",
+          "description": "Мюзикъл за деца, който ще се проведе на събота, 23 януари 2027 година."
+        },
+        "en": {
+          "title": "POOH - musical for children",
+          "description": "Musical for children, which will take place on Saturday, January 23, 2027."
+        },
+        "ro": {
+          "title": "Ursulețul Pooh - muzical pentru copii",
+          "description": "Musical pentru copii, care va avea loc sâmbătă, 23 ianuarie 2027."
+        }
+      },
+      "id": 1017,
+      "title": "МЕЧО ПУХ - мюзикъл за деца",
+      "date": "2027-01-23",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Мюзикъл за деца, който ще се проведе на събота, 23 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/mecho-puh/p1143.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Шахматистите на Балчик с призови класирания в шест турнира през октомври и ноември",
+          "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания."
+        },
+        "en": {
+          "title": "Chess players of Balchik with prize placements in six tournaments in October and November",
+          "description": "Chess players from Balchik will compete in six tournaments in October and November, with prize money for the runner-ups."
+        },
+        "ro": {
+          "title": "Șahisții din Balcic au obținut premii în șase turnee din octombrie și noiembrie",
+          "description": "Șahisții din Balcic vor concura în șase turnee în octombrie și noiembrie, cu turnee de calificare."
+        }
+      },
+      "id": 983,
+      "title": "Шахматистите на Балчик с призови класирания в шест турнира през октомври и ноември",
+      "date": "2027-01-25",
+      "time": "",
+      "location": "Балчик",
+      "category": "other",
+      "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/shahmatistite-na-balchik-s-prizovi-klasiraniya-v-shest-turnira-prez-oktomvri-i-noemvri-p733766"
+        },
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/avtorska-vecher-na-teodosiy-spasov/p1381.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "ТОВА НЕ ГО КАЗВАЙ от Саломе Льолуш",
+          "description": "Сряда, 27/01/2027г. - Това е представа на Саломе Льолуш."
+        },
+        "en": {
+          "title": "DO NOT SAY THAT by Salomé Lellouche",
+          "description": "Wednesday, 27/01/2027 - This is a vision of Salomé Lelouche."
+        },
+        "ro": {
+          "title": "Nu spune asta de Salomé Lellouche",
+          "description": "Miercuri, 27/01/2027 - Aceasta este o viziune a lui Salomé Lelouch."
+        }
+      },
+      "id": 1023,
+      "title": "ТОВА НЕ ГО КАЗВАЙ от Саломе Льолуш",
+      "date": "2027-01-27",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Сряда, 27/01/2027г. - Това е представа на Саломе Льолуш.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/tova-ne-go-kazvay/p820.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "ДВЕ ОБИКОЛКИ НА ПАРКА",
+          "description": "Четвъртък, 28 януари 2027 г. е запланирана обиколка в парка."
+        },
+        "en": {
+          "title": "TWO TOURS OF A PARK",
+          "description": "Thursday, January 28, 2027 is scheduled a tour of the park."
+        },
+        "ro": {
+          "title": "Două tururi ale parcului",
+          "description": "Joi, 28 ianuarie 2027, este programat un tur al parcului."
+        }
+      },
+      "id": 1024,
+      "title": "ДВЕ ОБИКОЛКИ НА ПАРКА",
+      "date": "2027-01-28",
+      "time": "",
+      "location": "Парк",
+      "category": "other",
+      "description": "Четвъртък, 28 януари 2027 г. е запланирана обиколка в парка.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/dve-obikolki-na-parka/p1384.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Симфоничен концерт",
+          "description": "Симфоничен концерт, което се проведе на петък, 29 януари 2027 година."
+        },
+        "en": {
+          "title": "The Symphony Concert",
+          "description": "Symphony concert, which took place on Friday, January 29, 2027."
+        },
+        "ro": {
+          "title": "Concert simfonic",
+          "description": "Concert simfonic, care a avut loc vineri, 29 ianuarie 2027."
+        }
+      },
+      "id": 1025,
+      "title": "Симфоничен концерт",
+      "date": "2027-01-29",
+      "time": "",
+      "location": "",
+      "category": "concert",
+      "description": "Симфоничен концерт, което се проведе на петък, 29 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/operen-kontsert-10/p1383.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Грешката е вярна",
+          "description": "Събитие се проведе на събота, 30 януари 2027 г. в Варна, но детайли за събитието не са предоставени."
+        },
+        "en": {
+          "title": "The error is true",
+          "description": "An event was held on Saturday, January 30, 2027 in Varna, but details about the event were not provided."
+        },
+        "ro": {
+          "title": "Eroarea este adevărată",
+          "description": "Evenimentul a avut loc sâmbătă, 30 ianuarie 2027 în Varna, dar detaliile evenimentului nu au fost furnizate."
+        }
+      },
+      "id": 1026,
+      "title": "Грешката е вярна",
+      "date": "2027-01-30",
+      "time": "",
+      "location": "Varna",
+      "category": "other",
+      "description": "Събитие се проведе на събота, 30 януари 2027 г. в Варна, но детайли за събитието не са предоставени.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/greshkata-e-vyarna/p1380.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Парижката Света Богородица",
           "description": "Концерт с тема 'Парижката Света Богородица' с участието на артисти в костюми."
         },
@@ -2287,12 +2347,47 @@
       "time": "",
       "location": "Костюми",
       "category": "concert",
-      "description": "Концерт с тема 'Парижката Света Богородица' с участието на артисти в костюми.",
+      "description": "Празникът „Парижката свита Богородица“ ще се проведе на понеделник, 01/02/2027.",
       "sources": [
         {
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/parizhkata-sveta-bogoroditsa2027/p1371.html"
+        },
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/parizhkata-sveta-bogoroditsa/p1115.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "ХУБАВАТА ЕЛЕНА",
+          "description": "Премиера на представа "
+        },
+        "en": {
+          "title": "THE BEAUTIFUL ELENA",
+          "description": "Premiere of a Performance"
+        },
+        "ro": {
+          "title": "Frumoasa și Bestia",
+          "description": "Premiera unui spectacol"
+        }
+      },
+      "id": 1027,
+      "title": "ХУБАВАТА ЕЛЕНА",
+      "date": "2027-02-10",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Премиера на представа ",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/hubavata-elena---premiera/p400.html"
         }
       ]
     },
@@ -3223,6 +3318,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/06/till-lindemann-rammstein-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/15/modivo-tinute-petrecerile-de-sarbatori/"
         }
       ]
     },
@@ -4778,6 +4878,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/05/lumina-verde-noul-secret-ten-luminos/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/15/christmas-with-the-dead-2012/"
         }
       ]
     },
@@ -7334,66 +7439,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Шахматистите на Балчик с призови класирания в шест турнира през октомври и ноември",
-          "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания."
-        },
-        "en": {
-          "title": "Chess players of Balchik with prize placements in six tournaments in October and November",
-          "description": "Chess players from Balchik will compete in six tournaments in October and November, with prize money for the runner-ups."
-        },
-        "ro": {
-          "title": "Șahisții din Balcic au obținut premii în șase turnee din octombrie și noiembrie",
-          "description": "Șahisții din Balcic vor concura în șase turnee în octombrie și noiembrie, cu turnee de calificare."
-        }
-      },
-      "id": 983,
-      "title": "Шахматистите на Балчик с призови класирания в шест турнира през октомври и ноември",
-      "date": "",
-      "time": "",
-      "location": "Балчик",
-      "category": "other",
-      "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/shahmatistite-na-balchik-s-prizovi-klasiraniya-v-shest-turnira-prez-oktomvri-i-noemvri-p733766"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
-          "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра."
-        },
-        "en": {
-          "title": "Young chess players from the ODC in Silistra competed in a tournament",
-          "description": "Young chess players from ODK (Odessa Chess Club) compete in a tournament in Silistra."
-        },
-        "ro": {
-          "title": "Tinerii jucători de șah de la ODK din Silistra și-au măsurat forțele într-un turneu",
-          "description": "Tinerii jucători de șah de la ODK (Odessa Druzina Kalitvenici) concurează într-un turneu în Silistra."
-        }
-      },
-      "id": 984,
-      "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
-      "date": "",
-      "time": "",
-      "location": "Силистра",
-      "category": "other",
-      "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/08/mladite-shahmatisti-ot-odk-v-silistra-premeriha-sili-v-turnir"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "Пет града, пет пълни зали: завършват първия етап от турнето си „Изкуство и прецизност“",
           "description": "B.U.G. Mafia завършват първия етап от турнето си с изпълнения в пет различни зали в пет града под надслов \"Изкуство и прецизност\"."
         },
@@ -7658,6 +7703,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/14/concert-cina-in-oras-coafura-potrivita/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Вечер в стил Бел Епок: арии, дуети, музикално шампанско и хумор в Радио залата",
+          "description": "Концерт в края на годината с арии, дуети, музика и хумор в Радио зала."
+        },
+        "en": {
+          "title": "Evening à la Belle Époque: arias, duets, musical champagne and humour at the Radio Hall",
+          "description": "A year-end concert with arias, duets, music and humour at the Radio Hall."
+        },
+        "ro": {
+          "title": "Seară à la Belle Époque: arii, duete, șampanie muzicală și umor la Sala Radio",
+          "description": "Un concert de final de an cu arii, duete, muzică și umor la Sala Radio."
+        }
+      },
+      "id": 1028,
+      "title": "Seară à la Belle Époque: arii, duete, șampanie muzicală și umor la Sala Radio",
+      "date": "",
+      "time": "",
+      "location": "Sala Radio",
+      "category": "other",
+      "description": "Un concert de final de an cu arii, duete, muzică și umor la Sala Radio.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/15/concert-final-de-an-andrea-sanguineti/"
         }
       ]
     },
