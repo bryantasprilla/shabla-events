@@ -1,176 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:19:00.674390+00:00",
+  "generated_at": "2026-12-17T10:56:23.565329+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Колтрейн 100 Майлс: Стогодишнината на Джон Колтрейн и Майлс Дейвис, отбелязана от Биг Бенда на Радио Румъния",
-          "description": "Честване на 100-годишнината на Джон Колтрейн и Майлс Дейвис с участието на Биг Бенд на Радио Румъния."
-        },
-        "en": {
-          "title": "Coltrane 100 Miles: Centenary of John Coltrane and Miles Davis, celebrated by the Radio Romania Big Band",
-          "description": "Celebrations of the 100th anniversary of John Coltrane and Miles Davis with the participation of the Radio Romania Big Band."
-        },
-        "ro": {
-          "title": "Coltrane 100 Miles: Centenar John Coltrane și Miles Davis, aniversat de Big Band-ul Radio România",
-          "description": "Celebrări ale aniversarului de 100 de ani ai John Coltrane și Miles Davis cu participația Big Band-ului Radio România."
-        }
-      },
-      "id": 343,
-      "title": "Coltrane 100 Miles: Centenar John Coltrane și Miles Davis, aniversat de Big Band-ul Radio România",
-      "date": "2026-12-16",
-      "time": "",
-      "location": "Big Band-ul Radio România",
-      "category": "other",
-      "description": "Celebrări ale aniversarului de 100 de ani ai John Coltrane și Miles Davis cu participația Big Band-ului Radio România.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/13/coltrane-100-miles-john-coltrane/"
-        },
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/golemiyat-final/p1349.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Любовна магия",
-          "description": "Един събитие, вероятно спектакъл или представа, състоящ се на сряда, 16 декември 2026 година."
-        },
-        "en": {
-          "title": "Love magic",
-          "description": "An event, probably a show or performance, taking place on Wednesday, December 16, 2026."
-        },
-        "ro": {
-          "title": "Magie de dragoste",
-          "description": "Un eveniment, probabil un spectacol sau o reprezentație, care are loc pe miercuri, 16 decembrie 2026."
-        }
-      },
-      "id": 831,
-      "title": "Любовна магия",
-      "date": "2026-12-16",
-      "time": "10:58",
-      "location": "Добрич",
-      "category": "other",
-      "description": "Благотворителното събитие „Коледна магия“ ще се проведе в Добрич на 16 декември 2026 г. във времето 10:58.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/lyubovna-magiya/p1180.html"
-        },
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/blagotvoritelnoto-sybitie-koledna-magiq-shte-zaradva-deca-i-mladeji-v-dobrich/118616"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Магията на Коледа в балетни стъпки",
-          "description": "Магията на Коледа в балетни стъпки е представление, което ще се проведе в Лумина в Констанца в 17:00 часа на 16 декември 2026 г."
-        },
-        "en": {
-          "title": "Magic of Christmas in ballet steps",
-          "description": "Magic of Christmas in ballet steps is a show that will take place at Lumina in Constanta at 17:00 on December 16, 2026."
-        },
-        "ro": {
-          "title": "Magia Craciunului în pași de balet",
-          "description": "Magia Craciunului în pași de balet este un spectacol care va avea loc la Lumina din Constanta la ora 17:00 pe 16 decembrie 2026."
-        }
-      },
-      "id": 915,
-      "title": "Magia Craciunului în pași de balet",
-      "date": "2026-12-16",
-      "time": "17:00",
-      "location": "Lumina, Constanta",
-      "category": "other",
-      "description": "Magia Craciunului în pași de balet este un spectacol care va avea loc la Lumina din Constanta la ora 17:00 pe 16 decembrie 2026.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/magia-craciunului-in-pasi-de-balet/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Гринч в Страната на Коледа",
-          "description": "Гринч в Страната на Коледа е събитие, което ще се проведе в Дома на културата на синдикатите в Констанца на 16 декември 2026 г., от 5:30 ч."
-        },
-        "en": {
-          "title": "Grinch in Christmasland – Constanta",
-          "description": "Grinch in Tara Craciunului is an event taking place at Casa de Cultura a Sindicatelor in Constanta on December 16, 2026, starting at 5:30 PM."
-        },
-        "ro": {
-          "title": "Grinch in Tara Craciunului – Constanta",
-          "description": "Grinch in Tara Craciunului is an event taking place at Casa de Cultura a Sindicatelor in Constanta on December 16, 2026, starting at 5:30 PM."
-        }
-      },
-      "id": 699,
-      "title": "Grinch in Tara Craciunului – Constanta",
-      "date": "2026-12-16",
-      "time": "17:30",
-      "location": "Casa de Cultura a Sindicatelor Constanta",
-      "category": "other",
-      "description": "Grinch in Tara Craciunului is an event taking place at Casa de Cultura a Sindicatelor in Constanta on December 16, 2026, starting at 5:30 PM.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/grinch-in-tara-craciunului-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/constanta-stand-up-comedy-cu-radu-isac-se-intorc-valorile/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Духов оркестър – Добрич с Коледен концерт на 16 декември",
-          "description": "Духов оркестър ще се проведе концерт в Добрич на 16 декември."
-        },
-        "en": {
-          "title": "Duhov Orchestra – Dobrich with Christmas Concert on December 16",
-          "description": "Spiritual Orchestra will hold a concert in Dobrich on December 16."
-        },
-        "ro": {
-          "title": "Concertul de Crăciun al Orchestrei de Duet – Dobrici pe 16 decembrie",
-          "description": "Orchestra Duhovska va susține un concert la Dobrich pe 16 decembrie."
-        }
-      },
-      "id": 973,
-      "title": "Духов оркестър – Добрич с Коледен концерт на 16 декември",
-      "date": "2026-12-16",
-      "time": "20:00",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "Децата от Добрич Градина „Звънче“ представиха коледния театрален спектакъл „Живите корени“ в Добрич на 15 декември 2026 г. във време на 19:00.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/duhov-orkestyr-dobrich-s-koleden-koncert-na-16-dekemvri/118388"
-        },
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/detsata-ot-dg-„zvanche“-predstaviha-koledniya-teatralen-spektakal-„zhivite-koreni“-v-dobrich-p734020"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -232,12 +62,17 @@
       "time": "",
       "location": "Силистра",
       "category": "other",
-      "description": "Балет „Аксел“ призиват на коледен концерт в Силистра на 17 декември.",
+      "description": "Ансамбълите „Силистра“ и „Добруджанче“ организират коледен концерт за отбелязване на 60-ти години си.",
       "sources": [
         {
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/12/11/balet-aksel-kani-na-koleden-kontsert-v-silistra-na-17-dekemvri"
+        },
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/17/ansambal-silistra-i-dobrudzhanche-otbelyazvat-60-godini-s-koleden-kontsert"
         }
       ]
     },
@@ -268,6 +103,66 @@
           "source_id": "pronewsdobrich",
           "source_name": "ProNews Dobrich",
           "url": "https://pronewsdobrich.bg/„koleda-v-pesni-i-tantsi“-sabra-zhitelite-na-zhitnitsa-utre-praznikat-prodalzhava-v-batovo-p734017"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Детски концерт „В очакване на Дядо Коледа“",
+          "description": "Детски таланти събра концерта „В очакване на Дядо Коледа“ в Генерал Тошево."
+        },
+        "en": {
+          "title": "Children's concert \"Waiting for Santa Claus\"",
+          "description": "Children's talents gathered the concert \"Waiting for Santa Claus\" in General Toshevo."
+        },
+        "ro": {
+          "title": "În așteptarea lui Moș Crăciun",
+          "description": "Talentele copiilor s-au adunat la concertul \"În așteptarea lui Moș Crăciun\" din General Tosevo."
+        }
+      },
+      "id": 1038,
+      "title": "Детски концерт „В очакване на Дядо Коледа“",
+      "date": "2026-12-17",
+      "time": "09:46",
+      "location": "Генерал Тошево",
+      "category": "concert",
+      "description": "Детски таланти събра концерта „В очакване на Дядо Коледа“ в Генерал Тошево.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/detski-koncert-v-ochakvane-na-dqdo-koleda-sybra-malki-talanti-v-general-toshevo/118642"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Симфониета Шумен гостува в Добрич с празничния концерт „Китни гости коледари“",
+          "description": "Симфониета Шумен ще изпълни концерт „Китни гости коледари“ в Добрич на 17 декември 2026 г. във време на 11:26 ч."
+        },
+        "en": {
+          "title": "The Symphony Orchestra of Shumen visits Dobrich with the festive concert \"Kitni gosti koledari\"",
+          "description": "The Symphony of Shumen will perform the concert \"Kitni gosti koledari\" in Dobrich on December 17, 2026 at 11:26 a.m."
+        },
+        "ro": {
+          "title": "Simfonia Șumen este în vizită la Dobrici cu concertul de sărbătoare \"Oaspeții de Crăciun\"",
+          "description": "Simfonia Shumen va susține concertul \"Oaspeții de Crăciun\" în Dobrich pe 17 decembrie 2026 la ora 11:26."
+        }
+      },
+      "id": 1037,
+      "title": "Симфониета Шумен гостува в Добрич с празничния концерт „Китни гости коледари“",
+      "date": "2026-12-17",
+      "time": "11:26",
+      "location": "Добрич",
+      "category": "concert",
+      "description": "Симфониета Шумен ще изпълни концерт „Китни гости коледари“ в Добрич на 17 декември 2026 г. във време на 11:26 ч.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/simfonieta-shumen-gostuva-v-dobrich-s-praznichniq-koncert-kitni-gosti-koledari/118651"
         }
       ]
     },
@@ -428,6 +323,41 @@
           "source_id": "moreto_varna",
           "source_name": "Moreto.net (Varna events)",
           "url": "https://www.moreto.net/events.php?n=539043"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Декември е месец на подаръците за Сергиана!",
+          "description": "Специален декемврийски празник за нощен клуб от Констанца със специални програми за декември до Коледа."
+        },
+        "en": {
+          "title": "December is a Gift Month for Sergiana!",
+          "description": "A special December celebration for Sergiana, a nightclub in Constanta, with special programs for the month of December until Christmas."
+        },
+        "ro": {
+          "title": "Decembrie e o Lună Cadou pentru Sergiana!",
+          "description": "O sărbătoare de decembrie specială pentru Sergiana, o club de noapte din Constanța, cu programuri speciale pentru lunul de decembrie până la Crăciun."
+        }
+      },
+      "id": 969,
+      "title": "Decembrie e o Lună Cadou pentru Sergiana!",
+      "date": "2026-12-18",
+      "time": "",
+      "location": "Sergiana, Constanța",
+      "category": "other",
+      "description": "Între 18 și 20 decembrie 2026, locuitorii și vizitatorii Constanței vor putea aprecia o sărbătoare culturală în două parcuri populare, unde artisti vor prelua muzica la târgurile de Crăciun.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/06/sergiana-brasov-decembrie-craciun-2026/"
+        },
+        {
+          "source_id": "ziua_constanta",
+          "source_name": "Ziua de Constanta",
+          "url": "https://www.ziuaconstanta.ro/stiri/eveniment/sarbatoare-in-parcul-garii-si-parcul-arheologic-din-constanta-ce-artisti-canta-la-targurile-de-craciun-intre-18-si-20-decembrie-964417.html"
         }
       ]
     },
@@ -3138,6 +3068,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/23/yguana-lanseaza-the-way-i-wanted/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/16/cele-mai-iubite-melodii-romanesti/"
         }
       ]
     },
@@ -3418,6 +3353,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/15/modivo-tinute-petrecerile-de-sarbatori/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/17/manichiura-frosty-rose-unghii-roz/"
         }
       ]
     },
@@ -7329,36 +7269,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Декември е месец на подаръците за Сергиана!",
-          "description": "Специален декемврийски празник за нощен клуб от Констанца със специални програми за декември до Коледа."
-        },
-        "en": {
-          "title": "December is a Gift Month for Sergiana!",
-          "description": "A special December celebration for Sergiana, a nightclub in Constanta, with special programs for the month of December until Christmas."
-        },
-        "ro": {
-          "title": "Decembrie e o Lună Cadou pentru Sergiana!",
-          "description": "O sărbătoare de decembrie specială pentru Sergiana, o club de noapte din Constanța, cu programuri speciale pentru lunul de decembrie până la Crăciun."
-        }
-      },
-      "id": 969,
-      "title": "Decembrie e o Lună Cadou pentru Sergiana!",
-      "date": "",
-      "time": "",
-      "location": "Sergiana, Constanța",
-      "category": "other",
-      "description": "O sărbătoare de decembrie specială pentru Sergiana, o club de noapte din Constanța, cu programuri speciale pentru lunul de decembrie până la Crăciun.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/06/sergiana-brasov-decembrie-craciun-2026/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "Национален колеж по изкуствата \"Кралица Мария\"",
           "description": "Националният театър за опера и балет \"Олег Дановски\" Констанца организира представление с хумор, танц и динамика в Националния колеж по изкуствата \"Кралица Мария\"."
         },
@@ -7923,6 +7833,156 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/grinch-in-tara-craciunului-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Детска градина „Патиланчо“ в Тутракан отбеляза своя празник",
+          "description": "Детска градина „Патиланчо“ в Тутракан организирала празник за отбелязване на своята годишна година."
+        },
+        "en": {
+          "title": "Kindergarten \"Patilancho\" in Tutrakan celebrated its holiday",
+          "description": "Kindergarten \"Patilancho\" in Tutrakan organized a celebration to mark its annual year."
+        },
+        "ro": {
+          "title": "Grădinița \"Patilancho\" din Tutrakan și-a sărbătorit sărbătoarea",
+          "description": "Grădinița Patilancho din Tutrakan a organizat o sărbătoare pentru a-și sărbători aniversarea."
+        }
+      },
+      "id": 1039,
+      "title": "Детска градина „Патиланчо“ в Тутракан отбеляза своя празник",
+      "date": "",
+      "time": "",
+      "location": "Тутракан",
+      "category": "other",
+      "description": "Детска градина „Патиланчо“ в Тутракан организирала празник за отбелязване на своята годишна година.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/17/detska-gradina-patilancho-v-tutrakan-otbelyaza-svoya-praznik"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Тераса Врати - Тераса Врати",
+          "description": "Едно от удоволствията на възрастния живот е да отидеш на Нова година, която наистина ти харесва. В последния ден на... (Превод: Едно от удоволствията на възрастния живот е да отидеш на Нова година, която наистина ти харесва."
+        },
+        "en": {
+          "title": "REVELION OUTDOORS @ Terasa Doors",
+          "description": "One of the pleasures of adult life is going to a New Year's Eve that you really like. On the last day of... (One of the pleasures of adult life is going to a New Year's Eve that you really like."
+        },
+        "ro": {
+          "title": "REVELION OutDOORS @ Terasa Doors",
+          "description": "Una din plăcerile vieții de adult e să mergi la un Revelion care chiar îți place. În ultima zi a… (Translation: One of the pleasures of adult life is going to a Revelion that you really like. On the last day of...)"
+        }
+      },
+      "id": 1040,
+      "title": "REVELION OutDOORS @ Terasa Doors",
+      "date": "",
+      "time": "",
+      "location": "Terasa Doors",
+      "category": "adult_18+",
+      "description": "Una din plăcerile vieții de adult e să mergi la un Revelion care chiar îți place. În ultima zi a… (Translation: One of the pleasures of adult life is going to a Revelion that you really like. On the last day of...)",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/revelion-outdoors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Историята на Айрън Мейдън",
+          "description": "Ревю ЗВУЦИ ще представи историята на Айрън Мейдън в шоу на звуци и образи."
+        },
+        "en": {
+          "title": "The Iron Maiden Story in Sounds",
+          "description": "Revue SUNS will present the story of IRON MAIDEN in a show of sounds and images."
+        },
+        "ro": {
+          "title": "Povestea IRON MAIDEN în SUNETE",
+          "description": "Revue SUNETE va prezentă povestea IRON MAIDEN într-o spectacul de sunete și imagini."
+        }
+      },
+      "id": 1042,
+      "title": "Povestea IRON MAIDEN în SUNETE",
+      "date": "",
+      "time": "",
+      "location": "SUNETE",
+      "category": "concert",
+      "description": "Revue SUNETE va prezentă povestea IRON MAIDEN într-o spectacul de sunete și imagini.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/17/iron-maiden-50-de-ani-revista-sunete/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Мирон Бокочи ще представи две представления по свободна дресура на Коледния панаир на МАСС",
+          "description": "Мирон Бокочи изнася две представления по конна дресура на открито в рамките на Коледния панаир на ИССА."
+        },
+        "en": {
+          "title": "Miron Bococi supports two freestyle dressage shows at ISSA Christmas Fair",
+          "description": "Miron Bococi teaches two freestyle dressage shows at the ISSA Christmas Fair."
+        },
+        "ro": {
+          "title": "Miron Bococi susține două spectacole de dresaj ecvestru în libertate la ISSA Christmas Fair",
+          "description": "Miron Bococi preda două spectacole de dresaj ecvestru în libertate în cadrul ISSA Christmas Fair."
+        }
+      },
+      "id": 1043,
+      "title": "Miron Bococi susține două spectacole de dresaj ecvestru în libertate la ISSA Christmas Fair",
+      "date": "",
+      "time": "",
+      "location": "ISSA",
+      "category": "other",
+      "description": "Miron Bococi preda două spectacole de dresaj ecvestru în libertate în cadrul ISSA Christmas Fair.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/17/miron-bococi-spectacole-ecvestre-issa/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Парижки авантюрист",
+          "description": "Нощен сценарий в Бургас, фокусиран върху френската гастрономия."
+        },
+        "en": {
+          "title": "The Parisian Avant-Garde",
+          "description": "Night scripting in Burgas, focusing on French gastronomy."
+        },
+        "ro": {
+          "title": "Avancronică pariziană",
+          "description": "Ночна сценаристика в Бургас, фокусираща се върху француска гастрономия."
+        }
+      },
+      "id": 1044,
+      "title": "Avancronică pariziană",
+      "date": "",
+      "time": "",
+      "location": "",
+      "category": "adult_18+",
+      "description": "Ночна сценаристика в Бургас, фокусираща се върху француска гастрономия.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/17/avancronica-gastronomie-la-paris/"
         }
       ]
     },
