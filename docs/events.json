@@ -1,236 +1,6 @@
 {
-  "generated_at": "2026-12-17T10:56:23.565329+00:00",
+  "generated_at": "2026-12-18T10:30:40.678530+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "СНЕЖАНКА И СЕДЕМТЕ ДЖУДЖЕТА - балет по музика на П. И. Чайковски",
-          "description": "Балетът „Снежанка и седемте джуджета“ споделя с музиката на П. И. Чайковски."
-        },
-        "en": {
-          "title": "Snow White and the Seven Dwarfs - ballet to music by P. I. Tchaikovsky",
-          "description": "The ballet \"Snow White and the Seven Dwarfs\" shares with the music of P. I. Tchaikovsky."
-        },
-        "ro": {
-          "title": "Albă ca Zăpada și cele șapte vrăjitoare - balet pe muzica lui P. I. Ceaikovski",
-          "description": "Baletul \"Alba ca zapada si cei sapte pitici\" impartaseste cu muzica lui P. I. Ceaikovski."
-        }
-      },
-      "id": 744,
-      "title": "СНЕЖАНКА И СЕДЕМТЕ ДЖУДЖЕТА - балет по музика на П. И. Чайковски",
-      "date": "2026-12-17",
-      "time": "",
-      "location": "Община Силистра",
-      "category": "theater",
-      "description": "Балетът „Снежанка и седемте джуджета“ споделя с музиката на П. И. Чайковски.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/snezhanka/p131.html"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/11/17/konkursi-za-survachka-i-praznichna-snimka-obyavi-obshtina-silistra"
-        },
-        {
-          "source_id": "visit_varna_calendar",
-          "source_name": "Visit Varna — Event Calendar",
-          "url": "https://visit.varna.bg/bg/event/znatsi-po-vodata-izlozhba-ebru-suminagashi.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Балет „Аксел“ кани на коледен концерт в Силистра",
-          "description": "Балет „Аксел“ призиват на коледен концерт в Силистра на 17 декември."
-        },
-        "en": {
-          "title": "Ballet \"Axel\" invites to a Christmas concert in Silistra",
-          "description": "Ballet \"Axel\" invite you to a Christmas concert in Silistra on December 17."
-        },
-        "ro": {
-          "title": "Baletul \"Axel\" invită la un concert de Crăciun în Silistra",
-          "description": "Baletul Axel invită la un concert de Crăciun în Silistra în 17 decembrie."
-        }
-      },
-      "id": 1001,
-      "title": "Балет „Аксел“ кани на коледен концерт в Силистра",
-      "date": "2026-12-17",
-      "time": "",
-      "location": "Силистра",
-      "category": "other",
-      "description": "Ансамбълите „Силистра“ и „Добруджанче“ организират коледен концерт за отбелязване на 60-ти години си.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/11/balet-aksel-kani-na-koleden-kontsert-v-silistra-na-17-dekemvri"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/17/ansambal-silistra-i-dobrudzhanche-otbelyazvat-60-godini-s-koleden-kontsert"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледа в песни и танци",
-          "description": "Жителите на Житница събраха за коледен фестивал с песни и танци. Празникът продължава утре в Батово."
-        },
-        "en": {
-          "title": "Christmas in songs and dances",
-          "description": "The residents of Zhitnitsa gathered for a Christmas festival with songs and dances, which continues tomorrow in Batovo."
-        },
-        "ro": {
-          "title": "Crăciunul în cântece și dansuri",
-          "description": "Locuitorii din Zitnica s-au adunat pentru un festival de Crăciun cu cântece și dansuri, care continuă mâine la Batovo."
-        }
-      },
-      "id": 1016,
-      "title": "Коледа в песни и танци",
-      "date": "2026-12-17",
-      "time": "",
-      "location": "Батово",
-      "category": "other",
-      "description": "Жителите на Житница събраха за коледен фестивал с песни и танци. Празникът продължава утре в Батово.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/„koleda-v-pesni-i-tantsi“-sabra-zhitelite-na-zhitnitsa-utre-praznikat-prodalzhava-v-batovo-p734017"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Детски концерт „В очакване на Дядо Коледа“",
-          "description": "Детски таланти събра концерта „В очакване на Дядо Коледа“ в Генерал Тошево."
-        },
-        "en": {
-          "title": "Children's concert \"Waiting for Santa Claus\"",
-          "description": "Children's talents gathered the concert \"Waiting for Santa Claus\" in General Toshevo."
-        },
-        "ro": {
-          "title": "În așteptarea lui Moș Crăciun",
-          "description": "Talentele copiilor s-au adunat la concertul \"În așteptarea lui Moș Crăciun\" din General Tosevo."
-        }
-      },
-      "id": 1038,
-      "title": "Детски концерт „В очакване на Дядо Коледа“",
-      "date": "2026-12-17",
-      "time": "09:46",
-      "location": "Генерал Тошево",
-      "category": "concert",
-      "description": "Детски таланти събра концерта „В очакване на Дядо Коледа“ в Генерал Тошево.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/detski-koncert-v-ochakvane-na-dqdo-koleda-sybra-malki-talanti-v-general-toshevo/118642"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Симфониета Шумен гостува в Добрич с празничния концерт „Китни гости коледари“",
-          "description": "Симфониета Шумен ще изпълни концерт „Китни гости коледари“ в Добрич на 17 декември 2026 г. във време на 11:26 ч."
-        },
-        "en": {
-          "title": "The Symphony Orchestra of Shumen visits Dobrich with the festive concert \"Kitni gosti koledari\"",
-          "description": "The Symphony of Shumen will perform the concert \"Kitni gosti koledari\" in Dobrich on December 17, 2026 at 11:26 a.m."
-        },
-        "ro": {
-          "title": "Simfonia Șumen este în vizită la Dobrici cu concertul de sărbătoare \"Oaspeții de Crăciun\"",
-          "description": "Simfonia Shumen va susține concertul \"Oaspeții de Crăciun\" în Dobrich pe 17 decembrie 2026 la ora 11:26."
-        }
-      },
-      "id": 1037,
-      "title": "Симфониета Шумен гостува в Добрич с празничния концерт „Китни гости коледари“",
-      "date": "2026-12-17",
-      "time": "11:26",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "Симфониета Шумен ще изпълни концерт „Китни гости коледари“ в Добрич на 17 декември 2026 г. във време на 11:26 ч.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/simfonieta-shumen-gostuva-v-dobrich-s-praznichniq-koncert-kitni-gosti-koledari/118651"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледна Партия: От Уроците в Насоки!",
-          "description": "Коледно парти, организирано от ТНУДА, с представления и дейности от класните стаи в предавания на живо."
-        },
-        "en": {
-          "title": "TNUDA Christmas Party: From Lessons to Directions!",
-          "description": "A Christmas party organized by TNUDA, featuring performances and activities from classrooms in direct broadcasts."
-        },
-        "ro": {
-          "title": "TNUDA Christmas Party: Din Lecții în Direcții!",
-          "description": "A Christmas party organized by TNUDA, featuring performances and activities from classrooms in direct broadcasts."
-        }
-      },
-      "id": 729,
-      "title": "TNUDA Christmas Party: Din Lecții în Direcții!",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "location": "The View - Constanța",
-      "category": "other",
-      "description": "A Christmas party organized by TNUDA, featuring performances and activities from classrooms to offices, taking place at The View in Constanta.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/tnuda-christmas-party-din-lectii-in-directii/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледен благотворителен концерт | Дари крила",
-          "description": "Благотворителен коледен концерт, който ще се проведе в четвъртък, 17 декември от 19:00 часа в Казино Констанца, за да дари крила."
-        },
-        "en": {
-          "title": "Christmas Charity Concert | Dăruiește Wings",
-          "description": "A Christmas charity concert that will take place on Thursday, December 17 at 19:00 in Casino Constanta to donate wings."
-        },
-        "ro": {
-          "title": "Concert Caritabil de Crăciun | Dăruiește Aripi",
-          "description": "Un concert caritabil de Crăciun care va avea loc joi, 17 decembrie la 19:00 în Cazino Constanța pentru a dăruia aripi."
-        }
-      },
-      "id": 925,
-      "title": "Concert Caritabil de Crăciun | Dăruiește Aripi",
-      "date": "2026-12-17",
-      "time": "19:00",
-      "location": "Cazino Constanța",
-      "category": "concert",
-      "description": "O spectacul de muzică, umor și eleganță bazată pe piesa „Liliacul” de Johann Strauss, programată pentru finalul anului la Teatrul Național din Constanța.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-caritabil-de-craciun-daruieste-aripi/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/liliacul-4/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -293,6 +63,11 @@
           "source_id": "moreto_varna",
           "source_name": "Moreto.net (Varna events)",
           "url": "https://www.moreto.net/events.php?n=538946"
+        },
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/17/ansambal-silistra-i-dobrudzhanche-otbelyazvat-60-godini-s-koleden-kontsert"
         }
       ]
     },
@@ -382,12 +157,42 @@
       "time": "",
       "location": "Doors",
       "category": "other",
-      "description": "Un petrecere de disco pentru sărbători alături de Sorin Lupașcu, care va avea loc vineri, 18 decembrie.",
+      "description": "Un petrecere pentru sărbătoarea Crăciunului organizată de Sorin Lupașcu, care va avea loc vineri, 18 decembrie, la Doors.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/christmas-disco-sorin-lupascu/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Волейбол за младежи Турнир 3 на група Б от междуобластната фаза",
+          "description": "Турнир 3 от група Б от междуобластната фаза на младежкия волейбол ще се проведе в Констанца и Наводари на 18 декември 2026 г."
+        },
+        "en": {
+          "title": "Tournament 3 of the group B of the inter-county phase",
+          "description": "Tournament 3 of group B of the inter-county phase of junior volleyball will be played in Constanța and Năvodari on December 18, 2026."
+        },
+        "ro": {
+          "title": "Volei junioare Turneul 3 al grupei B din faza inter-județeană",
+          "description": "Se dispută Turneul 3 al grupei B din faza inter-județeană de volei junioare în Constanța și Năvodari pe 18 decembrie 2026."
+        }
+      },
+      "id": 1045,
+      "title": "Volei junioare Turneul 3 al grupei B din faza inter-județeană",
+      "date": "2026-12-18",
+      "time": "09:15",
+      "location": "Năvodari și Constanța",
+      "category": "sports",
+      "description": "Se dispută Turneul 3 al grupei B din faza inter-județeană de volei junioare în Constanța și Năvodari pe 18 decembrie 2026.",
+      "sources": [
+        {
+          "source_id": "ziua_constanta",
+          "source_name": "Ziua de Constanta",
+          "url": "https://www.ziuaconstanta.ro/stiri/sport/volei-junioare-turneul-3-al-grupei-b-din-faza-inter-judeteana-se-disputa-la-navodari-si-constanta-964525.html"
         }
       ]
     },
@@ -2310,14 +2115,19 @@
       "title": "Симфоничен концерт",
       "date": "2027-01-29",
       "time": "",
-      "location": "",
+      "location": "Читалище „Зора“ в Шабла",
       "category": "concert",
-      "description": "Симфоничен концерт, което се проведе на петък, 29 януари 2027 година.",
+      "description": "Читалище „Зора“ в Шабла призовава на благотворителен концерт за подкрепа на колега.",
       "sources": [
         {
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/operen-kontsert-10/p1383.html"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/chitalishte-„zora“-v-shabla-kani-na-blagotvoritelen-kontsert-v-podkrepa-na-svoy-kolega-p734116"
         }
       ]
     },
@@ -2962,12 +2772,17 @@
       "time": "",
       "location": "Alexandru Marcovici Nr 1, Constanța",
       "category": "festival",
-      "description": "ViartFest VI takes place from October 2nd to 4th at Alexandru Marcovici Nr 1 in Constanța.",
+      "description": "GTA VI a câștigat 8 premii la The Game Awards 2026, dar a fost învelit de recordul absolut al unei alte jocuri.",
       "sources": [
         {
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/viartfest-vi/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/18/the-game-awards-2026-gta-vi-domina-gala/"
         }
       ]
     },
@@ -3203,6 +3018,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/13/u2-carnaval-de-luz-recenzie/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/18/100-de-ani-de-albume-de-craciun/"
         }
       ]
     },
@@ -7983,6 +7803,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/17/avancronica-gastronomie-la-paris/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Илюзията на Якушима (2026) – филм на режисьора Наоми Кавасе, с Вики Крипс",
+          "description": "Прожекция на филма \"Илюзия от Якушима\" на режисьора Наоми Кавасе с участието на Вики Крипс, който в момента се прожектира в кината."
+        },
+        "en": {
+          "title": "The Illusion of Yakushima (2026) – film directed by Naomi Kawase, starring Vicky Krieps",
+          "description": "Screening of the film 'Iluzia din Yakushima' directed by Naomi Kawase, starring Vicky Krieps, currently playing in movie theaters."
+        },
+        "ro": {
+          "title": "Iluzia din Yakushima (2026) – film regizat de Naomi Kawase, cu Vicky Krieps",
+          "description": "Screening of the film 'Iluzia din Yakushima' directed by Naomi Kawase, starring Vicky Krieps, currently playing in movie theaters."
+        }
+      },
+      "id": 1046,
+      "title": "Iluzia din Yakushima (2026) – film regizat de Naomi Kawase, cu Vicky Krieps",
+      "date": "",
+      "time": "",
+      "location": "cinematografe",
+      "category": "other",
+      "description": "Screening of the film 'Iluzia din Yakushima' directed by Naomi Kawase, starring Vicky Krieps, currently playing in movie theaters.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/18/iluzia-din-yakushima-in-cinematografe/"
         }
       ]
     },
