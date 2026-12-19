@@ -1,231 +1,6 @@
 {
-  "generated_at": "2026-12-18T10:30:40.678530+00:00",
+  "generated_at": "2026-12-19T10:05:33.084520+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Виена Шьонбрун Оркестра идва във Варна с „Коледен златен галаконцерт“",
-          "description": "Виена Шьонбрун Оркестра ще представи във Варна „Коледен златен галаконцерт“ на 18 декември."
-        },
-        "en": {
-          "title": "Vienna Schönbrunn Orchestra comes to Varna with \"Christmas Golden Gala Concert\"",
-          "description": "Vienna Schönbrunn Orchestra will present in Varna \"Christmas Golden Gala Concert\" on December 18."
-        },
-        "ro": {
-          "title": "Orchestra Schönbrunn din Viena vine la Varna cu \"Concertul de Gală de Aur de Crăciun\"",
-          "description": "Orchestra Schönbrunn din Viena va susține \"Concertul de Gală de Aur de Crăciun\" la Varna în 18 decembrie."
-        }
-      },
-      "id": 501,
-      "title": "Виена Шьонбрун Оркестра идва във Варна с „Коледен златен галаконцерт“",
-      "date": "2026-12-18",
-      "time": "",
-      "location": "Двореца на културата и спорта",
-      "category": "concert",
-      "description": "Виена Шьонбрун Оркестра ще представи във Варна „Коледен златен галаконцерт“ на 18 декември.",
-      "sources": [
-        {
-          "source_id": "moreto_varna",
-          "source_name": "Moreto.net (Varna events)",
-          "url": "https://www.moreto.net/events.php?n=537559"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Концертите на Моцарт и симфониите на Пипков",
-          "description": "Концерт, за който се огласиха работите на Моцарт и симфониите на Пипков, състоящ се на петък, 18 декември 2026 година."
-        },
-        "en": {
-          "title": "Mozart's concertos and Pipkov's symphonies",
-          "description": "A concert that featured the works of Mozart and the symphonies of Pipkov, taking place on Friday, December 18, 2026."
-        },
-        "ro": {
-          "title": "Concertele lui Mozart și simfoniile lui Pipkov",
-          "description": "Un concert pentru care s-au auzit lucrările lui Mozart și simfoniile lui Pipkov, care au avut loc vineri, 18 decembrie 2026."
-        }
-      },
-      "id": 745,
-      "title": "Концертите на Моцарт и симфониите на Пипков",
-      "date": "2026-12-18",
-      "time": "",
-      "location": "Арт Галерия 12, сградата на Областната администрация",
-      "category": "concert",
-      "description": "Концерт, за който се огласиха работите на Моцарт и симфониите на Пипков, състоящ се на петък, 18 декември 2026 година.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/kontsertite-na-motsart-i-simfoniite-na-pipkov/p1364.html"
-        },
-        {
-          "source_id": "moreto_varna",
-          "source_name": "Moreto.net (Varna events)",
-          "url": "https://www.moreto.net/events.php?n=538946"
-        },
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/17/ansambal-silistra-i-dobrudzhanche-otbelyazvat-60-godini-s-koleden-kontsert"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Варненската опера започва цикъл концерти с музика на Моцарт и Пипков",
-          "description": "Държавна опера Варна ще започне поредицата „Концертите на Моцарт и симфониите на Пипков“ с концерт за пиано KV 467 от Волфганг Амадеус Моцарт на 18 декември."
-        },
-        "en": {
-          "title": "Varna Opera Begins a Cycle of Concerts with Music by Mozart and Pipkov",
-          "description": "The Varna State Opera will start the series \"Mozart's Concertos and Pipkov's Symphonies\" with the piano concerto KV 467 by Wolfgang Amadeus Mozart on December 18."
-        },
-        "ro": {
-          "title": "Opera din Varna începe un ciclu de concerte cu muzică de Mozart și Pipkov",
-          "description": "Opera de Stat din Varna va lansa seria \"Concertele lui Mozart și Simfoniile lui Pipkov\" cu concertul pentru pian KV 467 de Wolfgang Amadeus Mozart în 18 decembrie."
-        }
-      },
-      "id": 844,
-      "title": "Варненската опера започва цикъл концерти с музика на Моцарт и Пипков",
-      "date": "2026-12-18",
-      "time": "",
-      "location": "Държавна опера Варна",
-      "category": "concert",
-      "description": "Държавна опера Варна ще започне поредицата „Концертите на Моцарт и симфониите на Пипков“ с концерт за пиано KV 467 от Волфганг Амадеус Моцарт на 18 декември.",
-      "sources": [
-        {
-          "source_id": "moreto_varna",
-          "source_name": "Moreto.net (Varna events)",
-          "url": "https://www.moreto.net/events.php?n=539043"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Декември е месец на подаръците за Сергиана!",
-          "description": "Специален декемврийски празник за нощен клуб от Констанца със специални програми за декември до Коледа."
-        },
-        "en": {
-          "title": "December is a Gift Month for Sergiana!",
-          "description": "A special December celebration for Sergiana, a nightclub in Constanta, with special programs for the month of December until Christmas."
-        },
-        "ro": {
-          "title": "Decembrie e o Lună Cadou pentru Sergiana!",
-          "description": "O sărbătoare de decembrie specială pentru Sergiana, o club de noapte din Constanța, cu programuri speciale pentru lunul de decembrie până la Crăciun."
-        }
-      },
-      "id": 969,
-      "title": "Decembrie e o Lună Cadou pentru Sergiana!",
-      "date": "2026-12-18",
-      "time": "",
-      "location": "Sergiana, Constanța",
-      "category": "other",
-      "description": "Între 18 și 20 decembrie 2026, locuitorii și vizitatorii Constanței vor putea aprecia o sărbătoare culturală în două parcuri populare, unde artisti vor prelua muzica la târgurile de Crăciun.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/06/sergiana-brasov-decembrie-craciun-2026/"
-        },
-        {
-          "source_id": "ziua_constanta",
-          "source_name": "Ziua de Constanta",
-          "url": "https://www.ziuaconstanta.ro/stiri/eveniment/sarbatoare-in-parcul-garii-si-parcul-arheologic-din-constanta-ce-artisti-canta-la-targurile-de-craciun-intre-18-si-20-decembrie-964417.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледна дискотека | Сорин Лупашку",
-          "description": "Коледна дискотека с Сорин Лупашку, която ще се проведе в петък, 18 декември."
-        },
-        "en": {
-          "title": "Christmas disco | Sorin Lupașcu",
-          "description": "A festive disco party with Sorin Lupașcu, which will take place on Friday, December 18."
-        },
-        "ro": {
-          "title": "Christmas Disco | Sorin Lupașcu",
-          "description": "Un petrecere de disco pentru sărbători alături de Sorin Lupașcu, care va avea loc vineri, 18 decembrie."
-        }
-      },
-      "id": 1004,
-      "title": "Christmas Disco | Sorin Lupașcu",
-      "date": "2026-12-18",
-      "time": "",
-      "location": "Doors",
-      "category": "other",
-      "description": "Un petrecere pentru sărbătoarea Crăciunului organizată de Sorin Lupașcu, care va avea loc vineri, 18 decembrie, la Doors.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/christmas-disco-sorin-lupascu/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Волейбол за младежи Турнир 3 на група Б от междуобластната фаза",
-          "description": "Турнир 3 от група Б от междуобластната фаза на младежкия волейбол ще се проведе в Констанца и Наводари на 18 декември 2026 г."
-        },
-        "en": {
-          "title": "Tournament 3 of the group B of the inter-county phase",
-          "description": "Tournament 3 of group B of the inter-county phase of junior volleyball will be played in Constanța and Năvodari on December 18, 2026."
-        },
-        "ro": {
-          "title": "Volei junioare Turneul 3 al grupei B din faza inter-județeană",
-          "description": "Se dispută Turneul 3 al grupei B din faza inter-județeană de volei junioare în Constanța și Năvodari pe 18 decembrie 2026."
-        }
-      },
-      "id": 1045,
-      "title": "Volei junioare Turneul 3 al grupei B din faza inter-județeană",
-      "date": "2026-12-18",
-      "time": "09:15",
-      "location": "Năvodari și Constanța",
-      "category": "sports",
-      "description": "Se dispută Turneul 3 al grupei B din faza inter-județeană de volei junioare în Constanța și Năvodari pe 18 decembrie 2026.",
-      "sources": [
-        {
-          "source_id": "ziua_constanta",
-          "source_name": "Ziua de Constanta",
-          "url": "https://www.ziuaconstanta.ro/stiri/sport/volei-junioare-turneul-3-al-grupei-b-din-faza-inter-judeteana-se-disputa-la-navodari-si-constanta-964525.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Благотворителен коледен концерт „Заедно в името на живота“",
-          "description": "Благотворителен коледен концерт с име „Заедно в името на живота“, което ще се проведе на 18 декември 2026 г. във Народното читалище Зора 1894 в Шабла."
-        },
-        "en": {
-          "title": "Charity Christmas Concert \"Together in the Name of Life\"",
-          "description": "A charity Christmas concert called \"Together in the name of life\", which will be held on December 18, 2026 in the Zora 1894 Community Center in Shabla."
-        },
-        "ro": {
-          "title": "Concert de caritate de Crăciun \"Împreună pentru viață\"",
-          "description": "Concert de caritate de Crăciun numit \"Împreună în numele vieții\", care va avea loc pe 18 decembrie 2026 în Centrul Cultural Zora 1894 din Shabla."
-        }
-      },
-      "id": 928,
-      "title": "Благотворителен коледен концерт „Заедно в името на живота“",
-      "date": "2026-12-18",
-      "time": "18:00",
-      "location": "Народно читалище Зора 1894, гр. Шабла",
-      "category": "concert",
-      "description": "Благотворителен коледен концерт с име „Заедно в името на живота“, което ще се проведе на 18 декември 2026 г. във Народното читалище Зора 1894 в Шабла.",
-      "sources": [
-        {
-          "source_id": "shabla_sabitiya",
-          "source_name": "Shabla.bg — Sabitiya (Events archive)",
-          "url": "https://shabla.bg/events/blagotvoritelen-koleden-konczert-zaedno-v-imeto-na-zhivota/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -264,36 +39,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Варна избира своите топ лица за 2026 година",
-          "description": "Финалът на конкурса „Мис и Мистър Топ Лица на Варна 2026“ ще се проведе на 19 декември."
-        },
-        "en": {
-          "title": "Varna chooses its top people for 2026",
-          "description": "The final of the contest \"Miss and Mr. Top Faces of Varna 2026\" will be held on December 19."
-        },
-        "ro": {
-          "title": "Varna își alege personalitățile de top pentru 2026",
-          "description": "Finala concursului \"Miss și Mr Top Faces of Varna 2026\" va avea loc pe 19 decembrie."
-        }
-      },
-      "id": 1030,
-      "title": "Варна избира своите топ лица за 2026 година",
-      "date": "2026-12-19",
-      "time": "",
-      "location": "Варна",
-      "category": "other",
-      "description": "Финалът на конкурса „Мис и Мистър Топ Лица на Варна 2026“ ще се проведе на 19 декември.",
-      "sources": [
-        {
-          "source_id": "budna_varna",
-          "source_name": "Budna Varna",
-          "url": "https://www.budnavarna.com/2026/12/16/varna-izbira-svoite-top-licza-za-2026-godina/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "XXX фестивал на коледарските групи „Стани нине, господине“",
           "description": "XXX фестивал на коледарските групи ще се проведе на 19 декември в Силистра."
         },
@@ -318,6 +63,71 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/12/16/xxx-festival-na-koledarskite-grupi-stani-nine-gospodine-shte-se-provede-na-19-dekemvri-v-silistra"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "„Орисаните българи“ – коледен концерт с кауза да съхраним традицията и българския дух в Каварна",
+          "description": "Коледен концерт организиран от „Орисаните българи“ в Каварна, с кауза да съхраним традицията и българския дух."
+        },
+        "en": {
+          "title": "\"Orisate Bulgarians\" – Christmas concert with the cause to preserve the tradition and the Bulgarian spirit in Kavarna",
+          "description": "Christmas concert organized by \"Orisanate Bulgarians\" in Kavarna, with the cause to preserve the tradition and the Bulgarian spirit."
+        },
+        "ro": {
+          "title": "\"Bulgarii tăiați\" – concert de Crăciun pentru a păstra tradiția și spiritul bulgar în Kavarna",
+          "description": "Concert de Crăciun organizat de \"Orisanite bulgari\" în Kavarna, cu cauza de a păstra tradiția și spiritul bulgar."
+        }
+      },
+      "id": 1047,
+      "title": "„Орисаните българи“ – коледен концерт с кауза да съхраним традицията и българския дух в Каварна",
+      "date": "2026-12-19",
+      "time": "09:46",
+      "location": "Каварна",
+      "category": "concert",
+      "description": "Коледен концерт организиран от „Орисаните българи“ в Каварна, с кауза да съхраним традицията и българския дух.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/orisanite-bylgari-koleden-koncert-s-kauza-da-syhranim-tradiciqta-i-bylgarskiq-duh-v-kavarna/118705"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Варна избира своите топ лица за 2026 година",
+          "description": "Финалът на конкурса „Мис и Мистър Топ Лица на Варна 2026“ ще се проведе на 19 декември."
+        },
+        "en": {
+          "title": "Varna chooses its top people for 2026",
+          "description": "The final of the contest \"Miss and Mr. Top Faces of Varna 2026\" will be held on December 19."
+        },
+        "ro": {
+          "title": "Varna își alege personalitățile de top pentru 2026",
+          "description": "Finala concursului \"Miss și Mr Top Faces of Varna 2026\" va avea loc pe 19 decembrie."
+        }
+      },
+      "id": 1030,
+      "title": "Варна избира своите топ лица за 2026 година",
+      "date": "2026-12-19",
+      "time": "11:30",
+      "location": "Варна",
+      "category": "other",
+      "description": "Благотворителен коледен концерт в Каварна за събране на средства за нови народни носии за деца.",
+      "sources": [
+        {
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/16/varna-izbira-svoite-top-licza-za-2026-godina/"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/s-blagotvoritelen-koleden-kontsert-v-kavarna-sabirat-sredstva-za-novi-narodni-nosii-za-detsa-p734145"
         }
       ]
     },
@@ -492,7 +302,7 @@
       "time": "20:00",
       "location": "Rock Halle, Constanța",
       "category": "concert",
-      "description": "Dragi credincioși și necredincioși, Rock Halle deschide porțile pentru lansarea oficială a celui... (Dragi vârsta și necredincioși, Rock Halle deschide porțile pentru lansarea oficială a celui... in Romanian)",
+      "description": "Dragi credincioși și necredincioși, în data de 19 decembrie 2026, Rock Halle deschide porțile pentru lansarea oficială a celui... (The full description is cut off, but it seems to be promoting a concert by the band DOOMNEZEU at Rock Halle in Constanța.)",
       "sources": [
         {
           "source_id": "onevent_constanta",
@@ -628,6 +438,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/bosquito-doors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледната програма на община Добрич 21-27 декември",
+          "description": "Коледната програма на община Добрич се проведе между 21 и 27 декември 2026 г."
+        },
+        "en": {
+          "title": "Christmas program of Dobrich Municipality 21-27 December",
+          "description": "The Christmas program of Dobrich Municipality took place between December 21 and 27, 2026."
+        },
+        "ro": {
+          "title": "Programul de Crăciun al municipalității Dobrich 21-27 decembrie",
+          "description": "Programul de Crăciun al municipalității Dobrich a avut loc între 21 și 27 decembrie 2026."
+        }
+      },
+      "id": 1048,
+      "title": "Коледната програма на община Добрич 21-27 декември",
+      "date": "2026-12-21",
+      "time": "",
+      "location": "Община Добрич",
+      "category": "municipal",
+      "description": "Коледната програма на община Добрич се проведе между 21 и 27 декември 2026 г.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/kolednata-programa-na-obshtina-dobrich-21-27-dekemvri/118701"
         }
       ]
     },
@@ -794,6 +634,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Вечер на коледни песни с Давид Бурлаку и ергените | Лиза Оприш и Щефан Нъстасе",
+          "description": "Вечер на коледни песни с Давид Бурлаку и Лиза Оприш и Щефан Нъстасе, които ни доближават до духа на Коледа."
+        },
+        "en": {
+          "title": "Carol Evening with David Burlacu & The Bachelors | Lisa Opriș & Ștefan Năstase",
+          "description": "An evening of carols with David Burlacu and Burlacii, Lisa Opris and Stefan Nastase, who bring us closer to the spirit of Christmas."
+        },
+        "ro": {
+          "title": "Seară de Colinde cu David Burlacu & Burlacii | Lisa Opriș & Ștefan Năstase",
+          "description": "Un seară de colinde cu David Burlacu și Burlacii, Lisa Opriș și Ștefan Năstase, care ne aduc mai aproape de spiritul Crăciunului."
+        }
+      },
+      "id": 1053,
+      "title": "Seară de Colinde cu David Burlacu & Burlacii | Lisa Opriș & Ștefan Năstase",
+      "date": "2026-12-23",
+      "time": "",
+      "location": "Doors",
+      "category": "other",
+      "description": "Un seară de colinde cu David Burlacu și Burlacii, Lisa Opriș și Ștefan Năstase, care ne aduc mai aproape de spiritul Crăciunului.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/seara-de-colinde-cu-david-burlacu-burlacii-lisa-opris-stefan-nastase/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Приказна Коледа във фермата Войку Аджиджа",
           "description": "Коледа на приказката е събитие във Фермата Войку Аджиджа, което ще се проведе на 23 декември от 18:00 часа."
         },
@@ -943,6 +813,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/madrigal-concert-extraordinar-de-craciun/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "\"Магията на Коледа\" в Констанца",
+          "description": "Приказно представление, организирано от ЦСМ Констанца, в което 150 деца носят радостта от празниците на сцената чрез аеробика, танци и емоции."
+        },
+        "en": {
+          "title": "\"The Magic of Christmas on the Move\" in Constanta",
+          "description": "A story show organized by CSM Constanța, in which 150 children bring the joy of the holidays on stage through aerobic gymnastics, dance and emotion."
+        },
+        "ro": {
+          "title": "FOTO+VIDEO.„Magia Crăciunului în mișcare” la Constanța",
+          "description": "Un spectacol de poveste organizat de CSM Constanța, în care 150 de copii se aduc bucuria sărbătorilor pe scenă prin gimnastică aerobică, dans și emoție."
+        }
+      },
+      "id": 1052,
+      "title": "FOTO+VIDEO.„Magia Crăciunului în mișcare” la Constanța",
+      "date": "2026-12-25",
+      "time": "",
+      "location": "CSM Constanța",
+      "category": "other",
+      "description": "Un spectacol de poveste organizat de CSM Constanța, în care 150 de copii se aduc bucuria sărbătorilor pe scenă prin gimnastică aerobică, dans și emoție.",
+      "sources": [
+        {
+          "source_id": "ziua_constanta",
+          "source_name": "Ziua de Constanta",
+          "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-magia-craciunului-in-miscare-la-constanta-150-de-copii-aduc-bucuria-sarbatorilor-pe-scena-prin-gimnastica-aerobica-dans-si-emotie-964706.html"
         }
       ]
     },
@@ -3002,7 +2902,7 @@
       "time": "",
       "location": "Colegiul Național de Arte Regina Maria",
       "category": "concert",
-      "description": "Paul Staicu aduce la Constanța un concert de jazz care sparge toate granițele, în care muzica lui Bach întâlnește jazzul.",
+      "description": "Пьеса „O, CE VESTE MINUNATĂ!“ на текст от Sergiu Bucur, която ще бъде представена с артистическа режимиране от Gheorghe Balint и помощна режимиране.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -3023,6 +2923,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/18/100-de-ani-de-albume-de-craciun/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/o-ce-veste-minunata-pe-un-text-de-sergiu-bucur/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/o-ce-veste-minunata-pe-un-text-de-sergiu-bucur-2/"
         }
       ]
     },
@@ -7833,6 +7743,126 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/18/iluzia-din-yakushima-in-cinematografe/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "\"Новият нов свят\", на режисьора Лета Попеску",
+          "description": "Това е последното представление на годината в Държавния театър в Констанца, режисьор е Лета Попеску."
+        },
+        "en": {
+          "title": "\"The New New World\", directed by Leta Popescu",
+          "description": "This is the last performance of the year at the Constanta State Theatre, directed by Leta Popescu’s relatives."
+        },
+        "ro": {
+          "title": "„Noua lume nouă”, în regia Letei Popescu",
+          "description": "Acesta este ultimul spectacol al anului la Teatrul de Stat Constanța, regia fiind aferentii Letei Popescu."
+        }
+      },
+      "id": 1054,
+      "title": "„Noua lume nouă”, în regia Letei Popescu",
+      "date": "",
+      "time": "",
+      "location": "Teatrul de Stat Constanța",
+      "category": "theater",
+      "description": "Acesta este ultimul spectacol al anului la Teatrul de Stat Constanța, regia fiind aferentii Letei Popescu.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/18/noua-lume-noua-premiera-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Какво мисли Бог за животните",
+          "description": "Новият филм на режисьора Клаудиу Мицу \"Какво мисли Бог за животните\" ще има световна премиера в Ротердам."
+        },
+        "en": {
+          "title": "What God Thinks About Animals",
+          "description": "The new film directed by Claudiu Mitcu, \"What God Thinks About Animals\", will have its world premiere in Rotterdam."
+        },
+        "ro": {
+          "title": "Ce crede Dumnezeu despre animale",
+          "description": "Noul film regizat de Claudiu Mitcu, „Ce crede Dumnezeu despre animale”, va avea premiera mondială în Rotterdam."
+        }
+      },
+      "id": 1055,
+      "title": "Ce crede Dumnezeu despre animale",
+      "date": "",
+      "time": "",
+      "location": "Rotterdam",
+      "category": "other",
+      "description": "Noul film regizat de Claudiu Mitcu, „Ce crede Dumnezeu despre animale”, va avea premiera mondială în Rotterdam.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/19/ce-crede-dumnezeu-despre-animale/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Мигос се събира на плажа, моля! 2027",
+          "description": "Мигос, съставен от членовете на Куаво и Офсет, ще се появят заедно на събитието в Костинещ."
+        },
+        "en": {
+          "title": "Migos Meets At BEACH, PLEASE! 2027",
+          "description": "Migos, composed of Quavo and Offset members, will appear together at the BEACH, PLEASE! 2027 event in Costinesti."
+        },
+        "ro": {
+          "title": "Migos se reunește la BEACH, PLEASE! 2027",
+          "description": "Migos, compus din membrii Quavo și Offset, se va apărea împreună la evenimentul BEACH, PLEASE! 2027 în Costinești."
+        }
+      },
+      "id": 1056,
+      "title": "Migos se reunește la BEACH, PLEASE! 2027",
+      "date": "",
+      "time": "",
+      "location": "Costinești",
+      "category": "adult_18+",
+      "description": "Migos, compus din membrii Quavo și Offset, se va apărea împreună la evenimentul BEACH, PLEASE! 2027 în Costinești.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/18/migos-ken-carson-beach-please-2027/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "С маска / без маска в замъка",
+          "description": "Нощна програма в замъка, където гостите могат да посетят събитието както с маска, така и без нея."
+        },
+        "en": {
+          "title": "With mask / without mask at the castle",
+          "description": "Night program in the castle, where guests can attend the event with or without a mask."
+        },
+        "ro": {
+          "title": "Cu mască / fără mască la castel",
+          "description": "Ночная программа в замке, где гости могут посетить мероприятие как с маской, так и без неё."
+        }
+      },
+      "id": 1057,
+      "title": "Cu mască / fără mască la castel",
+      "date": "",
+      "time": "",
+      "location": "Castelul",
+      "category": "adult_18+",
+      "description": "Ночная программа в замке, где гости могут посетить мероприятие как с маской, так и без неё.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/19/cu-masca-fara-masca-la-castel/"
         }
       ]
     },
