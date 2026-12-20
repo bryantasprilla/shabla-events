@@ -1,321 +1,6 @@
 {
-  "generated_at": "2026-12-19T10:05:33.084520+00:00",
+  "generated_at": "2026-12-20T10:09:12.911048+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Боскито @ Доорс",
-          "description": "Боскито ще изнесе концерт на живо в клуб Дорс в събота, 19 декември, обещавайки вечер на енергия и танци."
-        },
-        "en": {
-          "title": "Bosquito @Doors",
-          "description": "Bosquito is performing live music at the Doors club on Saturday, December 19th, promising an evening of energy and dance."
-        },
-        "ro": {
-          "title": "Bosquito @Doors",
-          "description": "Bosquito is performing live music at the Doors club on Saturday, December 19th, promising an evening of energy and dance."
-        }
-      },
-      "id": 1008,
-      "title": "Bosquito @Doors",
-      "date": "2026-12-19",
-      "time": "",
-      "location": "Doors",
-      "category": "adult_18+",
-      "description": "Bosquito is performing live music at the Doors club on Saturday, December 19th, promising an evening of energy and dance.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/bosquito-at-doors/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/walter-ghicolescu-at-doors/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "XXX фестивал на коледарските групи „Стани нине, господине“",
-          "description": "XXX фестивал на коледарските групи ще се проведе на 19 декември в Силистра."
-        },
-        "en": {
-          "title": "XXX Festival of Christmas Bands \"Stani njene, gospodine\"",
-          "description": "The 30th festival of Christmas bands will be held on December 19 in Silistra."
-        },
-        "ro": {
-          "title": "Cel de-al 30-lea festival al grupurilor de colindători \"Stani njene, gospodine\"",
-          "description": "Cel de-al 30-lea festival al grupurilor de colindători va avea loc în 19 decembrie la Silistra."
-        }
-      },
-      "id": 1032,
-      "title": "XXX фестивал на коледарските групи „Стани нине, господине“",
-      "date": "2026-12-19",
-      "time": "",
-      "location": "Силистра",
-      "category": "festival",
-      "description": "XXX фестивал на коледарските групи ще се проведе на 19 декември в Силистра.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/16/xxx-festival-na-koledarskite-grupi-stani-nine-gospodine-shte-se-provede-na-19-dekemvri-v-silistra"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "„Орисаните българи“ – коледен концерт с кауза да съхраним традицията и българския дух в Каварна",
-          "description": "Коледен концерт организиран от „Орисаните българи“ в Каварна, с кауза да съхраним традицията и българския дух."
-        },
-        "en": {
-          "title": "\"Orisate Bulgarians\" – Christmas concert with the cause to preserve the tradition and the Bulgarian spirit in Kavarna",
-          "description": "Christmas concert organized by \"Orisanate Bulgarians\" in Kavarna, with the cause to preserve the tradition and the Bulgarian spirit."
-        },
-        "ro": {
-          "title": "\"Bulgarii tăiați\" – concert de Crăciun pentru a păstra tradiția și spiritul bulgar în Kavarna",
-          "description": "Concert de Crăciun organizat de \"Orisanite bulgari\" în Kavarna, cu cauza de a păstra tradiția și spiritul bulgar."
-        }
-      },
-      "id": 1047,
-      "title": "„Орисаните българи“ – коледен концерт с кауза да съхраним традицията и българския дух в Каварна",
-      "date": "2026-12-19",
-      "time": "09:46",
-      "location": "Каварна",
-      "category": "concert",
-      "description": "Коледен концерт организиран от „Орисаните българи“ в Каварна, с кауза да съхраним традицията и българския дух.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/orisanite-bylgari-koleden-koncert-s-kauza-da-syhranim-tradiciqta-i-bylgarskiq-duh-v-kavarna/118705"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Варна избира своите топ лица за 2026 година",
-          "description": "Финалът на конкурса „Мис и Мистър Топ Лица на Варна 2026“ ще се проведе на 19 декември."
-        },
-        "en": {
-          "title": "Varna chooses its top people for 2026",
-          "description": "The final of the contest \"Miss and Mr. Top Faces of Varna 2026\" will be held on December 19."
-        },
-        "ro": {
-          "title": "Varna își alege personalitățile de top pentru 2026",
-          "description": "Finala concursului \"Miss și Mr Top Faces of Varna 2026\" va avea loc pe 19 decembrie."
-        }
-      },
-      "id": 1030,
-      "title": "Варна избира своите топ лица за 2026 година",
-      "date": "2026-12-19",
-      "time": "11:30",
-      "location": "Варна",
-      "category": "other",
-      "description": "Благотворителен коледен концерт в Каварна за събране на средства за нови народни носии за деца.",
-      "sources": [
-        {
-          "source_id": "budna_varna",
-          "source_name": "Budna Varna",
-          "url": "https://www.budnavarna.com/2026/12/16/varna-izbira-svoite-top-licza-za-2026-godina/"
-        },
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/s-blagotvoritelen-koleden-kontsert-v-kavarna-sabirat-sredstva-za-novi-narodni-nosii-za-detsa-p734145"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледен концерт",
-          "description": "Коледен концерт, който ще се проведе в Националния колеж по изкуствата \"Кралица Мария\" Констанца в 18:30 часа."
-        },
-        "en": {
-          "title": "Christmas Concert",
-          "description": "Christmas concert that will take place at the National College of Arts \"Regina Maria\" Constanta at 18:30."
-        },
-        "ro": {
-          "title": "Concert de Crăciun",
-          "description": "Concert de Crăciun care va avea loc la Colegiul Național de Arte \"Regina Maria\" Constanța la ora 18:30."
-        }
-      },
-      "id": 194,
-      "title": "Concert de Crăciun",
-      "date": "2026-12-19",
-      "time": "18:30",
-      "location": "Colegiul Național de Arte \"Regina Maria\" Constanța",
-      "category": "concert",
-      "description": "Sergiu Floroaia discută despre procesul de scriere a unei comedii cu un milion de euro, sub titlul „Norocos de două ori”. Eventul pare să fie o conversație sau o prezentare, dar nu are date sau locație specificate.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-de-craciun/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/festivalul-international-de-film-de-comedie/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/clubul-mamicilor-cu-bebelusi-program-de-3-luni-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/marea-neagra-aproape-de-noi/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/constanta-battle-mc-all-star-2026-concert-neli-thgod/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/29/pedro-almodovar-craciun-amar/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/minciuna-nu-are-picioare-atat-de-lungi-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/16/concert-omagiu-nicolas-simion/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/spargatorul-de-nuci-constanta-3/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/gratuit-mini-sesiune-de-make-up-cu-lala-chirila/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/recital-de-ziua-nationala-a-romaniei/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/secretul-lui-mos-craciun-by-qfeel-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/secretul-lui-mos-craciun-ora-13-by-qfeel-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/spargatorul-de-nuci-turneu-national-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/concert-aura-sova-club-phoenix-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/constanta-concert-de-colinde-paula-hriscu-domnu-pamantului-invitat-alexandru-zarandean/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/raoul-de-dragul-tau-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/magia-umbrelor-de-craciun-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-7/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/13/meet-the-beat-concerte-de-percutie/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/13/sergiu-floroaia-norocos-de-doua-ori/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-9/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/regal-vienez-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/14/marian-ralea-magicianul-copilariei-ica/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/15/tiff-lanseaza-microscope/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Мъдрите се превръщат в глупаци.",
-          "description": "Рок залата в Констанца е домакин на концерт с участието на групата DOOMNEZEU и техния албум \"The Wise Become Fools\"."
-        },
-        "en": {
-          "title": "DOOMNEZEU / THE WISE BECOME FOOLS @ Rock Halle",
-          "description": "Rock Halle in Constanța hosts a concert featuring the band DOOMNEZEU and their album 'The Wise Become Fools'."
-        },
-        "ro": {
-          "title": "DOOMNEZEU / THE WISE BECOME FOOLS @ Rock Halle",
-          "description": "Rock Halle in Constanța hosts a concert featuring the band DOOMNEZEU and their album 'The Wise Become Fools'."
-        }
-      },
-      "id": 821,
-      "title": "DOOMNEZEU / THE WISE BECOME FOOLS @ Rock Halle",
-      "date": "2026-12-19",
-      "time": "20:00",
-      "location": "Rock Halle, Constanța",
-      "category": "concert",
-      "description": "Dragi credincioși și necredincioși, în data de 19 decembrie 2026, Rock Halle deschide porțile pentru lansarea oficială a celui... (The full description is cut off, but it seems to be promoting a concert by the band DOOMNEZEU at Rock Halle in Constanța.)",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/doomnezeu-the-wise-become-fools-rock-halle-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/doomnezeu-the-wise-become-fools-at-rock-halle-constanta/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -373,6 +58,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/%f0%9f%90%b7%e2%9c%a8obiceiuri-de-ignat-%f0%9f%90%b7%e2%9c%a8/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "„Китни гости коледари“ обедини детски хорове от Добрич и Варна и Симфониета – Шумен в празничен концерт",
+          "description": "В Шумен се проведе празничен концерт с участието на детски хорове от Добрич и Варна и Симфониета в рамките на представата „Китни гости коледари“."
+        },
+        "en": {
+          "title": "\"Kitni gosti koledari\" united children's choirs from Dobrich and Varna and Symphony – Shumen in a festive concert",
+          "description": "A festive concert was held in Shumen with the participation of children's choirs from Dobrich and Varna and the Symphony within the framework of the performance \"Kitni gosti koledari\"."
+        },
+        "ro": {
+          "title": "\"Kitni gosti koledari\" a reunit corurile de copii din Dobrich și Varna și Simfonia - Shumen într-un concert festiv",
+          "description": "În Shumen a avut loc un concert festiv cu participarea corurilor de copii din Dobrich și Varna și a Simfoniei în cadrul spectacolului \"Oaspeții de Crăciun\"."
+        }
+      },
+      "id": 1058,
+      "title": "„Китни гости коледари“ обедини детски хорове от Добрич и Варна и Симфониета – Шумен в празничен концерт",
+      "date": "2026-12-20",
+      "time": "10:00",
+      "location": "Шумен",
+      "category": "concert",
+      "description": "В Шумен се проведе празничен концерт с участието на детски хорове от Добрич и Варна и Симфониета в рамките на представата „Китни гости коледари“.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/„kitni-gosti-koledari“-obedini-detski-horove-ot-dobrich-i-varna-i-simfonieta-–-shumen-v-praznichen-kontsert-p734167"
         }
       ]
     },
@@ -2848,6 +2563,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/09/26/bienala-arhitectura-6-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/20/wild-horse-nine-cronica-film-2026/"
         }
       ]
     },
@@ -2933,6 +2653,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/o-ce-veste-minunata-pe-un-text-de-sergiu-bucur-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/20/vin-fiert-la-targurile-de-craciun/"
         }
       ]
     },
@@ -3243,6 +2968,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/02/blackbear-lanseaza-mixtape-analogue_off/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/20/john-malkovich-the-music-critic/"
         }
       ]
     },
@@ -7869,6 +7599,96 @@
     {
       "translations": {
         "bg": {
+          "title": "Коледен турнир по тенис събра първокласници в ОУ „Отец Паисий“ в Силистра",
+          "description": "Първокласниците се събраха за коледен турнир по тенис в ОУ „Отец Паисий“ в Силистра."
+        },
+        "en": {
+          "title": "A Christmas tennis tournament gathered first-graders at \"Otec Paisii\" Primary School in Silistra",
+          "description": "The first-graders gathered for a Christmas tennis tournament at the Primary School \"Otec Paisii\" in Silistra."
+        },
+        "ro": {
+          "title": "Turneul de tenis de Crăciun a reunit elevii de clasa întâi din Școala Generală \"Otets Paisios\" din Silistra",
+          "description": "Elevii de clasa întâi s-au adunat pentru un turneu de tenis de Crăciun la școala primară \"Otets Paisii\" din Silistra."
+        }
+      },
+      "id": 1060,
+      "title": "Коледен турнир по тенис събра първокласници в ОУ „Отец Паисий“ в Силистра",
+      "date": "",
+      "time": "",
+      "location": "ОУ „Отец Паисий“ в Силистра",
+      "category": "sports",
+      "description": "Първокласниците се събраха за коледен турнир по тенис в ОУ „Отец Паисий“ в Силистра.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/20/koleden-turnir-po-tenis-sabra-parvoklasnitsi-v-ou-otets-paisij-v-silistra"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Виенски коледен базар в ТНБ и театрални представления от 21 до 27 декември",
+          "description": "Виенски коледен крал и театрални представления са насрочени в ТНБ между 21 и 27 декември."
+        },
+        "en": {
+          "title": "Regal Viennese Christmas at TNB and theatre performances from 21–27 December",
+          "description": "A Viennese Christmas royal and theatre performances are scheduled at the TNB between 21 and 27 December."
+        },
+        "ro": {
+          "title": "Regal Vienez de Crăciun la TNB și spectacole de teatru în perioada 21–27 decembrie",
+          "description": "Un regal vienez de Crăciun și spectacole de teatru sunt programate la TNB între 21 și 27 decembrie."
+        }
+      },
+      "id": 1062,
+      "title": "Regal Vienez de Crăciun la TNB și spectacole de teatru în perioada 21–27 decembrie",
+      "date": "",
+      "time": "",
+      "location": "TNB",
+      "category": "theater",
+      "description": "Un regal vienez de Crăciun și spectacole de teatru sunt programate la TNB între 21 și 27 decembrie.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/20/regal-vienez-de-craciun-si-teatru/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Четири коледни филма по канала от 20 до 25 декември",
+          "description": "AXN White ще излъчи четири коледни филма от 20 до 25 декември."
+        },
+        "en": {
+          "title": "Four Christmas movies on AXN White from December 20th to 25th",
+          "description": "AXN White will show four Christmas movies from December 20-25."
+        },
+        "ro": {
+          "title": "Patru filme de Crăciun la AXN White, în perioada 20–25 decembrie",
+          "description": "AXN White va prezentă patru filme de Crăciun în perioada 20-25 decembrie."
+        }
+      },
+      "id": 1063,
+      "title": "Patru filme de Crăciun la AXN White, în perioada 20–25 decembrie",
+      "date": "",
+      "time": "",
+      "location": "AXN White",
+      "category": "adult_18+",
+      "description": "AXN White va prezentă patru filme de Crăciun în perioada 20-25 decembrie.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/19/4-filme-de-craciun-axn-white-programul/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Ние отваряме сладолед",
           "description": "Сладоледът се отваря на адрес Принципала 123, община Сарикиой, Тулча, на церемония, насрочена за 09:00 часа."
         },
@@ -8238,6 +8058,36 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/constanta-stand-up-comedy-cu-ioana-state-si-george-tanase/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Извънреден коледен концерт",
+          "description": "Поканени солисти във Виенското кралство, тенори: Анджело Форте, Федерико Велтри и Паоло Спагнуоло."
+        },
+        "en": {
+          "title": "REGAL VIENEZ – EXTRAORDINARY CHRISTMAS CONCERT",
+          "description": "INVITED SOLISTS IN THE VIENNA KINGDOM, THE TENORS: ANGELO FORTE, FEDERICO VELTRI AND PAOLO SPAGNUOLO."
+        },
+        "ro": {
+          "title": "REGAL VIENEZ – CONCERT EXTRAORDINAR DE CRACIUN",
+          "description": "SOLIȘTI INVITAȚI ÎN REGALUL VIENEZ, TENORII: ANGELO FORTE, FEDERICO VELTRI ȘI PAOLO SPAGNUOLO."
+        }
+      },
+      "id": 1061,
+      "title": "REGAL VIENEZ – CONCERT EXTRAORDINAR DE CRACIUN",
+      "date": "",
+      "time": "20:00",
+      "location": "Regalul Vienez",
+      "category": "concert",
+      "description": "SOLIȘTI INVITAȚI ÎN REGALUL VIENEZ, TENORII: ANGELO FORTE, FEDERICO VELTRI ȘI PAOLO SPAGNUOLO.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/regal-vienez-concert-extraordinar-de-craciun-constanta-ora-2000/"
         }
       ]
     },
