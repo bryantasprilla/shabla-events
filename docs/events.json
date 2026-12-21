@@ -1,161 +1,6 @@
 {
-  "generated_at": "2026-12-20T10:09:12.911048+00:00",
+  "generated_at": "2026-12-21T11:49:29.886901+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Лешникотрошачката",
-          "description": "Ето едно събитие, вероятно свързано с традиционна зимна празнична обрядност, която се проведе на събота, 20 декември 2026 г."
-        },
-        "en": {
-          "title": "The Nutcracker",
-          "description": "Here is an event, probably related to a traditional winter festive ritual, which took place on Saturday, December 20, 2026."
-        },
-        "ro": {
-          "title": "Spărgătorul de nuci",
-          "description": "Iată un eveniment, probabil legat de un ritual tradițional de sărbătoare de iarnă, care a avut loc sâmbătă, 20 decembrie 2026."
-        }
-      },
-      "id": 627,
-      "title": "Лешникотрошачката",
-      "date": "2026-12-20",
-      "time": "",
-      "location": "",
-      "category": "other",
-      "description": "Ето едно събитие, вероятно свързано с традиционна зимна празнична обрядност, която се проведе на събота, 20 декември 2026 г.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/leshnikotroshachkata-1/p873.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Начин на живот и навици",
-          "description": "Обичаи на Игнат 🐷✨, събитие, което се проведе в Търговище на 20 декември от 09:00 часа."
-        },
-        "en": {
-          "title": "The Habits of a Wimpy Kid",
-          "description": "Customs of Ignat 🐷✨, an event that took place on Targusor on December 20 at 09:00."
-        },
-        "ro": {
-          "title": "OBICEIURI DE IGNAT 🐷✨",
-          "description": "Обичаи на Игнат 🐷✨, събитие, което се проведе на Таргусор на 20 декември в 09:00."
-        }
-      },
-      "id": 822,
-      "title": "OBICEIURI DE IGNAT 🐷✨",
-      "date": "2026-12-20",
-      "time": "09:00",
-      "location": "Targusor",
-      "category": "other",
-      "description": "Обичаи на Игнат 🐷✨, събитие, което се проведе на Таргусор на 20 декември в 09:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%90%b7%e2%9c%a8obiceiuri-de-ignat-%f0%9f%90%b7%e2%9c%a8/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "„Китни гости коледари“ обедини детски хорове от Добрич и Варна и Симфониета – Шумен в празничен концерт",
-          "description": "В Шумен се проведе празничен концерт с участието на детски хорове от Добрич и Варна и Симфониета в рамките на представата „Китни гости коледари“."
-        },
-        "en": {
-          "title": "\"Kitni gosti koledari\" united children's choirs from Dobrich and Varna and Symphony – Shumen in a festive concert",
-          "description": "A festive concert was held in Shumen with the participation of children's choirs from Dobrich and Varna and the Symphony within the framework of the performance \"Kitni gosti koledari\"."
-        },
-        "ro": {
-          "title": "\"Kitni gosti koledari\" a reunit corurile de copii din Dobrich și Varna și Simfonia - Shumen într-un concert festiv",
-          "description": "În Shumen a avut loc un concert festiv cu participarea corurilor de copii din Dobrich și Varna și a Simfoniei în cadrul spectacolului \"Oaspeții de Crăciun\"."
-        }
-      },
-      "id": 1058,
-      "title": "„Китни гости коледари“ обедини детски хорове от Добрич и Варна и Симфониета – Шумен в празничен концерт",
-      "date": "2026-12-20",
-      "time": "10:00",
-      "location": "Шумен",
-      "category": "concert",
-      "description": "В Шумен се проведе празничен концерт с участието на детски хорове от Добрич и Варна и Симфониета в рамките на представата „Китни гости коледари“.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/„kitni-gosti-koledari“-obedini-detski-horove-ot-dobrich-i-varna-i-simfonieta-–-shumen-v-praznichen-kontsert-p734167"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Семинар за тийнейджъри: Диалог, граници и безопасност",
-          "description": "Семинар за тийнейджъри, който се фокусира върху теми като диалог, граници и безопасност, насрочен за 20 декември от 15:00 часа на ул. „Стефан Велики“ 63А в Констанца."
-        },
-        "en": {
-          "title": "Workshop for teenagers: Dialogue, limits and safety",
-          "description": "A workshop for teenagers that focuses on topics such as dialogue, limits and safety, scheduled on December 20 at 15:00 in Stefan cel Mare Street 63A in Constanta."
-        },
-        "ro": {
-          "title": "Atelier pentru adolescenti: Dialog, limite si siguranta",
-          "description": "Un atelier pentru adolescenti care se concentreaza pe teme precum dialog, limite si siguranta, programat in data de 20 decembrie la ora 15:00 in Strada Stefan cel mare 63A din Constanta."
-        }
-      },
-      "id": 885,
-      "title": "Atelier pentru adolescenti: Dialog, limite si siguranta",
-      "date": "2026-12-20",
-      "time": "15:00",
-      "location": "Strada Stefan cel mare 63A Constanta",
-      "category": "other",
-      "description": "Un atelier pentru adolescenti care se concentreaza pe teme precum dialog, limite si siguranta, programat in data de 20 decembrie la ora 15:00 in Strada Stefan cel mare 63A din Constanta.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/atelier-pentru-adolescenti-dialog-limite-si-siguranta/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Уолтър Гиколеску",
-          "description": "Уолтър Гиколеску ще изнесе концерт в клуб „Дорс“ на 20 декември 2026 г. от 6:00 часа."
-        },
-        "en": {
-          "title": "Walter Ghicolescu @doors",
-          "description": "Walter Ghicolescu performs at Doors Club on December 20, 2026, starting at 6:00 PM."
-        },
-        "ro": {
-          "title": "Walter Ghicolescu @doors",
-          "description": "Walter Ghicolescu performs at Doors Club on December 20, 2026, starting at 6:00 PM."
-        }
-      },
-      "id": 522,
-      "title": "Walter Ghicolescu @doors",
-      "date": "2026-12-20",
-      "time": "18:00",
-      "location": "Doors Club",
-      "category": "adult_18+",
-      "description": "Walter Ghicolescu performs at Doors Club on December 20, 2026, starting at 6:00 PM.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/walter-ghicolescu-doors/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/bosquito-doors/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -174,15 +19,110 @@
       "id": 1048,
       "title": "Коледната програма на община Добрич 21-27 декември",
       "date": "2026-12-21",
-      "time": "",
+      "time": "10:00",
       "location": "Община Добрич",
       "category": "municipal",
-      "description": "Коледната програма на община Добрич се проведе между 21 и 27 декември 2026 г.",
+      "description": "Концерти, коледарски благословия и фермерски изложения се провеждат в Добрич до края на годината.",
       "sources": [
         {
           "source_id": "dobrudjabg",
           "source_name": "Dobrudzha news agency",
           "url": "https://dobrudjabg.com/novina/kolednata-programa-na-obshtina-dobrich-21-27-dekemvri/118701"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/kontserti-koledarski-blagoslovii-i-fermerski-izlozheniya-v-dobrich-do-kraya-na-godinata-p734168"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Пет вокални и хорови състава поднесоха коледен музикален празник в Балчик",
+          "description": "Пет вокални и хорови състава организираха коледен музикален празник в Балчик."
+        },
+        "en": {
+          "title": "Five vocal and choir ensembles presented a Christmas musical celebration in Balchik",
+          "description": "Five vocal and choir ensembles organized a Christmas music festival in Balchik."
+        },
+        "ro": {
+          "title": "Cinci formații vocale și corale au oferit o sărbătoare muzicală de Crăciun în Balcic",
+          "description": "Cinci formații vocale și corale au organizat o sărbătoare muzicală de Crăciun la Balchik."
+        }
+      },
+      "id": 1064,
+      "title": "Пет вокални и хорови състава поднесоха коледен музикален празник в Балчик",
+      "date": "2026-12-21",
+      "time": "11:30",
+      "location": "Балчик",
+      "category": "concert",
+      "description": "Пет вокални и хорови състава организираха коледен музикален празник в Балчик.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/pet-vokalni-i-horovi-sastava-podnesoha-koleden-muzikalen-praznik-v-balchik-p734174"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "С благотворителен концерт в Шабла събраха 1675 евро в подкрепа на Георги Георгиев",
+          "description": "На 21 декември 2026 година се проведе благотворителен концерт в Шабла, който събира 1675 евро за подкрепа на Георги Георгиев."
+        },
+        "en": {
+          "title": "A charity concert in Shabla raised 1675 euros in support of Georgi Georgiev",
+          "description": "On December 21, 2026, a charity concert was held in Shabla, which raised 1675 euros in support of Georgi Georgiev."
+        },
+        "ro": {
+          "title": "Cu un concert de caritate în Shabla au strâns 1675 de euro în sprijinul lui Georgi Georgiev",
+          "description": "Pe 21 decembrie 2026 a avut loc un concert de caritate în Shabla, care a strâns 1675 de euro pentru sprijinirea lui Georgi Georgiev."
+        }
+      },
+      "id": 1065,
+      "title": "С благотворителен концерт в Шабла събраха 1675 евро в подкрепа на Георги Георгиев",
+      "date": "2026-12-21",
+      "time": "12:45",
+      "location": "Шабла",
+      "category": "concert",
+      "description": "На 21 декември 2026 година се проведе благотворителен концерт в Шабла, който събира 1675 евро за подкрепа на Георги Георгиев.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/s-blagotvoritelen-koncert-v-shabla-sybraha-1675-evro-v-podkrepa-na-georgi-georgiev/118749"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Благотворителното събитие „Коледна магия“",
+          "description": "Благотворителното събитие „Коледна магия“ ще се проведе в Добрич днес и ще зарадва деца и младежи."
+        },
+        "en": {
+          "title": "The charity event \"Christmas Magic\"",
+          "description": "The charity event \"Christmas Magic\" will be held in Dobrich today and will delight children and young people."
+        },
+        "ro": {
+          "title": "Evenimentul caritabil \"Magia Crăciunului\"",
+          "description": "Evenimentul caritabil \"Magia Crăciunului\" va avea loc astăzi la Dobrich și va încânta copiii și tinerii."
+        }
+      },
+      "id": 1066,
+      "title": "Благотворителното събитие „Коледна магия“",
+      "date": "2026-12-21",
+      "time": "14:57",
+      "location": "Добрич",
+      "category": "other",
+      "description": "Благотворителното събитие „Коледна магия“ ще се проведе в Добрич днес и ще зарадва деца и младежи.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/blagotvoritelnoto-sybitie-koledna-magiq-shte-zaradva-dnes-deca-i-mladeji-v-dobrich/118732"
         }
       ]
     },
@@ -1434,6 +1374,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Станд-ъп и Клауд Уърк с Герге | Внимание, работа с публика!",
+          "description": "Габриел Герге е насрочил стендъп и краудворк в Клуб Дорс на 14 януари от 19:30 часа в Констанца."
+        },
+        "en": {
+          "title": "Stand-up and Crowd Work with Gherghe | Attention, we are working with the public!",
+          "description": "Gabriel Gherghe has scheduled a stand-up and a crowd work at Club Doors on January 14 at 19:30 in Constanta."
+        },
+        "ro": {
+          "title": "Stand-up și Crowd Work cu Gherghe | Atenție, se lucrează cu publicul!",
+          "description": "Gabriel Gherghe are programat un stand-up și un crowd work la Club Doors pe 14 ianuarie la ora 19:30 în Constanța."
+        }
+      },
+      "id": 1068,
+      "title": "Stand-up și Crowd Work cu Gherghe | Atenție, se lucrează cu publicul!",
+      "date": "2027-01-14",
+      "time": "19:30",
+      "location": "Club Doors",
+      "category": "adult_18+",
+      "description": "Gabriel Gherghe are programat un stand-up și un crowd work la Club Doors pe 14 ianuarie la ora 19:30 în Constanța.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/stand-up-si-crowd-work-cu-gherghe-atentie-se-lucreaza-cu-publicul-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Младите шахматисти от ОДК в Силистра премериха сили в турнир",
           "description": "Млади шахматисти от ОДК (Одеска дружина калитвеници) се състезат в турнир в Силистра."
         },
@@ -1670,14 +1640,19 @@
       "title": "ТОВА НЕ ГО КАЗВАЙ от Саломе Льолуш",
       "date": "2027-01-27",
       "time": "",
-      "location": "",
+      "location": "Румъния",
       "category": "other",
-      "description": "Сряда, 27/01/2027г. - Това е представа на Саломе Льолуш.",
+      "description": "Фолклорна група „Яница“ от село Кардам получила аплодисменти на фестивал в Румъния.",
       "sources": [
         {
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/tova-ne-go-kazvay/p820.html"
+        },
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/folklorna-grupa-„yanitsa“-ot-selo-kardam-obra-aplodismentite-na-festival-v-rumaniya-p734172"
         }
       ]
     },
@@ -2622,7 +2597,7 @@
       "time": "",
       "location": "Colegiul Național de Arte Regina Maria",
       "category": "concert",
-      "description": "Пьеса „O, CE VESTE MINUNATĂ!“ на текст от Sergiu Bucur, която ще бъде представена с артистическа режимиране от Gheorghe Balint и помощна режимиране.",
+      "description": "Eveniment care se bazează pe magia Crăciunului și strălucirea Anului Nou, cu melodie și valsuri care sugerează apropierea Crăciunului și visarea unui An Nou perfect.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -2658,6 +2633,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/20/vin-fiert-la-targurile-de-craciun/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/constanta-craciun-de-poveste/"
         }
       ]
     },
@@ -2712,7 +2692,7 @@
       "time": "",
       "location": "București și Iași",
       "category": "other",
-      "description": "Un one-man show scris și interpretat de Alex Bogdan, care prezentă povestea personală a actorului și a perioadei de 16 ani în care s-a confruntat cu dependența de jocuri de noroc.",
+      "description": "Ночна програма, вероятно се състои от клуб или бар, където гостите могат да се развлечат с игра, която е въз основа на филмът Jumanji: Marea Evadare, като те се изправят пред изилено изпитание в реалния свят.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -2813,6 +2793,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/17/manichiura-frosty-rose-unghii-roz/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/21/trupa-velocity-lanseaza-primul-single/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/21/jumanji-marea-evadare-2026/"
         }
       ]
     },
@@ -7683,6 +7673,126 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/19/4-filme-de-craciun-axn-white-programul/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледен концерт на НЧ „Доростол-1870“ събра хор „Седянка“ и детска вокална група в Силистра",
+          "description": "Коледен концерт организиран от НЧ „Доростол-1870“ събрал хор „Седянка“ и детска вокална група в Силистра."
+        },
+        "en": {
+          "title": "Christmas concert of \"Dorostol-1870\" gathered choir \"Sidianka\" and children's vocal group in Silistra",
+          "description": "Christmas concert organized by \"Dorostol-1870\" gathered choir \"Sedianka\" and children's vocal group in Silistra."
+        },
+        "ro": {
+          "title": "Concertul de Crăciun al CN \"Dorostol-1870\" a reunit corul \"Sedianka\" și un grup vocal de copii în Silistra",
+          "description": "Concertul de Crăciun organizat de C.N. \"Dorostol-1870\" a reunit corul \"Sedianka\" și un grup vocal de copii din Silistra."
+        }
+      },
+      "id": 1067,
+      "title": "Коледен концерт на НЧ „Доростол-1870“ събра хор „Седянка“ и детска вокална група в Силистра",
+      "date": "",
+      "time": "",
+      "location": "Силистра",
+      "category": "concert",
+      "description": "Коледен концерт организиран от НЧ „Доростол-1870“ събрал хор „Седянка“ и детска вокална група в Силистра.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/20/koleden-kontsert-na-nch-dorostol-1870-sabra-hor-sedyanka-i-detska-vokalna-grupa-v-silistra"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Рок зала на славата",
+          "description": "Германската група се представя за първи път на сцената на Рок Хале в Констанца."
+        },
+        "en": {
+          "title": "Rock Hall",
+          "description": "AGATHODAIMON, a German band, performs for the first time on stage at Rock Halle in Constanta."
+        },
+        "ro": {
+          "title": "AGATHODAIMON – ROCK HALLE",
+          "description": "AGATHODAIMON, o formație germană, se prezintă pentru prima dată pe scenă la Rock Halle din Constanța."
+        }
+      },
+      "id": 1070,
+      "title": "AGATHODAIMON – ROCK HALLE",
+      "date": "",
+      "time": "",
+      "location": "ROCK HALLE CONSTANȚA",
+      "category": "concert",
+      "description": "AGATHODAIMON, o formație germană, se prezintă pentru prima dată pe scenă la Rock Halle din Constanța.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/agathodaimon-rock-halle/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Здоб и Здоб/ 14 години Музика за аутизъм",
+          "description": "Здоб и Здуб излязоха на сцената в клуб „Дорс“ на благотворителен концерт, посветен на кампанията „Музика за аутизъм“, инициатива, родена в подкрепа на децата с аутизъм."
+        },
+        "en": {
+          "title": "Zdob și Zdub/ 14 years Music for Autism",
+          "description": "Zdob and Zdub perform on stage at the Doors club in a charity concert dedicated to the Music for Autism campaign, an initiative that was born to support children with autism."
+        },
+        "ro": {
+          "title": "Zdob și Zdub/ 14 ani Music for Autism",
+          "description": "Zdob și Zdub se prezentă pe scenă la clubul Doors într-un concert umanitar dedicat campaniei Music for Autism, o inițiativă care a fost născută pentru a susține copiii cu autismi."
+        }
+      },
+      "id": 1071,
+      "title": "Zdob și Zdub/ 14 ani Music for Autism",
+      "date": "",
+      "time": "",
+      "location": "Doors Club",
+      "category": "concert",
+      "description": "Zdob și Zdub se prezentă pe scenă la clubul Doors într-un concert umanitar dedicat campaniei Music for Autism, o inițiativă care a fost născută pentru a susține copiii cu autismi.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/zdob-si-zdub-14-ani-music-for-autism/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Корсарът празнува 20 години средиземноморска кухня",
+          "description": "Ресторант отбелязва 20 години средиземноморска кухня с поредица от специални събития."
+        },
+        "en": {
+          "title": "Corsarul celebrates 20 years of Mediterranean gastronomy",
+          "description": "Corsarul Restaurant celebrates 20 years of Mediterranean gastronomy with a series of special events."
+        },
+        "ro": {
+          "title": "Corsarul sărbătorește 20 de ani de gastronomie mediteraneană",
+          "description": "Restaurantul Corsarul célébrează 20 de ani de gastronomie mediteraneană cu o serie de evenimente speciale."
+        }
+      },
+      "id": 1072,
+      "title": "Corsarul sărbătorește 20 de ani de gastronomie mediteraneană",
+      "date": "",
+      "time": "",
+      "location": "Restaurantul Corsarul",
+      "category": "other",
+      "description": "Restaurantul Corsarul célébrează 20 de ani de gastronomie mediteraneană cu o serie de evenimente speciale.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/21/restaurantul-corsarul-din-oradea-20-ani/"
         }
       ]
     },
