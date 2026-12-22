@@ -1,196 +1,6 @@
 {
-  "generated_at": "2026-12-21T11:49:29.886901+00:00",
+  "generated_at": "2026-12-22T11:12:39.615253+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледната програма на община Добрич 21-27 декември",
-          "description": "Коледната програма на община Добрич се проведе между 21 и 27 декември 2026 г."
-        },
-        "en": {
-          "title": "Christmas program of Dobrich Municipality 21-27 December",
-          "description": "The Christmas program of Dobrich Municipality took place between December 21 and 27, 2026."
-        },
-        "ro": {
-          "title": "Programul de Crăciun al municipalității Dobrich 21-27 decembrie",
-          "description": "Programul de Crăciun al municipalității Dobrich a avut loc între 21 și 27 decembrie 2026."
-        }
-      },
-      "id": 1048,
-      "title": "Коледната програма на община Добрич 21-27 декември",
-      "date": "2026-12-21",
-      "time": "10:00",
-      "location": "Община Добрич",
-      "category": "municipal",
-      "description": "Концерти, коледарски благословия и фермерски изложения се провеждат в Добрич до края на годината.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/kolednata-programa-na-obshtina-dobrich-21-27-dekemvri/118701"
-        },
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/kontserti-koledarski-blagoslovii-i-fermerski-izlozheniya-v-dobrich-do-kraya-na-godinata-p734168"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Пет вокални и хорови състава поднесоха коледен музикален празник в Балчик",
-          "description": "Пет вокални и хорови състава организираха коледен музикален празник в Балчик."
-        },
-        "en": {
-          "title": "Five vocal and choir ensembles presented a Christmas musical celebration in Balchik",
-          "description": "Five vocal and choir ensembles organized a Christmas music festival in Balchik."
-        },
-        "ro": {
-          "title": "Cinci formații vocale și corale au oferit o sărbătoare muzicală de Crăciun în Balcic",
-          "description": "Cinci formații vocale și corale au organizat o sărbătoare muzicală de Crăciun la Balchik."
-        }
-      },
-      "id": 1064,
-      "title": "Пет вокални и хорови състава поднесоха коледен музикален празник в Балчик",
-      "date": "2026-12-21",
-      "time": "11:30",
-      "location": "Балчик",
-      "category": "concert",
-      "description": "Пет вокални и хорови състава организираха коледен музикален празник в Балчик.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/pet-vokalni-i-horovi-sastava-podnesoha-koleden-muzikalen-praznik-v-balchik-p734174"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "С благотворителен концерт в Шабла събраха 1675 евро в подкрепа на Георги Георгиев",
-          "description": "На 21 декември 2026 година се проведе благотворителен концерт в Шабла, който събира 1675 евро за подкрепа на Георги Георгиев."
-        },
-        "en": {
-          "title": "A charity concert in Shabla raised 1675 euros in support of Georgi Georgiev",
-          "description": "On December 21, 2026, a charity concert was held in Shabla, which raised 1675 euros in support of Georgi Georgiev."
-        },
-        "ro": {
-          "title": "Cu un concert de caritate în Shabla au strâns 1675 de euro în sprijinul lui Georgi Georgiev",
-          "description": "Pe 21 decembrie 2026 a avut loc un concert de caritate în Shabla, care a strâns 1675 de euro pentru sprijinirea lui Georgi Georgiev."
-        }
-      },
-      "id": 1065,
-      "title": "С благотворителен концерт в Шабла събраха 1675 евро в подкрепа на Георги Георгиев",
-      "date": "2026-12-21",
-      "time": "12:45",
-      "location": "Шабла",
-      "category": "concert",
-      "description": "На 21 декември 2026 година се проведе благотворителен концерт в Шабла, който събира 1675 евро за подкрепа на Георги Георгиев.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/s-blagotvoritelen-koncert-v-shabla-sybraha-1675-evro-v-podkrepa-na-georgi-georgiev/118749"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Благотворителното събитие „Коледна магия“",
-          "description": "Благотворителното събитие „Коледна магия“ ще се проведе в Добрич днес и ще зарадва деца и младежи."
-        },
-        "en": {
-          "title": "The charity event \"Christmas Magic\"",
-          "description": "The charity event \"Christmas Magic\" will be held in Dobrich today and will delight children and young people."
-        },
-        "ro": {
-          "title": "Evenimentul caritabil \"Magia Crăciunului\"",
-          "description": "Evenimentul caritabil \"Magia Crăciunului\" va avea loc astăzi la Dobrich și va încânta copiii și tinerii."
-        }
-      },
-      "id": 1066,
-      "title": "Благотворителното събитие „Коледна магия“",
-      "date": "2026-12-21",
-      "time": "14:57",
-      "location": "Добрич",
-      "category": "other",
-      "description": "Благотворителното събитие „Коледна магия“ ще се проведе в Добрич днес и ще зарадва деца и младежи.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/blagotvoritelnoto-sybitie-koledna-magiq-shte-zaradva-dnes-deca-i-mladeji-v-dobrich/118732"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледна приказка",
-          "description": "Културно събитие, което се провежда в Многофункционалния образователен център за младежта \"Жан Константин\" в Констанца на 21 декември 2026 г. от 19:00 часа."
-        },
-        "en": {
-          "title": "Christmas Story",
-          "description": "A cultural event that takes place in the Multifunctional Educational Center for Youth \"Jean Constantin\" in Constanta on December 21, 2026 at 19:00."
-        },
-        "ro": {
-          "title": "CRACIUN DE POVESTE",
-          "description": "Un eveniment cultural care are loc în Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin” la Constanta pe 21 decembrie 2026 la ora 19:00."
-        }
-      },
-      "id": 195,
-      "title": "CRACIUN DE POVESTE",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "location": "Centrul Multifuncțional Educativ pentru Tineret “Jean Constantin”",
-      "category": "other",
-      "description": "A concert featuring Maia Morgenstern, Marius Bodochi, and the Moldavia Symphony Orchestra at the Jean Constantin Multifunctional Educational Center for Youth.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/craciun-de-poveste-constanta/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/craciun-de-poveste-maia-morgenstern-marius-bodochi-moldavia-symphony-orchestra-constanta/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледен рок/ 14 години Музика за аутизъм",
-          "description": "Карго Коледен Рок празнува 14 години със специален концерт за осведоменост за аутизма в Клуб Финикс на 21 декември от 7:30 часа."
-        },
-        "en": {
-          "title": "CARGO Christmas Rock/ 14 years Music for Autism",
-          "description": "CARGO Christmas Rock is celebrating 14 years with a special concert for Autism awareness at Club Phoenix on December 21st at 7:30 PM."
-        },
-        "ro": {
-          "title": "CARGO Christmas Rock/ 14 ani Music for Autism",
-          "description": "CARGO Christmas Rock is celebrating 14 years with a special concert for Autism awareness at Club Phoenix on December 21st at 7:30 PM."
-        }
-      },
-      "id": 605,
-      "title": "CARGO Christmas Rock/ 14 ani Music for Autism",
-      "date": "2026-12-21",
-      "time": "19:30",
-      "location": "Club Phoenix",
-      "category": "concert",
-      "description": "CARGO Christmas Rock is celebrating 14 years with a special concert for Autism awareness at Club Phoenix on December 21st at 7:30 PM.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cargo-christmas-rock-14-ani-music-for-autism/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -379,6 +189,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Лешникотрошачката",
+          "description": "Ежегодно събитие, вероятно свързано с традиционни празнични обичаи в Варна."
+        },
+        "en": {
+          "title": "The Nutcracker",
+          "description": "An annual event, probably related to traditional festive customs in Varna."
+        },
+        "ro": {
+          "title": "Spărgătorul de nuci",
+          "description": "Un eveniment anual, probabil legat de obiceiurile tradiționale de sărbătoare din Varna."
+        }
+      },
+      "id": 1074,
+      "title": "Лешникотрошачката",
+      "date": "2026-12-24",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "Ежегодно събитие, вероятно свързано с традиционни празнични обичаи в Варна.",
+      "sources": [
+        {
+          "source_id": "varna_culture",
+          "source_name": "Varna Culture calendar",
+          "url": "https://varnaculture.bg/bg/leshnikotroshachkata-1/p873.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Бъдни вечер 24.12.2026, ИАКИ Конферентен и Спа Хотел",
           "description": "Събитие за отбелязване на Коледа в хотел ИАКИ Конференс & Спа в Мамая, Румъния, насрочено за 24 декември 2026 г., започващо от 19:30 часа."
         },
@@ -498,6 +338,36 @@
           "source_id": "ziua_constanta",
           "source_name": "Ziua de Constanta",
           "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-magia-craciunului-in-miscare-la-constanta-150-de-copii-aduc-bucuria-sarbatorilor-pe-scena-prin-gimnastica-aerobica-dans-si-emotie-964706.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Ретро Диско Парти в Пловдив",
+          "description": "Ретро диско партито се провежда в Клуб Доорс на първия ден на Коледа."
+        },
+        "en": {
+          "title": "Retro Disco Party @doors",
+          "description": "Retro Disco Party takes place at Club Doors on the first day of Christmas."
+        },
+        "ro": {
+          "title": "Reuniune | Retro Disco Party @doors",
+          "description": "Retro Disco Party se desfășoară la Club Doors în prima zi de Crăciun."
+        }
+      },
+      "id": 1075,
+      "title": "Reuniune | Retro Disco Party @doors",
+      "date": "2026-12-25",
+      "time": "",
+      "location": "Club Doors",
+      "category": "adult_18+",
+      "description": "Retro Disco Party se desfășoară la Club Doors în prima zi de Crăciun.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/reuniune-retro-disco-party-at-doors/"
         }
       ]
     },
@@ -688,6 +558,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/regina-mama-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/constanta-fuego-glas-de-colinda/"
         }
       ]
     },
@@ -2803,6 +2678,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/21/jumanji-marea-evadare-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/22/avengers-doomsday-record-in-romania/"
         }
       ]
     },
@@ -4373,6 +4253,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/15/christmas-with-the-dead-2012/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/22/the-legend-of-frenchie-king-1971/"
         }
       ]
     },
@@ -7793,6 +7678,66 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/21/restaurantul-corsarul-din-oradea-20-ani/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Младите таланти на Вокална школа „Септима“ зарадваха публиката с празничен концерт в Балчик",
+          "description": "Младите ученици на Вокална школа „Септима“ организираха празничен концерт в Балчик, който е запланиран за Балчиското население."
+        },
+        "en": {
+          "title": "The young talents of the Vocal School \"Septima\" delighted the audience with a festive concert in Balchik",
+          "description": "The young students of the Vocal School \"Septima\" organized a festive concert in Balchik, which is planned for the Balchik population."
+        },
+        "ro": {
+          "title": "Tinerii talentați ai Școlii Vocale \"Septima\" au încântat publicul cu un concert festiv în Balcic",
+          "description": "Tinerii studenți de la Școala de Voce Septima au organizat un concert festiv la Balchik, destinat populației din Balchik."
+        }
+      },
+      "id": 1073,
+      "title": "Младите таланти на Вокална школа „Септима“ зарадваха публиката с празничен концерт в Балчик",
+      "date": "",
+      "time": "",
+      "location": "Балчик",
+      "category": "concert",
+      "description": "Младите ученици на Вокална школа „Септима“ организираха празничен концерт в Балчик, който е запланиран за Балчиското население.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/mladite-talanti-na-vokalna-shkola-„septima“-zaradvaha-publikata-s-praznichen-kontsert-v-balchik-p734213"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Малкият принц – спектакъл за възрастни хора – Констанца",
+          "description": "Минималистична театрална постановка, която привлича вниманието към емоционалните дълбочини в продукция, предназначена за зряла публика."
+        },
+        "en": {
+          "title": "The Little Prince – show for adults – Constanta",
+          "description": "A minimalist theatre installation, bringing to attention the emotional depths, in a production intended for the mature audience."
+        },
+        "ro": {
+          "title": "Micul Print – spectacol pentru oameni mari – Constanta",
+          "description": "O montare minimalistă de teatru, aducând la atenție profunzimile emoționale, într-o producție destinate publicului matur."
+        }
+      },
+      "id": 1076,
+      "title": "Micul Print – spectacol pentru oameni mari – Constanta",
+      "date": "",
+      "time": "",
+      "location": "Constanta",
+      "category": "theater",
+      "description": "O montare minimalistă de teatru, aducând la atenție profunzimile emoționale, într-o producție destinate publicului matur.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/micul-print-spectacol-pentru-oameni-mari-constanta/"
         }
       ]
     },
