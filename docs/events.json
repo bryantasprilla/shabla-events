@@ -1,66 +1,6 @@
 {
-  "generated_at": "2026-12-22T11:12:39.615253+00:00",
+  "generated_at": "2026-12-23T11:19:47.723343+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Джаз Коледа - Елена Гатчин | Андрей Райлан | Мариан Ганеску | Кристи Завал",
-          "description": "Джаз Коледа е джаз събитие на живо с участието на Елена Гатчин, Андрей Райлен, Мариан Ганеску и Кристи Завал, за да отпразнуват Коледа."
-        },
-        "en": {
-          "title": "Jazzy Christmas by Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-          "description": "Jazzy Christmas is a live jazz event featuring Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval to celebrate Christmas."
-        },
-        "ro": {
-          "title": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-          "description": "Jazzy Christmas is a live jazz event featuring Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval to celebrate Christmas."
-        }
-      },
-      "id": 1013,
-      "title": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-      "date": "2026-12-22",
-      "time": "",
-      "location": "Doors",
-      "category": "other",
-      "description": "Jazzy Christmas is a live jazz event featuring Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval to celebrate Christmas.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/jazzy-christmas-elena-gatcin-andrei-railean-marian-ganescu-cristi-zaval/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Джаз Коледа - Елена Гатчин | Андрей Райлан | Мариан Ганеску | Кристи Завал",
-          "description": "Джаз Коледа с изпълнения на Елена Гатчин, Андрей Райлан, Мариан Ганеску и Кристи Завал в клуб \"Дорс\"."
-        },
-        "en": {
-          "title": "Jazzy Christmas by Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-          "description": "Jazzy Christmas featuring performances by Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval at Doors Club."
-        },
-        "ro": {
-          "title": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-          "description": "Jazzy Christmas featuring performances by Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval at Doors Club."
-        }
-      },
-      "id": 926,
-      "title": "Jazzy Christmas -Elena Gatcin | Andrei Railean | Marian Ganescu | Cristi Zaval",
-      "date": "2026-12-22",
-      "time": "18:00",
-      "location": "Doors Club",
-      "category": "concert",
-      "description": "Jazzy Christmas featuring performances by Elena Gatcin, Andrei Railean, Marian Ganescu, and Cristi Zaval at Doors Club.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/jazzy-christmas-elena-gatcin-andrei-railean-marian-ganescu-cristi-zaval/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -123,6 +63,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/seara-de-colinde-cu-david-burlacu-burlacii-lisa-opris-stefan-nastase/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Вълнуващ концерт „Коледа ни събира“ в НЧ „Светлина – 1941“ в Генерал Тошево",
+          "description": "В Генерал Тошево ще се проведе концерт с тема „Коледа ни събира“ в НЧ „Светлина – 1941“. Датата на концерта е 23 декември 2026 г. и началото ще се даде в 09:19."
+        },
+        "en": {
+          "title": "Exciting concert \"Christmas brings us together\" in the National Theatre \"Svetlina – 1941\" in General Toshevo",
+          "description": "In General Toshevo will be held a concert with the theme \"Christmas brings us together\" in the National Theatre \"Svetlina - 1941\".The date of the concert is December 23, 2026 and will begin at 09:19."
+        },
+        "ro": {
+          "title": "Concert emoționant \"Crăciunul ne aduce împreună\" în C.N. \"Svetlina – 1941\" din General Toshevo",
+          "description": "În General Toshevo va avea loc un concert cu tema \"Crăciunul ne aduce împreună\" în C.N. \"Svetlina - 1941\". Data concertului este 23 decembrie 2026 și va începe la ora 09:19."
+        }
+      },
+      "id": 1077,
+      "title": "Вълнуващ концерт „Коледа ни събира“ в НЧ „Светлина – 1941“ в Генерал Тошево",
+      "date": "2026-12-23",
+      "time": "09:19",
+      "location": "НЧ „Светлина – 1941“ в Генерал Тошево",
+      "category": "concert",
+      "description": "В Генерал Тошево ще се проведе концерт с тема „Коледа ни събира“ в НЧ „Светлина – 1941“. Датата на концерта е 23 декември 2026 г. и началото ще се даде в 09:19.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/vylnuvasht-koncert-koleda-ni-sybira-v-nch-svetlina-1941-v-general-toshevo-snimki-/118798"
         }
       ]
     },
@@ -648,6 +618,11 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/fuego-glas-de-colinda-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/23/mariah-carey-all-i-want-for-christmas-is-you/"
         }
       ]
     },
@@ -2683,6 +2658,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/22/avengers-doomsday-record-in-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/22/ro-signal-the-spark-album/"
         }
       ]
     },
@@ -3463,6 +3443,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/16/3-coafuri-elegante-pentru-sezonul-festiv/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/23/marsquake-lanseaza-film-concert/"
         }
       ]
     },
@@ -7738,6 +7723,66 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/micul-print-spectacol-pentru-oameni-mari-constanta/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Коледен концерт",
+          "description": "Шоу, посветено на радостта от празниците, музиката и емоциите, които съпътстват това специално време на годината."
+        },
+        "en": {
+          "title": "Christmas Concert",
+          "description": "A show dedicated to the joy of holidays, music and emotions that accompany this special time of the year."
+        },
+        "ro": {
+          "title": "Concert de Crăciun",
+          "description": "Un spectacol dedicat bucuriei sărbătorilor, muzicii și emoțiilor care însoțesc această perioadă specială a anului."
+        }
+      },
+      "id": 1079,
+      "title": "Concert de Crăciun",
+      "date": "",
+      "time": "",
+      "location": "Teatrul Național de Operă și Balet „Oleg Danovski” Constanța",
+      "category": "concert",
+      "description": "Un spectacol dedicat bucuriei sărbătorilor, muzicii și emoțiilor care însoțesc această perioadă specială a anului.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/concert-de-craciun-9/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "\"Бонбон д'Азур\" от Вероника Габе",
+          "description": "Пърформанс на Вероника Габе с аромата \"Бобон д'Азур\" в ЕЛИЗЕЕ ПЕРФУМЕРИ."
+        },
+        "en": {
+          "title": "\"Bonbon d'Azur\" by Veronique Gabai",
+          "description": "A performance by Veronique Gabai featuring the fragrance 'Bonbon d'Azur' at ELYSEE PERFUMERY."
+        },
+        "ro": {
+          "title": "„Bonbon d’Azur” by Veronique Gabai",
+          "description": "A performance by Veronique Gabai featuring the fragrance 'Bonbon d’Azur' at ELYSEE PERFUMERY."
+        }
+      },
+      "id": 1080,
+      "title": "„Bonbon d’Azur” by Veronique Gabai",
+      "date": "",
+      "time": "",
+      "location": "ELYSEE PERFUMERY",
+      "category": "other",
+      "description": "A performance by Veronique Gabai featuring the fragrance 'Bonbon d’Azur' at ELYSEE PERFUMERY.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/23/bonbon-dazur-veronique-gabai-decembrie/"
         }
       ]
     },
