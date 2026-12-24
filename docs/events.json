@@ -1,161 +1,6 @@
 {
-  "generated_at": "2026-12-23T11:19:47.723343+00:00",
+  "generated_at": "2026-12-24T11:26:59.952952+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Балчик посреща Коледа с празничен базар, концерти и новогодишно хоро",
-          "description": "Празничен Коледен концерт, който ще се проведе на сряда, 23 декември 2026 година."
-        },
-        "en": {
-          "title": "Balchik welcomes Christmas with festive bazaar, concerts and New Year’s choir",
-          "description": "A festive Christmas concert to be held on Wednesday, December 23, 2026."
-        },
-        "ro": {
-          "title": "Balcic întâmpină Crăciunul cu târg de sărbători, concerte și dans de Anul Nou",
-          "description": "Concert festiv de Crăciun, care va avea loc miercuri, 23 decembrie 2026."
-        }
-      },
-      "id": 944,
-      "title": "Балчик посреща Коледа с празничен базар, концерти и новогодишно хоро",
-      "date": "2026-12-23",
-      "time": "",
-      "location": "Балчик",
-      "category": "other",
-      "description": "Празничен Коледен концерт, който ще се проведе на сряда, 23 декември 2026 година.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/balchik-posreshta-koleda-s-praznichen-bazar-kontserti-i-novogodishno-horo-p733668"
-        },
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/praznichen-koleden-kontsert/p1378.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Вечер на коледни песни с Давид Бурлаку и ергените | Лиза Оприш и Щефан Нъстасе",
-          "description": "Вечер на коледни песни с Давид Бурлаку и Лиза Оприш и Щефан Нъстасе, които ни доближават до духа на Коледа."
-        },
-        "en": {
-          "title": "Carol Evening with David Burlacu & The Bachelors | Lisa Opriș & Ștefan Năstase",
-          "description": "An evening of carols with David Burlacu and Burlacii, Lisa Opris and Stefan Nastase, who bring us closer to the spirit of Christmas."
-        },
-        "ro": {
-          "title": "Seară de Colinde cu David Burlacu & Burlacii | Lisa Opriș & Ștefan Năstase",
-          "description": "Un seară de colinde cu David Burlacu și Burlacii, Lisa Opriș și Ștefan Năstase, care ne aduc mai aproape de spiritul Crăciunului."
-        }
-      },
-      "id": 1053,
-      "title": "Seară de Colinde cu David Burlacu & Burlacii | Lisa Opriș & Ștefan Năstase",
-      "date": "2026-12-23",
-      "time": "",
-      "location": "Doors",
-      "category": "other",
-      "description": "Un seară de colinde cu David Burlacu și Burlacii, Lisa Opriș și Ștefan Năstase, care ne aduc mai aproape de spiritul Crăciunului.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/seara-de-colinde-cu-david-burlacu-burlacii-lisa-opris-stefan-nastase/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Вълнуващ концерт „Коледа ни събира“ в НЧ „Светлина – 1941“ в Генерал Тошево",
-          "description": "В Генерал Тошево ще се проведе концерт с тема „Коледа ни събира“ в НЧ „Светлина – 1941“. Датата на концерта е 23 декември 2026 г. и началото ще се даде в 09:19."
-        },
-        "en": {
-          "title": "Exciting concert \"Christmas brings us together\" in the National Theatre \"Svetlina – 1941\" in General Toshevo",
-          "description": "In General Toshevo will be held a concert with the theme \"Christmas brings us together\" in the National Theatre \"Svetlina - 1941\".The date of the concert is December 23, 2026 and will begin at 09:19."
-        },
-        "ro": {
-          "title": "Concert emoționant \"Crăciunul ne aduce împreună\" în C.N. \"Svetlina – 1941\" din General Toshevo",
-          "description": "În General Toshevo va avea loc un concert cu tema \"Crăciunul ne aduce împreună\" în C.N. \"Svetlina - 1941\". Data concertului este 23 decembrie 2026 și va începe la ora 09:19."
-        }
-      },
-      "id": 1077,
-      "title": "Вълнуващ концерт „Коледа ни събира“ в НЧ „Светлина – 1941“ в Генерал Тошево",
-      "date": "2026-12-23",
-      "time": "09:19",
-      "location": "НЧ „Светлина – 1941“ в Генерал Тошево",
-      "category": "concert",
-      "description": "В Генерал Тошево ще се проведе концерт с тема „Коледа ни събира“ в НЧ „Светлина – 1941“. Датата на концерта е 23 декември 2026 г. и началото ще се даде в 09:19.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/vylnuvasht-koncert-koleda-ni-sybira-v-nch-svetlina-1941-v-general-toshevo-snimki-/118798"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Приказна Коледа във фермата Войку Аджиджа",
-          "description": "Коледа на приказката е събитие във Фермата Войку Аджиджа, което ще се проведе на 23 декември от 18:00 часа."
-        },
-        "en": {
-          "title": "Fairytale Christmas at Voicu Agigea Farm",
-          "description": "Christmas story is an event at Ferma Voicu Agigea that will take place on December 23 at 18:00."
-        },
-        "ro": {
-          "title": "Craciun de poveste la Ferma Voicu Agigea",
-          "description": "Craciun de poveste este o eveniment de la Ferma Voicu Agigea care va avea loc pe data de 23 decembrie la ora 18:00."
-        }
-      },
-      "id": 862,
-      "title": "Craciun de poveste la Ferma Voicu Agigea",
-      "date": "2026-12-23",
-      "time": "18:00",
-      "location": "Ferma Voicu Agigea",
-      "category": "other",
-      "description": "Craciun de poveste este o eveniment de la Ferma Voicu Agigea care va avea loc pe data de 23 decembrie la ora 18:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/craciun-de-poveste-la-ferma-voicu-agigea/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Коледен концерт",
-          "description": "Коледен концерт, който ще се проведе в Национален колеж по изкуствата \"Кралица Мария\" от 18:30 часа на 23 декември 2026 г."
-        },
-        "en": {
-          "title": "Christmas Concert",
-          "description": "Christmas Concert that will take place at the National College of Arts Regina Maria at 18:30 on December 23, 2026."
-        },
-        "ro": {
-          "title": "Concert de Crăciun",
-          "description": "Concert de Crăciun care va avea loc la Colegiul National De Arte Regina Maria la 18:30 pe data de 23 decembrie 2026."
-        }
-      },
-      "id": 497,
-      "title": "Concert de Crăciun",
-      "date": "2026-12-23",
-      "time": "18:30",
-      "location": "Colegiul National De Arte Regina Maria",
-      "category": "concert",
-      "description": "Concert de Crăciun care va avea loc la Colegiul National De Arte Regina Maria la 18:30 pe data de 23 decembrie 2026.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/concert-de-craciun-2/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -237,7 +82,7 @@
       "time": "20:00",
       "location": "Rock Halle",
       "category": "concert",
-      "description": "A tribute concert to the band My Queen, featuring a rock Christmas performance at Rock Halle in Constanta, Romania.",
+      "description": "Un tribut la My Queen care se desfășoară în Rock Halle, adăugând un sunet puternic de emoție, libertate și energie la Crăciunul acest an.",
       "sources": [
         {
           "source_id": "onevent_constanta",
@@ -338,6 +183,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/reuniune-retro-disco-party-at-doors/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Хари Потър и Философският камък",
+          "description": "Коледна нощ на тема Хари Потър, където Хогуортс отваря вратите си за специално преживяване."
+        },
+        "en": {
+          "title": "Harry Potter Christmas: Hogwarts Opens Its Gates",
+          "description": "A Harry Potter themed Christmas night where Hogwarts opens its gates for a special experience."
+        },
+        "ro": {
+          "title": "Harry Potter de Crăciun: Hogwarts își deschide porțile",
+          "description": "O noapte de Crăciun tematizată Harry Potter unde Hogwarts deschide porțile pentru o experiență specială."
+        }
+      },
+      "id": 1083,
+      "title": "Harry Potter de Crăciun: Hogwarts își deschide porțile",
+      "date": "2026-12-25",
+      "time": "",
+      "location": "Hogwarts",
+      "category": "other",
+      "description": "O noapte de Crăciun tematizată Harry Potter unde Hogwarts deschide porțile pentru o experiență specială.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/24/harry-potter-de-craciun-hogwarts/"
         }
       ]
     },
@@ -623,6 +498,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/23/mariah-carey-all-i-want-for-christmas-is-you/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/23/linii-si-pumni-trailer-sorin-parcalab/"
         }
       ]
     },
@@ -778,6 +658,41 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/novogodishen-kontsert-na-ploshtad/p1379.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Кафенето на изкуствата – първа среща",
+          "description": "Първата среща на Кафенето на изкуствата, която ще се проведе в ресторант София в Констанца от 14:00 часа."
+        },
+        "en": {
+          "title": "The Café of the Arts – First meeting",
+          "description": "The first meeting of Cafeneaua dintre Arte, which will take place at Restaurant Sophia in Constanta at 14:00."
+        },
+        "ro": {
+          "title": "Cafeneaua dintre Arte – Prima întâlnire",
+          "description": "Prima întâlnire a Cafeneauii dintre Arte, care va avea loc la Restaurant Sophia în Constanța la ora 14:00."
+        }
+      },
+      "id": 466,
+      "title": "Cafeneaua dintre Arte – Prima întâlnire",
+      "date": "2026-12-31",
+      "time": "14:00",
+      "location": "Restaurant Sophia, Strada Pescăruș colț cu Strada Unirii, Constanța",
+      "category": "other",
+      "description": "Cocktailuri organizate pentru sărbătoarea trecerii de an, oferind o modalitate elegante de a se despedi de anul trecut.",
+      "sources": [
+        {
+          "source_id": "onevent_constanta",
+          "source_name": "OnEvent.ro (Constanta)",
+          "url": "https://www.onevent.ro/evenimente/cafeneaua-dintre-arte-prima-intalnire/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/24/cocktailuri-pentru-revelion/"
         }
       ]
     },
@@ -1158,6 +1073,41 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/lords-of-the-sound/p1363.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Концертът „Коледно писмо“ събра на една сцена танцови и певчески състави в Тутракан",
+          "description": "Концертът „Коледно писмо“ е събиран на една сцена танцови и певчески състави в Тутракан."
+        },
+        "en": {
+          "title": "The concert \"Christmas Letter\" gathered on one stage dance and singing ensembles in Tutrakan",
+          "description": "The concert \"Christmas Letter\" is gathered on one stage dance and singing ensembles in Tutrakan."
+        },
+        "ro": {
+          "title": "Concertul \"Scrisoare de Crăciun\" a reunit pe o singură scenă ansambluri de dans și cântec din Tutrakan",
+          "description": "Concertul \"Scrisoare de Crăciun\" a adunat pe o singură scenă ansambluri de dans și cântec din Tutrakan."
+        }
+      },
+      "id": 1081,
+      "title": "Концертът „Коледно писмо“ събра на една сцена танцови и певчески състави в Тутракан",
+      "date": "2027-01-06",
+      "time": "",
+      "location": "Тутракан",
+      "category": "concert",
+      "description": "Концертът „Коледно писмо“ е събиран на една сцена танцови и певчески състави в Тутракан.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/24/kontsertat-koledno-pismo-sabra-na-edna-stsena-tantsovi-i-pevcheski-sastavi-v-tutrakan"
+        },
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/23/tutrakan-kani-na-praznika-bogoyavlenie-na-6-yanuari"
         }
       ]
     },
@@ -2382,7 +2332,7 @@
       "time": "",
       "location": "Bucharest, Romania",
       "category": "other",
-      "description": "Bienala arhitectură.6 explores the themes of identity, community, and landscape in architecture.",
+      "description": "Acesta este un agenda pentru noaptea de mâine, care prezintă cea mai bună muzică pop, indie și electro din anul 2026.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -2393,6 +2343,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/20/wild-horse-nine-cronica-film-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/23/corul-madrigal-evenimente-craciun-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/24/superlative-pop-indie-electro-2026/"
         }
       ]
     },
@@ -7147,7 +7107,7 @@
       "time": "",
       "location": "Atelierul lui Moș Crăciun",
       "category": "other",
-      "description": "Un zgomot misterios a intervenit în atelierul Moșului Crăciun înainte de începerea Crăciunului, încercând să perturbe atmosfera festivă.",
+      "description": "Un scenariu de Crăciun creat de Spiridușul Scanteiuță în Atelierul lui Moș Crăciun, unde jucăriile sunt strălucitoare și renii se pregătesc pentru cadourile ultimei ore.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -7789,6 +7749,36 @@
     {
       "translations": {
         "bg": {
+          "title": "Калатис АРТ, нова среща с изкуството в Мангалия: \"Съботно училище – ЕКСПО...",
+          "description": "Вернисажът на изложбата на групата се състоя в Художествената галерия Мангалия, посветена на творчеството, художественото изразяване и страстта."
+        },
+        "en": {
+          "title": "Callatis ART, a new meeting with art in Mangalia: \"Saturday School – EXPO...",
+          "description": "The opening of the Callatis ART Group exhibition took place at Mangalia Art Gallery, dedicated to creativity, artistic expression and passion."
+        },
+        "ro": {
+          "title": "Callatis ART, o nouă întâlnire cu arta la Mangalia: „Școala de Sâmbătă – EXPO...",
+          "description": "A vernisajul expoziției Grupului Callatis ART a avut loc la Galeria de Artă Mangalia, dedicat creativității, expresiei artistice și pasiunii."
+        }
+      },
+      "id": 1082,
+      "title": "Callatis ART, o nouă întâlnire cu arta la Mangalia: „Școala de Sâmbătă – EXPO...",
+      "date": "",
+      "time": "",
+      "location": "Galeria de Artă Mangalia",
+      "category": "exhibition",
+      "description": "A vernisajul expoziției Grupului Callatis ART a avut loc la Galeria de Artă Mangalia, dedicat creativității, expresiei artistice și pasiunii.",
+      "sources": [
+        {
+          "source_id": "mangalianews_events",
+          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
+          "url": "https://www.mangalianews.ro/2026/12/19/callatis-art-scoala-de-sambata-expo-ii/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Ние отваряме сладолед",
           "description": "Сладоледът се отваря на адрес Принципала 123, община Сарикиой, Тулча, на церемония, насрочена за 09:00 часа."
         },
@@ -7873,36 +7863,6 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/adolescenta-incotro/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Кафенето на изкуствата – първа среща",
-          "description": "Първата среща на Кафенето на изкуствата, която ще се проведе в ресторант София в Констанца от 14:00 часа."
-        },
-        "en": {
-          "title": "The Café of the Arts – First meeting",
-          "description": "The first meeting of Cafeneaua dintre Arte, which will take place at Restaurant Sophia in Constanta at 14:00."
-        },
-        "ro": {
-          "title": "Cafeneaua dintre Arte – Prima întâlnire",
-          "description": "Prima întâlnire a Cafeneauii dintre Arte, care va avea loc la Restaurant Sophia în Constanța la ora 14:00."
-        }
-      },
-      "id": 466,
-      "title": "Cafeneaua dintre Arte – Prima întâlnire",
-      "date": "",
-      "time": "14:00",
-      "location": "Restaurant Sophia, Strada Pescăruș colț cu Strada Unirii, Constanța",
-      "category": "other",
-      "description": "Prima întâlnire a Cafeneauii dintre Arte, care va avea loc la Restaurant Sophia în Constanța la ora 14:00.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cafeneaua-dintre-arte-prima-intalnire/"
         }
       ]
     },
