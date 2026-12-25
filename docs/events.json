@@ -1,101 +1,6 @@
 {
-  "generated_at": "2026-12-24T11:26:59.952952+00:00",
+  "generated_at": "2026-12-25T11:29:32.760928+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Лешникотрошачката",
-          "description": "Ежегодно събитие, вероятно свързано с традиционни празнични обичаи в Варна."
-        },
-        "en": {
-          "title": "The Nutcracker",
-          "description": "An annual event, probably related to traditional festive customs in Varna."
-        },
-        "ro": {
-          "title": "Spărgătorul de nuci",
-          "description": "Un eveniment anual, probabil legat de obiceiurile tradiționale de sărbătoare din Varna."
-        }
-      },
-      "id": 1074,
-      "title": "Лешникотрошачката",
-      "date": "2026-12-24",
-      "time": "",
-      "location": "",
-      "category": "other",
-      "description": "Ежегодно събитие, вероятно свързано с традиционни празнични обичаи в Варна.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/leshnikotroshachkata-1/p873.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Бъдни вечер 24.12.2026, ИАКИ Конферентен и Спа Хотел",
-          "description": "Събитие за отбелязване на Коледа в хотел ИАКИ Конференс & Спа в Мамая, Румъния, насрочено за 24 декември 2026 г., започващо от 19:30 часа."
-        },
-        "en": {
-          "title": "Christmas Eve 24.12.2026, IAKI Conference & Spa Hotel",
-          "description": "A Christmas celebration event at IAKI Conference & Spa Hotel in Mamaia, Romania, scheduled for December 24, 2026, starting at 19:30."
-        },
-        "ro": {
-          "title": "Ajunul Crăciunului 24.12.2026, IAKI Conference & Spa Hotel",
-          "description": "A Crăciun celebration event at IAKI Conference & Spa Hotel in Mamaia, Romania, scheduled for December 24, 2026, starting at 19:30."
-        }
-      },
-      "id": 955,
-      "title": "Ajunul Crăciunului 24.12.2026, IAKI Conference & Spa Hotel",
-      "date": "2026-12-24",
-      "time": "19:30",
-      "location": "Hotel IAKI, Mamaia",
-      "category": "other",
-      "description": "A Crăciun celebration event at IAKI Conference & Spa Hotel in Mamaia, Romania, scheduled for December 24, 2026, starting at 19:30.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/ajunul-craciunului-24-12-2026-iaki-conference-spa-hotel/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Моята кралица (Трибют) – Рок Коледа",
-          "description": "Трибют концерт на групата с рок коледно изпълнение в Рок Хале в Констанца, Румъния."
-        },
-        "en": {
-          "title": "My Queen (Tribute) – Rock the Christmas",
-          "description": "A tribute concert to the band My Queen, featuring a rock Christmas performance at Rock Halle in Constanta, Romania."
-        },
-        "ro": {
-          "title": "My Queen (Tribute) – Rock The Christmas",
-          "description": "A tribute concert to the band My Queen, featuring a rock Christmas performance at Rock Halle in Constanta, Romania."
-        }
-      },
-      "id": 480,
-      "title": "My Queen (Tribute) – Rock The Christmas",
-      "date": "2026-12-24",
-      "time": "20:00",
-      "location": "Rock Halle",
-      "category": "concert",
-      "description": "Un tribut la My Queen care se desfășoară în Rock Halle, adăugând un sunet puternic de emoție, libertate și energie la Crăciunul acest an.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/my-queen-tribute-rock-the-christmas-rock-halle/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/my-queen-tribute-rock-the-christmas-at-rock-halle/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -453,6 +358,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/targ-caritabil-daruim-si-ajungem-mari/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Добрич бенд“ ще изнесе новогодишен концерт",
+          "description": "Добрич бенд ще проведе новогодишен концерт на 27 декември."
+        },
+        "en": {
+          "title": "Dobrich band\" will perform a New Year's concert",
+          "description": "Dobrich band will hold a New Year's concert on December 27."
+        },
+        "ro": {
+          "title": "Dobrich Band\" va susține un concert de Anul Nou",
+          "description": "Trupa Dobrich va susține un concert de Anul Nou în 27 decembrie."
+        }
+      },
+      "id": 1084,
+      "title": "Добрич бенд“ ще изнесе новогодишен концерт",
+      "date": "2026-12-27",
+      "time": "",
+      "location": "Добрич",
+      "category": "concert",
+      "description": "Добрич бенд ще проведе новогодишен концерт на 27 декември.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/dobrich-bend-shte-iznese-novogodishen-koncert-na-27-dekemvri/118849"
         }
       ]
     },
@@ -1044,6 +979,36 @@
     {
       "translations": {
         "bg": {
+          "title": "„Хари Потър и Даровете на смъртта: Част 2“ ще се излъчва през първите три дни на 2027 година",
+          "description": "През първите три дни на 2027 г. по AXN ще бъде излъчен маратон от всичките осем филма от поредицата „Хари Потър“."
+        },
+        "en": {
+          "title": "Harry Potter marathon on AXN: all eight films, in the first three days of 2027",
+          "description": "A marathon of all eight Harry Potter films will take place on AXN in the first three days of 2027."
+        },
+        "ro": {
+          "title": "Maraton Harry Potter la AXN: toate cele opt filme, în primele trei zile ale anului 2027",
+          "description": "Un maraton cu toate cele opt filme ale seriei Harry Potter va avea loc pe AXN în primele trei zile ale anului 2027."
+        }
+      },
+      "id": 1087,
+      "title": "Maraton Harry Potter la AXN: toate cele opt filme, în primele trei zile ale anului 2027",
+      "date": "2027-01-01",
+      "time": "",
+      "location": "AXN",
+      "category": "other",
+      "description": "Un maraton cu toate cele opt filme ale seriei Harry Potter va avea loc pe AXN în primele trei zile ale anului 2027.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/25/maraton-harry-potter-la-axn-8-filme/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Ада Миля / 14 години Музика за аутизъм",
           "description": "Любителите на народната музика и всички, които ценят автентичната музика, хумора и историите, разказани по различен начин, се очакват в клуба за събитие, организирано от Ада Миля в рамките на проекта Музика за аутизъм."
         },
@@ -1097,7 +1062,7 @@
       "time": "",
       "location": "Тутракан",
       "category": "concert",
-      "description": "Концертът „Коледно писмо“ е събиран на една сцена танцови и певчески състави в Тутракан.",
+      "description": "Коледното представление „Коледно писмо“ събра танцови и певчески състави на една сцена в Тутракан.",
       "sources": [
         {
           "source_id": "silistra_news",
@@ -7773,6 +7738,66 @@
           "source_id": "mangalianews_events",
           "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
           "url": "https://www.mangalianews.ro/2026/12/19/callatis-art-scoala-de-sambata-expo-ii/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "36 шахматисти на възраст от 5 до 84 години играха в коледен турнир в Силистра",
+          "description": "36 шахматиста от разни възрастни групи се състрадали в коледен шахматен турнир в Силистра."
+        },
+        "en": {
+          "title": "36 chess players aged from 5 to 84 years played in a Christmas tournament in Silistra",
+          "description": "36 chess players from different adult groups competed in a Christmas chess tournament in Silistra."
+        },
+        "ro": {
+          "title": "36 de jucători de șah cu vârste cuprinse între 5 și 84 de ani au participat la turneul de Crăciun din Silistra",
+          "description": "36 de jucători de șah din diferite grupe de vârstă au participat la un turneu de șah de Crăciun în Silistra."
+        }
+      },
+      "id": 1085,
+      "title": "36 шахматисти на възраст от 5 до 84 години играха в коледен турнир в Силистра",
+      "date": "",
+      "time": "",
+      "location": "Силистра",
+      "category": "sports",
+      "description": "36 шахматиста от разни възрастни групи се състрадали в коледен шахматен турнир в Силистра.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/24/36-shahmatisti-na-vazrast-ot-5-do-84-godini-igraha-v-koleden-turnir-v-silistra"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "\"Хю\" се завръщат в Румъния на фестивала \"Рокщад 2027\"",
+          "description": "Хю се завръщат в Румъния за Рокщад Фестивал 2027."
+        },
+        "en": {
+          "title": "The HU return to Romania at Rockstadt Festival 2027",
+          "description": "In 2017, the band returned to Romania for the Rockstadt Festival."
+        },
+        "ro": {
+          "title": "The HU revin în România la Rockstadt Festival 2027",
+          "description": "The HU are returning to Romania for the Rockstadt Festival 2027."
+        }
+      },
+      "id": 1086,
+      "title": "The HU revin în România la Rockstadt Festival 2027",
+      "date": "",
+      "time": "",
+      "location": "Rockstadt Festival",
+      "category": "festival",
+      "description": "The HU are returning to Romania for the Rockstadt Festival 2027.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/24/the-hu-rockstadt-festival-2027-ghimbav/"
         }
       ]
     },
