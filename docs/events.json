@@ -1,161 +1,6 @@
 {
-  "generated_at": "2026-12-25T11:29:32.760928+00:00",
+  "generated_at": "2026-12-26T10:54:57.393973+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Мадригал – изключителен коледен концерт",
-          "description": "Специален коледен концерт в Мадригал, че 60 години от празника на Рождество Христово на румънците се провежда тази година."
-        },
-        "en": {
-          "title": "Madrigal – Extraordinary Christmas Concert",
-          "description": "A special Christmas concert at Madrigal, which the 60th anniversary of the feast of the Nativity of the Lord of the Romanians takes place this year."
-        },
-        "ro": {
-          "title": "Madrigal – Concert extraordinar de Crăciun",
-          "description": "Un concert special de Crăciun la Madrigal, care cele 60 de ani de la sărbătoarea Nașterii Domnului a românilor are loc în acest an."
-        }
-      },
-      "id": 968,
-      "title": "Madrigal – Concert extraordinar de Crăciun",
-      "date": "2026-12-25",
-      "time": "",
-      "location": "Madrigal",
-      "category": "concert",
-      "description": "Un concert special de Crăciun la Madrigal, care cele 60 de ani de la sărbătoarea Nașterii Domnului a românilor are loc în acest an.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/madrigal-concert-extraordinar-de-craciun/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "\"Магията на Коледа\" в Констанца",
-          "description": "Приказно представление, организирано от ЦСМ Констанца, в което 150 деца носят радостта от празниците на сцената чрез аеробика, танци и емоции."
-        },
-        "en": {
-          "title": "\"The Magic of Christmas on the Move\" in Constanta",
-          "description": "A story show organized by CSM Constanța, in which 150 children bring the joy of the holidays on stage through aerobic gymnastics, dance and emotion."
-        },
-        "ro": {
-          "title": "FOTO+VIDEO.„Magia Crăciunului în mișcare” la Constanța",
-          "description": "Un spectacol de poveste organizat de CSM Constanța, în care 150 de copii se aduc bucuria sărbătorilor pe scenă prin gimnastică aerobică, dans și emoție."
-        }
-      },
-      "id": 1052,
-      "title": "FOTO+VIDEO.„Magia Crăciunului în mișcare” la Constanța",
-      "date": "2026-12-25",
-      "time": "",
-      "location": "CSM Constanța",
-      "category": "other",
-      "description": "Un spectacol de poveste organizat de CSM Constanța, în care 150 de copii se aduc bucuria sărbătorilor pe scenă prin gimnastică aerobică, dans și emoție.",
-      "sources": [
-        {
-          "source_id": "ziua_constanta",
-          "source_name": "Ziua de Constanta",
-          "url": "https://www.ziuaconstanta.ro/stiri/eveniment/foto-video-magia-craciunului-in-miscare-la-constanta-150-de-copii-aduc-bucuria-sarbatorilor-pe-scena-prin-gimnastica-aerobica-dans-si-emotie-964706.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Ретро Диско Парти в Пловдив",
-          "description": "Ретро диско партито се провежда в Клуб Доорс на първия ден на Коледа."
-        },
-        "en": {
-          "title": "Retro Disco Party @doors",
-          "description": "Retro Disco Party takes place at Club Doors on the first day of Christmas."
-        },
-        "ro": {
-          "title": "Reuniune | Retro Disco Party @doors",
-          "description": "Retro Disco Party se desfășoară la Club Doors în prima zi de Crăciun."
-        }
-      },
-      "id": 1075,
-      "title": "Reuniune | Retro Disco Party @doors",
-      "date": "2026-12-25",
-      "time": "",
-      "location": "Club Doors",
-      "category": "adult_18+",
-      "description": "Retro Disco Party se desfășoară la Club Doors în prima zi de Crăciun.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/reuniune-retro-disco-party-at-doors/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Хари Потър и Философският камък",
-          "description": "Коледна нощ на тема Хари Потър, където Хогуортс отваря вратите си за специално преживяване."
-        },
-        "en": {
-          "title": "Harry Potter Christmas: Hogwarts Opens Its Gates",
-          "description": "A Harry Potter themed Christmas night where Hogwarts opens its gates for a special experience."
-        },
-        "ro": {
-          "title": "Harry Potter de Crăciun: Hogwarts își deschide porțile",
-          "description": "O noapte de Crăciun tematizată Harry Potter unde Hogwarts deschide porțile pentru o experiență specială."
-        }
-      },
-      "id": 1083,
-      "title": "Harry Potter de Crăciun: Hogwarts își deschide porțile",
-      "date": "2026-12-25",
-      "time": "",
-      "location": "Hogwarts",
-      "category": "other",
-      "description": "O noapte de Crăciun tematizată Harry Potter unde Hogwarts deschide porțile pentru o experiență specială.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/24/harry-potter-de-craciun-hogwarts/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Нощна вечност и ментален район на живо в Ла Моторпуб7",
-          "description": "Изпълнение на живо на групите Нокътърнал Етернити и Ментал Дистрикт в Моторпъб7 в Констанца, Румъния."
-        },
-        "en": {
-          "title": "NOCTURNAL ETERNITY & MENTAL DISTRICT LIVE AT MOTORPUB7",
-          "description": "A live performance by the bands Nocturnal Eternity and Mental District at Motorpub7 in Constanta, Romania."
-        },
-        "ro": {
-          "title": "NOCTURNAL ETERNITY & MENTAL DISTRICT LIVE LA MOTORPUB7",
-          "description": "A live performance by the bands Nocturnal Eternity and Mental District at Motorpub7 in Constanta, Romania."
-        }
-      },
-      "id": 849,
-      "title": "NOCTURNAL ETERNITY & MENTAL DISTRICT LIVE LA MOTORPUB7",
-      "date": "2026-12-25",
-      "time": "20:00",
-      "location": "Bd. Ferdinand Nr. 30, Constanta, Romania",
-      "category": "adult_18+",
-      "description": "A holiday performance titled 'CRACIUN DE POVESTE' is scheduled to take place at Tomis Nord in Constanta, Romania on December 25th at 3:00 PM.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%a4%98-nocturnal-eternity-mental-district-live-la-motorpub7/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/craciun-de-poveste-la-merty/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -188,6 +33,11 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/%f0%9f%93%b8-intalniri-intre-prieteni-plimbare-pentru-fotografii-make-friends-photowalk-meetup-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/26/magia-hogwarts-carti-serial-harry-potter/"
         }
       ]
     },
@@ -388,6 +238,36 @@
           "source_id": "dobrudjabg",
           "source_name": "Dobrudzha news agency",
           "url": "https://dobrudjabg.com/novina/dobrich-bend-shte-iznese-novogodishen-koncert-na-27-dekemvri/118849"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Благотворителен коледен концерт",
+          "description": "Благотворителен коледен концерт ще се проведе утре в село Свобода."
+        },
+        "en": {
+          "title": "Charity Christmas Concert",
+          "description": "A charity Christmas concert will be held tomorrow in the village of Svoboda."
+        },
+        "ro": {
+          "title": "Concert caritabil de Crăciun",
+          "description": "Un concert caritabil de Crăciun va avea loc mâine în satul Svoboda."
+        }
+      },
+      "id": 1088,
+      "title": "Благотворителен коледен концерт",
+      "date": "2026-12-27",
+      "time": "08:35",
+      "location": "село Свобода",
+      "category": "concert",
+      "description": "Благотворителен коледен концерт ще се проведе утре в село Свобода.",
+      "sources": [
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/blagotvoritelen-koleden-koncert-shte-se-provede-utre-v-dobrichkoto-selo-svoboda/118855"
         }
       ]
     },
@@ -1003,6 +883,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/25/maraton-harry-potter-la-axn-8-filme/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Новогодишен концерт във Виена 2027",
+          "description": "Голям новогодишен концерт във Виена, излъчван на живо по в 12:05 ч. от 1 януари 2027 г."
+        },
+        "en": {
+          "title": "Vienna 2027 New Year's Concert",
+          "description": "A great New Year’s concert in Vienna, broadcast live on TVR1 at 12:05 from January 1, 2027."
+        },
+        "ro": {
+          "title": "Concertul de Anul Nou de la Viena 2027",
+          "description": "Un mare concert de anul nou din Viena, transmis în direct pe TVR1 la 12:05 de la 1 ianuarie 2027."
+        }
+      },
+      "id": 1089,
+      "title": "Concertul de Anul Nou de la Viena 2027",
+      "date": "2027-01-01",
+      "time": "12:05",
+      "location": "Musikverein din Viena",
+      "category": "concert",
+      "description": "Un mare concert de anul nou din Viena, transmis în direct pe TVR1 la 12:05 de la 1 ianuarie 2027.",
+      "sources": [
+        {
+          "source_id": "mangalianews_events",
+          "source_name": "MangaliaNews.ro — Evenimente & Recomandari",
+          "url": "https://www.mangalianews.ro/2026/12/26/concertul-de-anul-nou-de-la-viena-2027-primul-mare-eveniment-transmis-in-direct-de-tvr-1-video/"
         }
       ]
     },
@@ -2588,6 +2498,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/22/ro-signal-the-spark-album/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/26/strach-na-wroble-single-ul-de-debut/"
         }
       ]
     },
@@ -2748,6 +2663,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/20/john-malkovich-the-music-critic/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/26/comedie-marius-manole-medeea-marinescu/"
         }
       ]
     },
@@ -5762,7 +5682,7 @@
       "time": "",
       "location": "cinematografe",
       "category": "other",
-      "description": "Promoție pentru un film românesc de autor care se screening în cinematografe, sugerând că este un film important pentru toamna aceasta.",
+      "description": "Simbolul absolut al modernității: un eveniment care se concentrează pe viața și filmele lui Marlene Dietrich, îndelungându-se asupra ei ca fiind o figură importantă în cultura și arta modernă.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -5773,6 +5693,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/01/daniel-si-cuptorul-de-foc-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/26/marlene-dietrich-viata-filme-modernitate/"
         }
       ]
     },
