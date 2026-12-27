@@ -1,216 +1,6 @@
 {
-  "generated_at": "2026-12-26T10:54:57.393973+00:00",
+  "generated_at": "2026-12-27T11:06:50.948065+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Хамра Латафа за специални поводи",
-          "description": "Ароматът е специално предназначен за специални случаи и видове събития, където ароматът се усеща най-добре."
-        },
-        "en": {
-          "title": "Khamrah Lattafa for Special Occasions",
-          "description": "Khamrah Lattafa fragrance is specially proposed for special occasions and types of events, where the fragrance is sharpened best."
-        },
-        "ro": {
-          "title": "Khamrah Lattafa pentru ocazii speciale",
-          "description": "Аромат Khamrah Lattafa е специално предложено за особые случаи и видове събития, където аромата се ощислява най-добре."
-        }
-      },
-      "id": 213,
-      "title": "Khamrah Lattafa pentru ocazii speciale",
-      "date": "2026-12-26",
-      "time": "09:30",
-      "location": "Constanța",
-      "category": "adult_18+",
-      "description": "Аромат Khamrah Lattafa е специално предложено за особые случаи и видове събития, където аромата се ощислява най-добре.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/09/30/parfumul-khamrah-lattafa-ocazii-speciale/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/%f0%9f%93%b8-intalniri-intre-prieteni-plimbare-pentru-fotografii-make-friends-photowalk-meetup-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/26/magia-hogwarts-carti-serial-harry-potter/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Кралска Виена 🎼 Къща на профсъюзите Констанца 🎹 26 декември",
-          "description": "Концертът в Дома на културата на синдикатите в Констанца с участието на РЕГАЛ ВИЕНЕЦ е насрочен за 26 декември от 19:00 часа."
-        },
-        "en": {
-          "title": "ROYAL VIENNA 🎼 HOUSE OF UNION CONSTANȚA 🎹 26 DECEMBER",
-          "description": "The concert at the House of Culture of the Trade Unions of Constanta with the participation of REGAL VIENEZ is scheduled for December 26 at 19:00."
-        },
-        "ro": {
-          "title": "REGAL VIENEZ 🎼 CASA SINDICATELOR CONSTANȚA 🎹 26 DECEMBRIE",
-          "description": "Concertul de la Casa de Cultura a Sindicatelor din Constanța cu participarea lui REGAL VIENEZ este programat pentru 26 decembrie la ora 19:00."
-        }
-      },
-      "id": 197,
-      "title": "REGAL VIENEZ 🎼 CASA SINDICATELOR CONSTANȚA 🎹 26 DECEMBRIE",
-      "date": "2026-12-26",
-      "time": "19:00",
-      "location": "Casa de Cultura a Sindicatelor Constanta",
-      "category": "concert",
-      "description": "Dobrogea has stories that are told in colors, preserved in textiles, passed through song and dance and continue... (Translation of the source text, as no specific event details are provided.)",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-%f0%9f%8e%bc-casa-sindicatelor-constanta-%f0%9f%8e%b9-26-decembrie/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-casa-de-cultura-a-sindicatelor-constanta-26-decembrie/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-%f0%9f%8e%bb-casa-sindicatelor-constanta-%f0%9f%8e%84-26-decembrie/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/casa-bernardei-alba/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/romeo-si-julieta-constanta-2/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/constanta-bani-din-cer-mihai-bendeac-mihaela-teleoaca-vlad-dragulin-liviu-pintileasa/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/new-year-concert-constanta/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/teis-semeys-midnight-mess-danemarca-estonia-turcia-italia-mexic-letoniajazz-fan-rising-constanta/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-casa-de-cultura-a-sindicatelor-constanta-26-decembrie-ora-1700-2/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-casa-de-cultura-a-sindicatelor-constanta-26-decembrie-ora-1700/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-casa-de-cultura-a-sindicatelor-constanta-26-decembrie-ora-1700-3/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/kempes-cargo-set-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/rapunzel-by-qfeel-constanta/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/curs-masaj-instrumental-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/regal-dobrogean/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/the-evolution-of-magic-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/fittonia-constanta-phoenix-club/"
-        },
-        {
-          "source_id": "ziua_constanta",
-          "source_name": "Ziua de Constanta",
-          "url": "https://www.ziuaconstanta.ro/informatii/achizitii-licitatii-vanzari/alina-sorescu-spectacole-de-magie-si-artisti-pop-pe-lista-optiunilor-pentru-targul-de-craciun-din-parcul-arheologic-constanta-962470.html"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/regina-mama-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/constanta-fuego-glas-de-colinda/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Благотворителен концерт на товари",
-          "description": "Констанца, 2026 – Групата кани феновете и любителите на рок музиката на благотворителен концерт в рамките на 14-годишния юбилей на музиката."
-        },
-        "en": {
-          "title": "Charity Concert Cargo",
-          "description": "Constanta, 2026 – The band CARGO invites fans and lovers of rock music to a charity concert in the framework of the 14th anniversary of music."
-        },
-        "ro": {
-          "title": "Concert caritabil Cargo",
-          "description": "Constanța, 2026 – Trupa CARGO invită fanii și iubitorii muzicii rock la un concert caritabil în cadrul aniversarului de 14 ani de muzică."
-        }
-      },
-      "id": 328,
-      "title": "Concert caritabil Cargo",
-      "date": "2026-12-26",
-      "time": "20:00",
-      "location": "Constanța",
-      "category": "concert",
-      "description": "Constanța, 2026 – Trupa CARGO invită fanii și iubitorii muzicii rock la un concert caritabil în cadrul aniversarului de 14 ani de muzică.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-concert-extraordinar-de-craciun-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/constanta-concert-caritabil-cargo/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/regal-vienez-concert-extraordinar-de-craciun-constanta-ora-1700/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/targ-caritabil-daruim-si-ajungem-mari/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -229,15 +19,20 @@
       "id": 1084,
       "title": "Добрич бенд“ ще изнесе новогодишен концерт",
       "date": "2026-12-27",
-      "time": "",
+      "time": "08:27",
       "location": "Добрич",
       "category": "concert",
-      "description": "Добрич бенд ще проведе новогодишен концерт на 27 декември.",
+      "description": "Добрич бенд ще проведе новогоден концерт на 27 декември 2026 г. в Добрич.",
       "sources": [
         {
           "source_id": "dobrudjabg",
           "source_name": "Dobrudzha news agency",
           "url": "https://dobrudjabg.com/novina/dobrich-bend-shte-iznese-novogodishen-koncert-na-27-dekemvri/118849"
+        },
+        {
+          "source_id": "dobrudjabg",
+          "source_name": "Dobrudzha news agency",
+          "url": "https://dobrudjabg.com/novina/-dobrich-bend-shte-iznese-novogodishen-koncert-dnes-27-dekemvri/118870"
         }
       ]
     },
@@ -733,6 +528,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/12/nordic-festival-revine-in-2027/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/27/alexandra-capitanescu-artmania-festival/"
         }
       ]
     },
@@ -2323,6 +2123,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/constanta-craciun-de-poveste/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/27/superlativele-jazz-ale-anului-2026/"
         }
       ]
     },
@@ -7723,6 +7528,66 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/24/the-hu-rockstadt-festival-2027-ghimbav/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Благотворителен волейболен турнир в Силистра помага на гимназисти с един родител",
+          "description": "Благотворителен турнир по волейбол в Силистра, който помага на гимназисти, които имат един родител."
+        },
+        "en": {
+          "title": "Charity volleyball tournament in Silistra helps high school students with one parent",
+          "description": "Charity volleyball tournament in Silistra, which helps high school students who have one parent."
+        },
+        "ro": {
+          "title": "Turneul caritabil de volei din Silistra îi ajută pe liceenii cu un singur părinte",
+          "description": "Un turneu caritabil de volei în Silistra, care ajută elevii de liceu care au un singur părinte."
+        }
+      },
+      "id": 1090,
+      "title": "Благотворителен волейболен турнир в Силистра помага на гимназисти с един родител",
+      "date": "",
+      "time": "",
+      "location": "Силистра",
+      "category": "other",
+      "description": "Благотворителен турнир по волейбол в Силистра, който помага на гимназисти, които имат един родител.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/27/blagotvoritelen-volejbolen-turnir-v-silistra-pomaga-na-gimnazisti-s-edin-roditel"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Берти Барбера представя \"Стоун Флауър\", почит към Антонио Карлос Жобим",
+          "description": "Берти Барбера издава нов албум, озаглавен \"Стоун Флауър\", който е почит към Антонио Карлос Жобим."
+        },
+        "en": {
+          "title": "Berti Barbera releases \"Stone Flower\", a tribute to Antônio Carlos Jobim",
+          "description": "Berti Barbera releases a new album entitled \"Stone Flower\" which is a tribute to Antônio Carlos Jobim."
+        },
+        "ro": {
+          "title": "Berti Barbera lansează „Stone Flower”, un omagiu adus lui Antônio Carlos Jobim",
+          "description": "Berti Barbera lansează un nou album intitulat „Stone Flower” care este un omagiu adus lui Antônio Carlos Jobim."
+        }
+      },
+      "id": 1091,
+      "title": "Berti Barbera lansează „Stone Flower”, un omagiu adus lui Antônio Carlos Jobim",
+      "date": "",
+      "time": "",
+      "location": "Berti Barbera",
+      "category": "other",
+      "description": "Berti Barbera lansează un nou album intitulat „Stone Flower” care este un omagiu adus lui Antônio Carlos Jobim.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/27/berti-barbera-stone-flower-omagiu-jobim/"
         }
       ]
     },
