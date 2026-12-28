@@ -1,121 +1,6 @@
 {
-  "generated_at": "2026-12-27T11:06:50.948065+00:00",
+  "generated_at": "2026-12-28T12:54:57.248891+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Добрич бенд“ ще изнесе новогодишен концерт",
-          "description": "Добрич бенд ще проведе новогодишен концерт на 27 декември."
-        },
-        "en": {
-          "title": "Dobrich band\" will perform a New Year's concert",
-          "description": "Dobrich band will hold a New Year's concert on December 27."
-        },
-        "ro": {
-          "title": "Dobrich Band\" va susține un concert de Anul Nou",
-          "description": "Trupa Dobrich va susține un concert de Anul Nou în 27 decembrie."
-        }
-      },
-      "id": 1084,
-      "title": "Добрич бенд“ ще изнесе новогодишен концерт",
-      "date": "2026-12-27",
-      "time": "08:27",
-      "location": "Добрич",
-      "category": "concert",
-      "description": "Добрич бенд ще проведе новогоден концерт на 27 декември 2026 г. в Добрич.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/dobrich-bend-shte-iznese-novogodishen-koncert-na-27-dekemvri/118849"
-        },
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/-dobrich-bend-shte-iznese-novogodishen-koncert-dnes-27-dekemvri/118870"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Благотворителен коледен концерт",
-          "description": "Благотворителен коледен концерт ще се проведе утре в село Свобода."
-        },
-        "en": {
-          "title": "Charity Christmas Concert",
-          "description": "A charity Christmas concert will be held tomorrow in the village of Svoboda."
-        },
-        "ro": {
-          "title": "Concert caritabil de Crăciun",
-          "description": "Un concert caritabil de Crăciun va avea loc mâine în satul Svoboda."
-        }
-      },
-      "id": 1088,
-      "title": "Благотворителен коледен концерт",
-      "date": "2026-12-27",
-      "time": "08:35",
-      "location": "село Свобода",
-      "category": "concert",
-      "description": "Благотворителен коледен концерт ще се проведе утре в село Свобода.",
-      "sources": [
-        {
-          "source_id": "dobrudjabg",
-          "source_name": "Dobrudzha news agency",
-          "url": "https://dobrudjabg.com/novina/blagotvoritelen-koleden-koncert-shte-se-provede-utre-v-dobrichkoto-selo-svoboda/118855"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Гласът на мъртвите",
-          "description": "ФУЕГО изпълнява „Глас де Колинда“ в Дома на културата на синдикатите в Констанца на 27 декември от 7:00 часа."
-        },
-        "en": {
-          "title": "FUEGO – A CALL OF CALL!",
-          "description": "FUEGO performs Glas de Colinda at Casa de Cultura a Sindicatelor in Constanta on December 27th at 7:00 PM."
-        },
-        "ro": {
-          "title": "FUEGO – GLAS DE COLINDĂ!",
-          "description": "FUEGO performs Glas de Colinda at Casa de Cultura a Sindicatelor in Constanta on December 27th at 7:00 PM."
-        }
-      },
-      "id": 198,
-      "title": "FUEGO – GLAS DE COLINDĂ!",
-      "date": "2026-12-27",
-      "time": "19:00",
-      "location": "Casa de Cultura a Sindicatelor Constanta",
-      "category": "other",
-      "description": "FUEGO – GLAS DE COLINDA! is a cultural event taking place on December 27, 2026, at 19:00 in Casa de Cultură a Sindicatelor in Constanta.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/fuego-glas-de-colinda-%f0%9f%8e%84-casa-sindicatelor-constanta-%f0%9f%8e%84-27-decembrie/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/fuego-glas-de-colinda-casa-de-cultura-a-sindicatelor-constanta-27-decembrie/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/fuego-glas-de-colinda-constanta/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/23/mariah-carey-all-i-want-for-christmas-is-you/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/23/linii-si-pumni-trailer-sorin-parcalab/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -482,7 +367,7 @@
       "time": "",
       "location": "Dracula Film Festival",
       "category": "adult_18+",
-      "description": "Nordic Festival va reveni în 2027 și va fi organizat în trei orașe din România, însă datele exacte și locațiile evenimentului nu au fost încă anunțate.",
+      "description": "Anunțul prezentă planul pentru festivalul ROWINE 2027, care va avea șase ediții în cinci orașe și va fi cel mai amplu calendar din istoria evenimentului.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -533,6 +418,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/27/alexandra-capitanescu-artmania-festival/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/28/rowine-2027-6-editii-5-orase-calendar/"
         }
       ]
     },
@@ -7378,6 +7268,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/micul-print-spectacol-pentru-oameni-mari-constanta/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/spargatorul-de-nuci-constanta-4/"
         }
       ]
     },
@@ -7588,6 +7483,66 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/27/berti-barbera-stone-flower-omagiu-jobim/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Бела Тар ще бъде почетен в румънските кина с четири от референтните му филми",
+          "description": "Отдаването на почит на Тар Бела се провежда в румънските кина с прожекции на четири от най-известните му филми."
+        },
+        "en": {
+          "title": "Béla Tarr, honored in Romanian cinemas with four of his reference films",
+          "description": "The tribute to Tarr Béla takes place in Romanian cinemas with the screening of four of his best-known films."
+        },
+        "ro": {
+          "title": "Tarr Béla, omagiat în cinematografele din România prin patru dintre filmele sale de referință",
+          "description": "Omagiul lui Tarr Béla se desfășoară în cinematografele din România prin proiecția patru dintre filmele sale cele mai cunoscute."
+        }
+      },
+      "id": 1092,
+      "title": "Tarr Béla, omagiat în cinematografele din România prin patru dintre filmele sale de referință",
+      "date": "",
+      "time": "",
+      "location": "cinematografele din România",
+      "category": "other",
+      "description": "Omagiul lui Tarr Béla se desfășoară în cinematografele din România prin proiecția patru dintre filmele sale cele mai cunoscute.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/28/tarr-bela-4-filme-revin-in-cinematografe/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Викингите",
+          "description": "Зрелищно приключение на някои викингски момичета, вероятно се отнася до театрално представление, клуб или друг вид събитие, ориентирано към възрастни."
+        },
+        "en": {
+          "title": "VIQUEENS",
+          "description": "A spectacular adventure of some Viking girls, probably referring to a theatre show, club or other kind of adult-oriented event."
+        },
+        "ro": {
+          "title": "VIQUEENS",
+          "description": "O aventură spectaculoasă a unor fete vikinge, probabil referindu-se la o spectaculă de teatru, club sau alt tip de eveniment adult-orientat."
+        }
+      },
+      "id": 1093,
+      "title": "VIQUEENS",
+      "date": "",
+      "time": "",
+      "location": "",
+      "category": "other",
+      "description": "O aventură spectaculoasă a unor fete vikinge, probabil referindu-se la o spectaculă de teatru, club sau alt tip de eveniment adult-orientat.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/28/printesele-vikinge-viqueens/"
         }
       ]
     },
