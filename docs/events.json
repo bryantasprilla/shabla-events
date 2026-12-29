@@ -1,41 +1,6 @@
 {
-  "generated_at": "2026-12-28T12:54:57.248891+00:00",
+  "generated_at": "2026-12-29T12:10:30.790183+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "STAND UP ШОУТО НА ЗДРАВА КАМЕНОВА \"ДА ОЦЕЛЕЕШ ПО КОЛЕДА\"",
-          "description": "Stand-up comedy show by Kamenova titled "
-        },
-        "en": {
-          "title": "STAND UP SHOW OF ZDRAVA KAMENOVA \"TO SURVIVE BY CHRISTMAS\"",
-          "description": "Stand-up comedy show by Kamenova titled"
-        },
-        "ro": {
-          "title": "Să supraviețuiești Crăciunului",
-          "description": "Spectacol de comedie stand-up de Kamenova intitulat"
-        }
-      },
-      "id": 786,
-      "title": "STAND UP ШОУТО НА ЗДРАВА КАМЕНОВА \"ДА ОЦЕЛЕЕШ ПО КОЛЕДА\"",
-      "date": "2026-12-28",
-      "time": "20:00",
-      "location": "Cernavoda",
-      "category": "other",
-      "description": "Stand-up comedy show featuring Adelina, Mădălina, Florentin, and Gabi in Cernavoda.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/stand-up-shouto-na-zdrava-kamenova/p1365.html"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cernavoda-stand-up-comedy-cu-adelina-madalina-florentin-si-gabi-intre-doi-fie-vorba/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -123,6 +88,51 @@
           "source_id": "onevent_constanta",
           "source_name": "OnEvent.ro (Constanta)",
           "url": "https://www.onevent.ro/evenimente/food-lovers-constanta-intalnirea-iubitorilor-de-mancare-maximum-10-participanti/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Годзила (1998, реж.: Роланд Емерих / 2014, реж.: Гарет Еванс)",
+          "description": "Събитие с видео прожекции във ВИДЕОДОМ, включващо сравнение на версиите от 1998 г. и 2014 г. на филма \"Годзила\" на режисьорите Роланд Емерих и Гарет Еванс."
+        },
+        "en": {
+          "title": "VideoDOME | \"GODZILLA\" (1998, d: Roland Emmerich / 2014, d: Gareth Evans)",
+          "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film Godzilla directed by Roland Emmerich and Gareth Evans respectively."
+        },
+        "ro": {
+          "title": "VIDEODOME | “GODZILLA” (1998, r: Roland Emmerich / 2014, r: Gareth Evans)",
+          "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film 'Godzilla' directed by Roland Emmerich and Gareth Evans respectively."
+        }
+      },
+      "id": 344,
+      "title": "VIDEODOME | “GODZILLA” (1998, r: Roland Emmerich / 2014, r: Gareth Evans)",
+      "date": "2026-12-31",
+      "time": "",
+      "location": "VIDEODOME",
+      "category": "other",
+      "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film 'Godzilla' directed by Roland Emmerich and Gareth Evans respectively.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/10/13/godzilla-1998-vs-2014-comparatie-filme/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/17/homefront-2013-jason-statham-videodome/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/01/videodome-takers-2010-paul-walker/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/29/new-years-eve-2011/"
         }
       ]
     },
@@ -573,6 +583,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/25/maraton-harry-potter-la-axn-8-filme/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Варна посреща 2027 година с голям празничен концерт",
+          "description": "Варна ще се посреще през 2027 година с голям празничен концерт."
+        },
+        "en": {
+          "title": "Varna welcomes 2027 with a big festive concert",
+          "description": "Varna will be greeted in 2027 with a big festive concert."
+        },
+        "ro": {
+          "title": "Varna întâmpină anul 2027 cu un mare concert festiv",
+          "description": "Varna va întâmpina anul 2027 cu un mare concert festiv."
+        }
+      },
+      "id": 1094,
+      "title": "Варна посреща 2027 година с голям празничен концерт",
+      "date": "2027-01-01",
+      "time": "",
+      "location": "Варна",
+      "category": "concert",
+      "description": "Варна ще се посреще през 2027 година с голям празничен концерт.",
+      "sources": [
+        {
+          "source_id": "budna_varna",
+          "source_name": "Budna Varna",
+          "url": "https://www.budnavarna.com/2026/12/29/varna-posrestha-2027-godina-s-golyam-praznichen-konczert/"
         }
       ]
     },
@@ -2198,6 +2238,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/26/strach-na-wroble-single-ul-de-debut/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/28/karl-lehmann-expozitie-fotografie/"
         }
       ]
     },
@@ -2363,6 +2408,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/26/comedie-marius-manole-medeea-marinescu/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/29/kristin-dorseea-lanseaza-barry-cade/"
         }
       ]
     },
@@ -2422,7 +2472,7 @@
       "time": "",
       "location": "Mandinga",
       "category": "adult_18+",
-      "description": "Carla’s Dreams is returning, though no specific date, time, or location is provided in the given text.",
+      "description": "RO Signal este o colecție de 41 de artiști și patru compilații pe vinil care arhivează scena alternative românească.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
@@ -2438,6 +2488,16 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/14/yakushimas-illusion-film-naomi-kawase/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/29/ro-signal-4-compilatii-pe-vinil/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/29/wellness-stacking-tendinta-relaxare/"
         }
       ]
     },
@@ -3283,46 +3343,6 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/11/24/becky-g-vine-in-romania-la-nibiru/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Годзила (1998, реж.: Роланд Емерих / 2014, реж.: Гарет Еванс)",
-          "description": "Събитие с видео прожекции във ВИДЕОДОМ, включващо сравнение на версиите от 1998 г. и 2014 г. на филма \"Годзила\" на режисьорите Роланд Емерих и Гарет Еванс."
-        },
-        "en": {
-          "title": "VideoDOME | \"GODZILLA\" (1998, d: Roland Emmerich / 2014, d: Gareth Evans)",
-          "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film Godzilla directed by Roland Emmerich and Gareth Evans respectively."
-        },
-        "ro": {
-          "title": "VIDEODOME | “GODZILLA” (1998, r: Roland Emmerich / 2014, r: Gareth Evans)",
-          "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film 'Godzilla' directed by Roland Emmerich and Gareth Evans respectively."
-        }
-      },
-      "id": 344,
-      "title": "VIDEODOME | “GODZILLA” (1998, r: Roland Emmerich / 2014, r: Gareth Evans)",
-      "date": "",
-      "time": "",
-      "location": "VIDEODOME",
-      "category": "other",
-      "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film 'Godzilla' directed by Roland Emmerich and Gareth Evans respectively.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/13/godzilla-1998-vs-2014-comparatie-filme/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/17/homefront-2013-jason-statham-videodome/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/01/videodome-takers-2010-paul-walker/"
         }
       ]
     },
@@ -6812,12 +6832,17 @@
       "time": "",
       "location": "ISSA",
       "category": "other",
-      "description": "Miron Bococi preda două spectacole de dresaj ecvestru în libertate în cadrul ISSA Christmas Fair.",
+      "description": "Peste 22.000 de oameni au vizitat ISSA Christmas Fair, un târg de Crăciun care a continuat în ianuarie 2027.",
       "sources": [
         {
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/17/miron-bococi-spectacole-ecvestre-issa/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/29/issa-christmas-fair-22-000-vizitatori/"
         }
       ]
     },
