@@ -1,36 +1,6 @@
 {
-  "generated_at": "2026-12-30T11:46:27.551054+00:00",
+  "generated_at": "2026-12-31T12:10:24.271893+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Любителите на храната в Констанца – среща на любителите на храната",
-          "description": "Среща за любителите на храната с максимален капацитет от 10 участници, насрочена за 30 декември 2026 г. от 19:30 часа."
-        },
-        "en": {
-          "title": "Food Lovers Constanta – Meeting of Food Lovers",
-          "description": "Meeting for food lovers with a maximum capacity of 10 participants, scheduled for December 30, 2026 at 19:30."
-        },
-        "ro": {
-          "title": "Food Lovers Constanta – Întâlnirea Iubitorilor de Mâncare",
-          "description": "Întâlnire pentru iubitorii de mâncare cu o capacitate maximă de 10 participanți, programat pentru data de 30 decembrie 2026 la ora 19:30."
-        }
-      },
-      "id": 824,
-      "title": "Food Lovers Constanta – Întâlnirea Iubitorilor de Mâncare",
-      "date": "2026-12-30",
-      "time": "19:30",
-      "location": "Mangia-Mangia",
-      "category": "other",
-      "description": "Întâlnire pentru iubitorii de mâncare cu o capacitate maximă de 10 participanți, programat pentru data de 30 decembrie 2026 la ora 19:30.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/food-lovers-constanta-intalnirea-iubitorilor-de-mancare-maximum-10-participanti/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -73,6 +43,41 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/29/new-years-eve-2011/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Художниците в Силистра откриха годишната си коледна изложба",
+          "description": "Художниците в Силистра отвориха годишната си коледна изложба."
+        },
+        "en": {
+          "title": "Artists in Silistra opened their annual Christmas exhibition",
+          "description": "The artists in Silistra opened their annual Christmas exhibition."
+        },
+        "ro": {
+          "title": "Artiștii din Silistra își deschid expoziția anuală de Crăciun",
+          "description": "Artiștii din Silistra au inaugurat expoziția anuală de Crăciun."
+        }
+      },
+      "id": 996,
+      "title": "Художниците в Силистра откриха годишната си коледна изложба",
+      "date": "2026-12-31",
+      "time": "",
+      "location": "Силистра",
+      "category": "exhibition",
+      "description": "Концерт, които ще се проведе на четвъртък, 31 декември 2026 година.",
+      "sources": [
+        {
+          "source_id": "silistra_news",
+          "source_name": "Silistra News",
+          "url": "https://silistranews.net/2026/12/10/hudozhnitsite-v-silistra-otkriha-godishnata-si-koledna-izlozhba"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/zaedno-v-novogodishnata-nosht.html"
         }
       ]
     },
@@ -487,12 +492,17 @@
       "time": "",
       "location": "Варна",
       "category": "concert",
-      "description": "Варна ще организира голям новогодишен концерт за преминаване на годината 2026 г. към 2027 г.",
+      "description": "Рождественски четения и концерт, които се проведат между 13 декември 2026 г. и 10 януари 2027 г.",
       "sources": [
         {
           "source_id": "budna_varna",
           "source_name": "Budna Varna",
           "url": "https://www.budnavarna.com/2026/12/07/varna-posrestha-2027-g-s-golyam-novogodishen-konczert/"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/rozhdestvenski-cheteniya-i-kontsert.html"
         }
       ]
     },
@@ -654,6 +664,41 @@
     {
       "translations": {
         "bg": {
+          "title": "Джордж Майкъл: Турнето на вярата",
+          "description": "Музикалната легенда Джордж Майкъл се завръща на големия екран с представянето на шоуто \"Турнето на вярата\"."
+        },
+        "en": {
+          "title": "George Michael: The Faith Tour",
+          "description": "The return on the big screen of music legend George Michael in a presentation of the show 'The Faith Tour'."
+        },
+        "ro": {
+          "title": "George Michael: The Faith Tour",
+          "description": "Întoarcerea pe marele ecran a legendei muzicale George Michael într-o prezentare a spectacolului 'The Faith Tour'."
+        }
+      },
+      "id": 617,
+      "title": "George Michael: The Faith Tour",
+      "date": "2027-01-06",
+      "time": "",
+      "location": "Cinema 2",
+      "category": "other",
+      "description": "Întoarcerea pe marele ecran a legendei muzicale George Michael într-o prezentare a spectacolului 'The Faith Tour'.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/05/george-michael-the-faith-tour-cinema-2/"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/simfonichen-orkestar-lords-of-the-sound-predstavya.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
           "title": "Концертът „Коледно писмо“ събра на една сцена танцови и певчески състави в Тутракан",
           "description": "Концертът „Коледно писмо“ е събиран на една сцена танцови и певчески състави в Тутракан."
         },
@@ -683,6 +728,101 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/12/23/tutrakan-kani-na-praznika-bogoyavlenie-na-6-yanuari"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Младите таланти на Вокална школа „Септима“ зарадваха публиката с празничен концерт в Балчик",
+          "description": "Младите ученици на Вокална школа „Септима“ организираха празничен концерт в Балчик, който е запланиран за Балчиското население."
+        },
+        "en": {
+          "title": "The young talents of the Vocal School \"Septima\" delighted the audience with a festive concert in Balchik",
+          "description": "The young students of the Vocal School \"Septima\" organized a festive concert in Balchik, which is planned for the Balchik population."
+        },
+        "ro": {
+          "title": "Tinerii talentați ai Școlii Vocale \"Septima\" au încântat publicul cu un concert festiv în Balcic",
+          "description": "Tinerii studenți de la Școala de Voce Septima au organizat un concert festiv la Balchik, destinat populației din Balchik."
+        }
+      },
+      "id": 1073,
+      "title": "Младите таланти на Вокална школа „Септима“ зарадваха публиката с празничен концерт в Балчик",
+      "date": "2027-01-11",
+      "time": "",
+      "location": "Балчик",
+      "category": "concert",
+      "description": "Младите ученици на Вокална школа „Септима“ организираха празничен концерт в Балчик, който е запланиран за Балчиското население.",
+      "sources": [
+        {
+          "source_id": "pronewsdobrich",
+          "source_name": "ProNews Dobrich",
+          "url": "https://pronewsdobrich.bg/mladite-talanti-na-vokalna-shkola-„septima“-zaradvaha-publikata-s-praznichen-kontsert-v-balchik-p734213"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/zapoznay-me-svashiteteatralna-postanovka9999.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Под игото - театрален спектакъл",
+          "description": "Под игото е театрален спектакъл, който ще се представи на понеделник, 11 януари 2027 година."
+        },
+        "en": {
+          "title": "Under the yoke - theatrical performance",
+          "description": "Under the Yoke is a theatrical show that will be presented on Monday, January 11, 2027."
+        },
+        "ro": {
+          "title": "Sub jug - spectacol de teatru",
+          "description": "Sub jug este un spectacol de teatru care va fi prezentat luni, 11 ianuarie 2027."
+        }
+      },
+      "id": 1102,
+      "title": "Под игото - театрален спектакъл",
+      "date": "2027-01-11",
+      "time": "",
+      "location": "",
+      "category": "theater",
+      "description": "Под игото е театрален спектакъл, който ще се представи на понеделник, 11 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/pod-igototeatralen-spektakal1101.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "„Карнавал“ - театрален спектакъл",
+          "description": "Театрален спектакъл под названието „Карнавал“ ще се представи на вторник, 12 януари 2027 година."
+        },
+        "en": {
+          "title": "\"Carnival\" - theatrical performance",
+          "description": "A theatrical performance under the title \"Carnival\" will be presented on Tuesday, January 12, 2027."
+        },
+        "ro": {
+          "title": "\"Carnaval\" - spectacol de teatru",
+          "description": "Un spectacol de teatru numit \"Carnaval\" va fi prezentat marți, 12 ianuarie 2027."
+        }
+      },
+      "id": 1103,
+      "title": "„Карнавал“ - театрален спектакъл",
+      "date": "2027-01-12",
+      "time": "",
+      "location": "",
+      "category": "theater",
+      "description": "Театрален спектакъл под названието „Карнавал“ ще се представи на вторник, 12 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/karnaval-teatralen-spektakal12.html"
         }
       ]
     },
@@ -1017,7 +1157,7 @@
       "time": "",
       "location": "Балчик",
       "category": "other",
-      "description": "Шахматистите от Балчик ще се състезат в шест турнира през октомври и ноември, с призови за класирания.",
+      "description": "Годишна изложба на живопис и скулптура, проведена между събота, 12 декември 2026 г. и сряда, 20 януари 2027 г.",
       "sources": [
         {
           "source_id": "pronewsdobrich",
@@ -1028,6 +1168,11 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/avtorska-vecher-na-teodosiy-spasov/p1381.html"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/sborna-godishna-izlozhba-zhivopis-i-skulptura.html"
         }
       ]
     },
@@ -1247,7 +1392,7 @@
       "time": "",
       "location": "Португалия",
       "category": "concert",
-      "description": "Хорът „Черноморски звуци“ от Балчик участва в международен фестивал в Португалия с два концерта.",
+      "description": "Изложбата „В очакване на ЧУДО” ще се провежда от четвъртък, 03 декември 2026 г. до неделя, 14 март 2027 г.",
       "sources": [
         {
           "source_id": "pronewsdobrich",
@@ -1258,6 +1403,11 @@
           "source_id": "varna_culture",
           "source_name": "Varna Culture calendar",
           "url": "https://varnaculture.bg/bg/magiyata-na-virtuoznostta/p1376.html"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/v-ochakvane-na-chudo-izlozhba.html"
         }
       ]
     },
@@ -1563,6 +1713,36 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/bdlp-at-nibiru-beer-garden-27-iulie-2027/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Ищар открива българското си турне",
+          "description": "Ищар ще започне своето национално турне в България с концерт в Летен театър Варна на 26 август 2027 г."
+        },
+        "en": {
+          "title": "Ishtar opens its Bulgarian tour",
+          "description": "Ishtar will start his national tour in Bulgaria with a concert at Varna Summer Theatre on August 26, 2027."
+        },
+        "ro": {
+          "title": "Istar își începe turneul bulgar",
+          "description": "Ishtar își va începe turneul național în Bulgaria cu un concert la Teatrul de Vară din Varna pe 26 august 2027."
+        }
+      },
+      "id": 1104,
+      "title": "Ищар открива българското си турне",
+      "date": "2027-08-26",
+      "time": "",
+      "location": "Летен театър Варна",
+      "category": "concert",
+      "description": "Ищар ще започне своето национално турне в България с концерт в Летен театър Варна на 26 август 2027 г.",
+      "sources": [
+        {
+          "source_id": "moreto_varna",
+          "source_name": "Moreto.net (Varna events)",
+          "url": "https://www.moreto.net/events.php?n=540538"
         }
       ]
     },
@@ -4639,36 +4819,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Джордж Майкъл: Турнето на вярата",
-          "description": "Музикалната легенда Джордж Майкъл се завръща на големия екран с представянето на шоуто \"Турнето на вярата\"."
-        },
-        "en": {
-          "title": "George Michael: The Faith Tour",
-          "description": "The return on the big screen of music legend George Michael in a presentation of the show 'The Faith Tour'."
-        },
-        "ro": {
-          "title": "George Michael: The Faith Tour",
-          "description": "Întoarcerea pe marele ecran a legendei muzicale George Michael într-o prezentare a spectacolului 'The Faith Tour'."
-        }
-      },
-      "id": 617,
-      "title": "George Michael: The Faith Tour",
-      "date": "",
-      "time": "",
-      "location": "Cinema 2",
-      "category": "other",
-      "description": "Întoarcerea pe marele ecran a legendei muzicale George Michael într-o prezentare a spectacolului 'The Faith Tour'.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/05/george-michael-the-faith-tour-cinema-2/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "Добре дошли в Добруджа, в Jade Oriental Cafe!",
           "description": "Покана да дойдете в Добруджа в Ориенталско Кафе Нефрит."
         },
@@ -6474,36 +6624,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Художниците в Силистра откриха годишната си коледна изложба",
-          "description": "Художниците в Силистра отвориха годишната си коледна изложба."
-        },
-        "en": {
-          "title": "Artists in Silistra opened their annual Christmas exhibition",
-          "description": "The artists in Silistra opened their annual Christmas exhibition."
-        },
-        "ro": {
-          "title": "Artiștii din Silistra își deschid expoziția anuală de Crăciun",
-          "description": "Artiștii din Silistra au inaugurat expoziția anuală de Crăciun."
-        }
-      },
-      "id": 996,
-      "title": "Художниците в Силистра откриха годишната си коледна изложба",
-      "date": "",
-      "time": "",
-      "location": "Силистра",
-      "category": "exhibition",
-      "description": "Художниците в Силистра отвориха годишната си коледна изложба.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/10/hudozhnitsite-v-silistra-otkriha-godishnata-si-koledna-izlozhba"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "Моцарт, Шуберт и двама носители на международни награди в Радиозалата",
           "description": "В радиозалата ще се състои концерт с класическа музика от Моцарт и Шуберт, заедно с двама международно известни изпълнители."
         },
@@ -7139,36 +7259,6 @@
     {
       "translations": {
         "bg": {
-          "title": "Коледен концерт на НЧ „Доростол-1870“ събра хор „Седянка“ и детска вокална група в Силистра",
-          "description": "Коледен концерт организиран от НЧ „Доростол-1870“ събрал хор „Седянка“ и детска вокална група в Силистра."
-        },
-        "en": {
-          "title": "Christmas concert of \"Dorostol-1870\" gathered choir \"Sidianka\" and children's vocal group in Silistra",
-          "description": "Christmas concert organized by \"Dorostol-1870\" gathered choir \"Sedianka\" and children's vocal group in Silistra."
-        },
-        "ro": {
-          "title": "Concertul de Crăciun al CN \"Dorostol-1870\" a reunit corul \"Sedianka\" și un grup vocal de copii în Silistra",
-          "description": "Concertul de Crăciun organizat de C.N. \"Dorostol-1870\" a reunit corul \"Sedianka\" și un grup vocal de copii din Silistra."
-        }
-      },
-      "id": 1067,
-      "title": "Коледен концерт на НЧ „Доростол-1870“ събра хор „Седянка“ и детска вокална група в Силистра",
-      "date": "",
-      "time": "",
-      "location": "Силистра",
-      "category": "concert",
-      "description": "Коледен концерт организиран от НЧ „Доростол-1870“ събрал хор „Седянка“ и детска вокална група в Силистра.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/20/koleden-kontsert-na-nch-dorostol-1870-sabra-hor-sedyanka-i-detska-vokalna-grupa-v-silistra"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": "Рок зала на славата",
           "description": "Германската група се представя за първи път на сцената на Рок Хале в Констанца."
         },
@@ -7253,36 +7343,6 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/21/restaurantul-corsarul-din-oradea-20-ani/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Младите таланти на Вокална школа „Септима“ зарадваха публиката с празничен концерт в Балчик",
-          "description": "Младите ученици на Вокална школа „Септима“ организираха празничен концерт в Балчик, който е запланиран за Балчиското население."
-        },
-        "en": {
-          "title": "The young talents of the Vocal School \"Septima\" delighted the audience with a festive concert in Balchik",
-          "description": "The young students of the Vocal School \"Septima\" organized a festive concert in Balchik, which is planned for the Balchik population."
-        },
-        "ro": {
-          "title": "Tinerii talentați ai Școlii Vocale \"Septima\" au încântat publicul cu un concert festiv în Balcic",
-          "description": "Tinerii studenți de la Școala de Voce Septima au organizat un concert festiv la Balchik, destinat populației din Balchik."
-        }
-      },
-      "id": 1073,
-      "title": "Младите таланти на Вокална школа „Септима“ зарадваха публиката с празничен концерт в Балчик",
-      "date": "",
-      "time": "",
-      "location": "Балчик",
-      "category": "concert",
-      "description": "Младите ученици на Вокална школа „Септима“ организираха празничен концерт в Балчик, който е запланиран за Балчиското население.",
-      "sources": [
-        {
-          "source_id": "pronewsdobrich",
-          "source_name": "ProNews Dobrich",
-          "url": "https://pronewsdobrich.bg/mladite-talanti-na-vokalna-shkola-„septima“-zaradvaha-publikata-s-praznichen-kontsert-v-balchik-p734213"
         }
       ]
     },
@@ -7648,6 +7708,96 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/30/radu-jude-retrospectiva-la-berlin-2027/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Varna Fun Port Коледен базар 2026",
+          "description": "Коледен базар в Varna Fun Port от 20 ноември до 3 януари 2027 г."
+        },
+        "en": {
+          "title": "Varna Fun Port Christmas Bazaar 2026",
+          "description": "Christmas Bazaar in Varna Fun Port from November 20 to January 3, 2027"
+        },
+        "ro": {
+          "title": "Varna Fun Port Târgul de Crăciun 2026",
+          "description": "Târg de Crăciun în Varna Fun Port din 20 noiembrie până în 3 ianuarie 2027"
+        }
+      },
+      "id": 1099,
+      "title": "Varna Fun Port Коледен базар 2026",
+      "date": "",
+      "time": "",
+      "location": "Varna Fun Port",
+      "category": "festival",
+      "description": "Коледен базар в Varna Fun Port от 20 ноември до 3 януари 2027 г.",
+      "sources": [
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/varna-fun-port-koleden-bazar-2026.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Светове назаем",
+          "description": "Изложба под име 'Светове назаем' ще се провежда от 27 ноември 2026 година до 17 януари 2027 година."
+        },
+        "en": {
+          "title": "Worlds on loan",
+          "description": "An exhibition called 'Worlds on loan' will be held from November 27, 2026 to January 17, 2027."
+        },
+        "ro": {
+          "title": "Lumi de împrumut",
+          "description": "O expoziție numită \"Lumi împrumutate\" va avea loc între 27 noiembrie 2026 și 17 ianuarie 2027."
+        }
+      },
+      "id": 1100,
+      "title": "Светове назаем",
+      "date": "",
+      "time": "",
+      "location": "",
+      "category": "exhibition",
+      "description": "Изложба под име 'Светове назаем' ще се провежда от 27 ноември 2026 година до 17 януари 2027 година.",
+      "sources": [
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/svetove-nazaem-izlozhba.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Благотворителен Коледен базар Варна 2026",
+          "description": "Благотворителен Коледен базар в Варна, състоящ се между 27 ноември и 3 януари 2027 г."
+        },
+        "en": {
+          "title": "Charity Christmas Bazaar Varna 2026",
+          "description": "Charity Christmas Bazaar in Varna, held between November 27 and January 3, 2027"
+        },
+        "ro": {
+          "title": "Târgul de Crăciun de caritate Varna 2026",
+          "description": "Târg caritabil de Crăciun în Varna, care va avea loc între 27 noiembrie și 3 ianuarie 2027"
+        }
+      },
+      "id": 1101,
+      "title": "Благотворителен Коледен базар Варна 2026",
+      "date": "",
+      "time": "",
+      "location": "Варна",
+      "category": "other",
+      "description": "Благотворителен Коледен базар в Варна, състоящ се между 27 ноември и 3 януари 2027 г.",
+      "sources": [
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/blagotvoritelen-koleden-bazar-varna-2026.html"
         }
       ]
     },
