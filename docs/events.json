@@ -1,336 +1,6 @@
 {
-  "generated_at": "2026-12-31T12:10:24.271893+00:00",
+  "generated_at": "2027-01-01T12:18:31.543814+00:00",
   "events": [
-    {
-      "translations": {
-        "bg": {
-          "title": "Годзила (1998, реж.: Роланд Емерих / 2014, реж.: Гарет Еванс)",
-          "description": "Събитие с видео прожекции във ВИДЕОДОМ, включващо сравнение на версиите от 1998 г. и 2014 г. на филма \"Годзила\" на режисьорите Роланд Емерих и Гарет Еванс."
-        },
-        "en": {
-          "title": "VideoDOME | \"GODZILLA\" (1998, d: Roland Emmerich / 2014, d: Gareth Evans)",
-          "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film Godzilla directed by Roland Emmerich and Gareth Evans respectively."
-        },
-        "ro": {
-          "title": "VIDEODOME | “GODZILLA” (1998, r: Roland Emmerich / 2014, r: Gareth Evans)",
-          "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film 'Godzilla' directed by Roland Emmerich and Gareth Evans respectively."
-        }
-      },
-      "id": 344,
-      "title": "VIDEODOME | “GODZILLA” (1998, r: Roland Emmerich / 2014, r: Gareth Evans)",
-      "date": "2026-12-31",
-      "time": "",
-      "location": "VIDEODOME",
-      "category": "other",
-      "description": "A video screening event at VIDEODOME featuring a comparison of the 1998 and 2014 versions of the film 'Godzilla' directed by Roland Emmerich and Gareth Evans respectively.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/13/godzilla-1998-vs-2014-comparatie-filme/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/17/homefront-2013-jason-statham-videodome/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/01/videodome-takers-2010-paul-walker/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/29/new-years-eve-2011/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Художниците в Силистра откриха годишната си коледна изложба",
-          "description": "Художниците в Силистра отвориха годишната си коледна изложба."
-        },
-        "en": {
-          "title": "Artists in Silistra opened their annual Christmas exhibition",
-          "description": "The artists in Silistra opened their annual Christmas exhibition."
-        },
-        "ro": {
-          "title": "Artiștii din Silistra își deschid expoziția anuală de Crăciun",
-          "description": "Artiștii din Silistra au inaugurat expoziția anuală de Crăciun."
-        }
-      },
-      "id": 996,
-      "title": "Художниците в Силистра откриха годишната си коледна изложба",
-      "date": "2026-12-31",
-      "time": "",
-      "location": "Силистра",
-      "category": "exhibition",
-      "description": "Концерт, които ще се проведе на четвъртък, 31 декември 2026 година.",
-      "sources": [
-        {
-          "source_id": "silistra_news",
-          "source_name": "Silistra News",
-          "url": "https://silistranews.net/2026/12/10/hudozhnitsite-v-silistra-otkriha-godishnata-si-koledna-izlozhba"
-        },
-        {
-          "source_id": "visit_varna_calendar",
-          "source_name": "Visit Varna — Event Calendar",
-          "url": "https://visit.varna.bg/bg/event/zaedno-v-novogodishnata-nosht.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Новогодишен концерт на площад „Независимост“",
-          "description": "Новогодишен концерт, организиран на площад „Независимост“, ще се проведе на четвъртък, 31 декември 2026 година."
-        },
-        "en": {
-          "title": "New Year's Concert at Independence Square",
-          "description": "A New Year's concert, organized on Independence Square, will be held on Thursday, December 31, 2026."
-        },
-        "ro": {
-          "title": "Concert de Anul Nou în Piața Independenței",
-          "description": "Concertul de Anul Nou, organizat în Piața Independenței, va avea loc joi, 31 decembrie 2026."
-        }
-      },
-      "id": 1019,
-      "title": "Новогодишен концерт на площад „Независимост“",
-      "date": "2026-12-31",
-      "time": "",
-      "location": "Площ „Независимост“",
-      "category": "concert",
-      "description": "Новогодишен концерт, организиран на площад „Независимост“, ще се проведе на четвъртък, 31 декември 2026 година.",
-      "sources": [
-        {
-          "source_id": "varna_culture",
-          "source_name": "Varna Culture calendar",
-          "url": "https://varnaculture.bg/bg/novogodishen-kontsert-na-ploshtad/p1379.html"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Прилепът от Йохан Щраус",
-          "description": "Констанца Националният театър за опера и балет \"Олег Дановски\" завършва 2026 г. с представления на оперетите на Йохан Щраус, включително с \"Лилията"
-        },
-        "en": {
-          "title": "Bat by Johann Strauss",
-          "description": "Constanta The National Theatre of Opera and Ballet \"Oleg Danovski\" ends the year 2026 with performances of Johann Strauss' operettas, including \"The"
-        },
-        "ro": {
-          "title": "Liliacul de Johann Strauss",
-          "description": "Constanța Teatrul Național de Operă și Balet „Oleg Danovski” se încheie anul 2026 cu spectacolele operetelor lui Johann Strauss, inclusiv cu „Liliacul"
-        }
-      },
-      "id": 1096,
-      "title": "Liliacul de Johann Strauss",
-      "date": "2026-12-31",
-      "time": "",
-      "location": "Constanța Teatrul Național de Operă și Balet „Oleg Danovski”",
-      "category": "theater",
-      "description": "Constanța Teatrul Național de Operă și Balet „Oleg Danovski” se încheie anul 2026 cu spectacolele operetelor lui Johann Strauss, inclusiv cu „Liliacul",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/liliacul-4/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Кафенето на изкуствата – първа среща",
-          "description": "Първата среща на Кафенето на изкуствата, която ще се проведе в ресторант София в Констанца от 14:00 часа."
-        },
-        "en": {
-          "title": "The Café of the Arts – First meeting",
-          "description": "The first meeting of Cafeneaua dintre Arte, which will take place at Restaurant Sophia in Constanta at 14:00."
-        },
-        "ro": {
-          "title": "Cafeneaua dintre Arte – Prima întâlnire",
-          "description": "Prima întâlnire a Cafeneauii dintre Arte, care va avea loc la Restaurant Sophia în Constanța la ora 14:00."
-        }
-      },
-      "id": 466,
-      "title": "Cafeneaua dintre Arte – Prima întâlnire",
-      "date": "2026-12-31",
-      "time": "14:00",
-      "location": "Restaurant Sophia, Strada Pescăruș colț cu Strada Unirii, Constanța",
-      "category": "other",
-      "description": "Cocktailuri organizate pentru sărbătoarea trecerii de an, oferind o modalitate elegante de a se despedi de anul trecut.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/cafeneaua-dintre-arte-prima-intalnire/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/24/cocktailuri-pentru-revelion/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Глам парти - Детски ревю",
-          "description": "Детското парти е празнично събитие за деца, което ще се проведе в четвъртък, 31 декември от 17:00 часа на ул. Томис, 126 в Констанца."
-        },
-        "en": {
-          "title": "Glam Party-Children's Revue",
-          "description": "Glam Party-Revelionul copiilor is a celebration event for children that will take place on Thursday, December 31 at 17:00 on B-dul Tomis, 126, in Constanta."
-        },
-        "ro": {
-          "title": "Glam Party-Revelionul copiilor",
-          "description": "Glam Party-Revelionul copiilor este o eveniment de celebrare pentru copii care va avea loc joi, 31 decembrie la ora 17:00 pe B-dul Tomis, 126, în Constanta."
-        }
-      },
-      "id": 866,
-      "title": "Glam Party-Revelionul copiilor",
-      "date": "2026-12-31",
-      "time": "17:00",
-      "location": "B-dul Tomis, 126, Constanta, Constanța",
-      "category": "other",
-      "description": "Glam Party-Revelionul copiilor este o eveniment de celebrare pentru copii care va avea loc joi, 31 decembrie la ora 17:00 pe B-dul Tomis, 126, în Constanta.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/glam-party-revelionul-copiilor/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Нова година в ресторант София",
-          "description": "Новогодишно тържество в ресторант София от 19:00 часа в навечерието на Нова година."
-        },
-        "en": {
-          "title": "New Year's Eve at Restaurant Sophia",
-          "description": "Revelion celebration at Restaurant Sophia starting at 19:00 on New Year's Eve."
-        },
-        "ro": {
-          "title": "Revelion la Restaurant Sophia",
-          "description": "Revelion celebration at Restaurant Sophia starting at 19:00 on New Year's Eve."
-        }
-      },
-      "id": 807,
-      "title": "Revelion la Restaurant Sophia",
-      "date": "2026-12-31",
-      "time": "19:00",
-      "location": "Restaurant Sophia",
-      "category": "other",
-      "description": "Revelion celebration at Restaurant Sophia starting at 19:00 on New Year's Eve.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/revelion-la-restaurant-sophia/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Нова година 2026",
-          "description": "Ревелион е новогодишно събитие, което ще се състои на 31 декември 2026 г. от 20:00 ч. в балната зала Luxury Ten Ballroom в Констанца, Румъния."
-        },
-        "en": {
-          "title": "Revelion 2026",
-          "description": "Revelion is a New Year's Eve event at the Luxury Ten Ballroom in Constanța, Romania, scheduled for 20:00 on December 31, 2026."
-        },
-        "ro": {
-          "title": "Revelion 2026",
-          "description": "Revelion is a New Year's Eve event at the Luxury Ten Ballroom in Constanța, Romania, scheduled for 20:00 on December 31, 2026."
-        }
-      },
-      "id": 917,
-      "title": "Revelion 2026",
-      "date": "2026-12-31",
-      "time": "20:00",
-      "location": "Bulevardul Mamaia 477A, Constanta, Romania",
-      "category": "other",
-      "description": "Revelion is a New Year's Eve event at the Luxury Ten Ballroom in Constanța, Romania, scheduled for 20:00 on December 31, 2026.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/revelion-2026/"
-        },
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/revelion-%f0%9f%8c%9fluxury-ten-ballroom%f0%9f%8c%9f/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Ревелион на открито",
-          "description": "е нощно събитие, което ще се проведе на 31 декември 2026 г. от 9:00 ч. в Констанца, Румъния."
-        },
-        "en": {
-          "title": "REVELION OUTDOORS",
-          "description": "REVELION OutDOORS is a nighttime event taking place on December 31, 2026, at 9:00 PM in Constanta, Romania."
-        },
-        "ro": {
-          "title": "REVELION OutDOORS",
-          "description": "REVELION OutDOORS is a nighttime event taking place on December 31, 2026, at 9:00 PM in Constanta, Romania."
-        }
-      },
-      "id": 918,
-      "title": "REVELION OutDOORS",
-      "date": "2026-12-31",
-      "time": "21:00",
-      "location": "Strada Traian 68A, 900716 Constanta, Romania",
-      "category": "adult_18+",
-      "description": "REVELION OutDOORS is a nighttime event taking place on December 31, 2026, at 9:00 PM in Constanta, Romania.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/revelion-outdoors/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
-          "title": "Нова година Ретро Игра Парти",
-          "description": "Новогодишното парти за ретро игра е нощ на новогодишни празници, организирани в клуба с акцент върху ретро стила."
-        },
-        "en": {
-          "title": "New Year's Retro Play Party",
-          "description": "The New Year’s Eve Retro Play Party is a night of New Year’s celebrations organized at Doors Club, focusing on the retro style."
-        },
-        "ro": {
-          "title": "Revelionul Retro Play Party",
-          "description": "Revelionul Retro Play Party este o noapte de festivități de anul nou organizată la Doors Club, concentrându-se pe stilul retro."
-        }
-      },
-      "id": 919,
-      "title": "Revelionul Retro Play Party",
-      "date": "2026-12-31",
-      "time": "21:00",
-      "location": "Doors Club",
-      "category": "adult_18+",
-      "description": "Revelionul Retro Play Party este o noapte de festivități de anul nou organizată la Doors Club, concentrându-se pe stilul retro.",
-      "sources": [
-        {
-          "source_id": "onevent_constanta",
-          "source_name": "OnEvent.ro (Constanta)",
-          "url": "https://www.onevent.ro/evenimente/revelionul-retro-play-party-doors/"
-        }
-      ]
-    },
     {
       "translations": {
         "bg": {
@@ -408,6 +78,196 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/2026/12/28/rowine-2027-6-editii-5-orase-calendar/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2027/01/01/rising-phoenix-2027-3-zile-de-muzica/"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "М. Л. Рио, авторката на бестселъра \"Ако бяхме злодеи\", идва в Румъния: срещи с читатели в Букурещ и Яш",
+          "description": "Авторът на бестселъра \"Ако бяхме злодеи\" М. Л. Рио идва в Румъния за срещи с читателите си в Букурещ и Яш."
+        },
+        "en": {
+          "title": "M. L. Rio, author of the bestseller \"If we were villains\", comes to Romania: meetings with readers in Bucharest and Iași",
+          "description": "The author of the bestseller \"If we were villains\" M. L. Rio comes to Romania for meetings with his readers in Bucharest and Iasi."
+        },
+        "ro": {
+          "title": "M. L. Rio, autoarea bestsellerului „Dacă am fi ticăloși”, vine în România: întâlniri cu cititorii la București și Iași",
+          "description": "Autorul bestsellerului „Dacă am fi ticăloși” M. L. Rio vine în România pentru întâlniri cu cititorii săi în București și Iași."
+        }
+      },
+      "id": 188,
+      "title": "M. L. Rio, autoarea bestsellerului „Dacă am fi ticăloși”, vine în România: întâlniri cu cititorii la București și Iași",
+      "date": "2027-01-01",
+      "time": "",
+      "location": "București și Iași",
+      "category": "other",
+      "description": "Ночна програма, вероятно се състои от клуб или бар, където гостите могат да се развлечат с игра, която е въз основа на филмът Jumanji: Marea Evadare, като те се изправят пред изилено изпитание в реалния свят.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/09/28/m-l-rio-autoarea-daca-am-fi-ticalosi/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/10/13/caroll-vanwelden-shakespeare-revisited/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/10/14/dolph-lundgren-cele-mai-bune-masinarii/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/10/26/thirty-seconds-to-mars-revine-in-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/viata-in-lucru-2/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/10/29/andre-rieu-revine-cu-doua-concerte/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/10/30/john-scofield-dave-holland-memories-of-home/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/06/filme-romanesti-in-noiembrie-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/09/cum-sa-spargi-o-banca-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/14/arta-coboara-in-natura/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/19/andre-rieu-inca-doua-concerte-in-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/19/everlast-revine-in-romania-doua-concerte/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/19/alone-at-parties-turneu-acustic/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/20/trupa-k-pop-artms-concerteaza-in-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/20/pumpkin-spice-nails-manichiura-toamnei/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/11/30/simon-oslender-on-a-roll-live/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/04/switchfoot-concert-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/06/till-lindemann-rammstein-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/15/modivo-tinute-petrecerile-de-sarbatori/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/17/manichiura-frosty-rose-unghii-roz/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/21/trupa-velocity-lanseaza-primul-single/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/21/jumanji-marea-evadare-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/22/avengers-doomsday-record-in-romania/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/22/ro-signal-the-spark-album/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/26/strach-na-wroble-single-ul-de-debut/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/28/karl-lehmann-expozitie-fotografie/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/30/mauro-colagreco-chef-stele-michelin/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/30/superlativele-muzicii-clasice-2026/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/30/claude-monet-100-de-ani/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2027/01/01/varcolacul-werwulf-robert-eggers/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/31/cocktailuri-de-revelion/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2027/01/01/maurice-bejart-centenar/"
         }
       ]
     },
@@ -858,6 +718,11 @@
           "source_id": "silistra_news",
           "source_name": "Silistra News",
           "url": "https://silistranews.net/2026/12/30/teatarat-v-silistra-obyavi-programata-si-za-yanuari"
+        },
+        {
+          "source_id": "visit_varna_calendar",
+          "source_name": "Visit Varna — Event Calendar",
+          "url": "https://visit.varna.bg/bg/event/kletka-za-peperudi-teatralen-spektakal.html"
         }
       ]
     },
@@ -2279,176 +2144,6 @@
     {
       "translations": {
         "bg": {
-          "title": "М. Л. Рио, авторката на бестселъра \"Ако бяхме злодеи\", идва в Румъния: срещи с читатели в Букурещ и Яш",
-          "description": "Авторът на бестселъра \"Ако бяхме злодеи\" М. Л. Рио идва в Румъния за срещи с читателите си в Букурещ и Яш."
-        },
-        "en": {
-          "title": "M. L. Rio, author of the bestseller \"If we were villains\", comes to Romania: meetings with readers in Bucharest and Iași",
-          "description": "The author of the bestseller \"If we were villains\" M. L. Rio comes to Romania for meetings with his readers in Bucharest and Iasi."
-        },
-        "ro": {
-          "title": "M. L. Rio, autoarea bestsellerului „Dacă am fi ticăloși”, vine în România: întâlniri cu cititorii la București și Iași",
-          "description": "Autorul bestsellerului „Dacă am fi ticăloși” M. L. Rio vine în România pentru întâlniri cu cititorii săi în București și Iași."
-        }
-      },
-      "id": 188,
-      "title": "M. L. Rio, autoarea bestsellerului „Dacă am fi ticăloși”, vine în România: întâlniri cu cititorii la București și Iași",
-      "date": "",
-      "time": "",
-      "location": "București și Iași",
-      "category": "other",
-      "description": "Ночна програма, вероятно се състои от клуб или бар, където гостите могат да се развлечат с игра, която е въз основа на филмът Jumanji: Marea Evadare, като те се изправят пред изилено изпитание в реалния свят.",
-      "sources": [
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/09/28/m-l-rio-autoarea-daca-am-fi-ticalosi/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/13/caroll-vanwelden-shakespeare-revisited/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/14/dolph-lundgren-cele-mai-bune-masinarii/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/26/thirty-seconds-to-mars-revine-in-romania/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/evenimente/viata-in-lucru-2/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/29/andre-rieu-revine-cu-doua-concerte/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/10/30/john-scofield-dave-holland-memories-of-home/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/06/filme-romanesti-in-noiembrie-2026/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/09/cum-sa-spargi-o-banca-2026/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/14/arta-coboara-in-natura/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/19/andre-rieu-inca-doua-concerte-in-romania/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/19/everlast-revine-in-romania-doua-concerte/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/19/alone-at-parties-turneu-acustic/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/20/trupa-k-pop-artms-concerteaza-in-romania/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/20/pumpkin-spice-nails-manichiura-toamnei/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/11/30/simon-oslender-on-a-roll-live/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/04/switchfoot-concert-romania/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/06/till-lindemann-rammstein-romania/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/15/modivo-tinute-petrecerile-de-sarbatori/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/17/manichiura-frosty-rose-unghii-roz/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/21/trupa-velocity-lanseaza-primul-single/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/21/jumanji-marea-evadare-2026/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/22/avengers-doomsday-record-in-romania/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/22/ro-signal-the-spark-album/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/26/strach-na-wroble-single-ul-de-debut/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/28/karl-lehmann-expozitie-fotografie/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/30/mauro-colagreco-chef-stele-michelin/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/30/superlativele-muzicii-clasice-2026/"
-        },
-        {
-          "source_id": "zilesinopti_constanta",
-          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
-          "url": "https://zilesinopti.ro/2026/12/30/claude-monet-100-de-ani/"
-        }
-      ]
-    },
-    {
-      "translations": {
-        "bg": {
           "title": ",,",
           "description": "Документален филм и изложба, посветени на Олег Дановски, една от най-значимите личности на румънския танц, в рамките на документалната поредица \"Хореографско наследство"
         },
@@ -2768,6 +2463,11 @@
           "source_id": "zilesinopti_constanta",
           "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
           "url": "https://zilesinopti.ro/evenimente/festivalul-dan-moisescu/"
+        },
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/2026/12/31/ro-signal-the-pulse-electro-rock-pop/"
         }
       ]
     },
@@ -7798,6 +7498,36 @@
           "source_id": "visit_varna_calendar",
           "source_name": "Visit Varna — Event Calendar",
           "url": "https://visit.varna.bg/bg/event/blagotvoritelen-koleden-bazar-varna-2026.html"
+        }
+      ]
+    },
+    {
+      "translations": {
+        "bg": {
+          "title": "Ретроспектива '26 @doors",
+          "description": "Девет, същите добри навици! В събота-2 януари се провежда събитието РЕТРОСПЕКТИВА '26."
+        },
+        "en": {
+          "title": "Retrospective '26 @doors",
+          "description": "On Saturday, January 2nd, the Doors will be hosting the RETROspectiva '26 event."
+        },
+        "ro": {
+          "title": "RETROspectiva ’26 @doors",
+          "description": "A nou, aceleași obiceiuri bune! Sâmbătă-2 ianuarie se desfășoară la Doors evenimentul RETROspectiva ’26."
+        }
+      },
+      "id": 1106,
+      "title": "RETROspectiva ’26 @doors",
+      "date": "",
+      "time": "",
+      "location": "Doors",
+      "category": "adult_18+",
+      "description": "A nou, aceleași obiceiuri bune! Sâmbătă-2 ianuarie se desfășoară la Doors evenimentul RETROspectiva ’26.",
+      "sources": [
+        {
+          "source_id": "zilesinopti_constanta",
+          "source_name": "Zile si Nopti (Constanta) — nightlife/party agenda",
+          "url": "https://zilesinopti.ro/evenimente/retrospectiva-26-at-doors/"
         }
       ]
     },
